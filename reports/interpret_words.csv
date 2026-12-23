@@ -1,0 +1,44 @@
+﻿q_id,kind,question,article,article_id,word,drop
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,detecting,2.166
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,vehicles,1.546
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,from,-0.22
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,drones,3.266
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,in,-0.122
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,low,0.988
+1,удачный,detecting vehicles from drones in low light,правильная,2003.02437,light,1.88
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,open,-3.911
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,lidar,-0.054
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,dataset,7.304
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,from,0.185
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,autonomous,4.457
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,cars,2.446
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,across,-1.195
+2,удачный,open lidar dataset from autonomous cars across seasons,правильная,2003.07969,seasons,4.177
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,bidirectional,5.822
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,recurrent,-2.685
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,network,-2.092
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,for,2.04
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,city,-1.291
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,traffic,5.384
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,volume,4.2
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,правильная,2005.05128,forecasting,5.057
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,bidirectional,-5.116
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,recurrent,3.227
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,network,2.374
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,for,0.516
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,city,-4.048
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,traffic,5.864
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,volume,6.916
+5,ошибка,bidirectional recurrent network for city traffic volume forecasting,на 1-м месте вместо правильной,2303.12643,forecasting,4.866
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,predicting,4.861
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,vehicle,2.196
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,paths,1.384
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,using,2.228
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,map,1.179
+12,ошибка,predicting vehicle paths using map lanes,правильная,2009.04450,lanes,0.34
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,predicting,5.298
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,vehicle,1.634
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,paths,0.336
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,using,0.79
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,map,-0.623
+12,ошибка,predicting vehicle paths using map lanes,на 1-м месте вместо правильной,2003.06143,lanes,1.724

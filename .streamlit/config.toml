@@ -1,0 +1,15 @@
+# Тема интерфейса и отключение лишнего (кнопка Deploy, сбор статистики)
+[theme]
+base = "light"
+primaryColor = "#143d33"
+backgroundColor = "#f3f6f4"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#17231f"
+borderColor = "#c5d3cd"
+linkColor = "#143d33"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

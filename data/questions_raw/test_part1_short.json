@@ -1,0 +1,502 @@
+[
+ {
+  "chunk_id": "2002.06723",
+  "question_short": "how to incentivize taxi drivers to reposition",
+  "question_short_ru": "как стимулировать водителей такси перемещаться в нужные районы"
+ },
+ {
+  "chunk_id": "2003.02437",
+  "question_short": "detecting vehicles from drones in low light",
+  "question_short_ru": "обнаружение автомобилей с дронов при слабом освещении"
+ },
+ {
+  "chunk_id": "2003.07969",
+  "question_short": "open lidar dataset from autonomous cars across seasons",
+  "question_short_ru": "открытый лидарный набор данных беспилотных авто по сезонам"
+ },
+ {
+  "chunk_id": "2004.12094",
+  "question_short": "review of anomaly detection in cities",
+  "question_short_ru": "обзор обнаружения аномалий в городах"
+ },
+ {
+  "chunk_id": "2005.04788",
+  "question_short": "speed forecasting on freeway sensor networks with recurrent models",
+  "question_short_ru": "прогноз скорости на сетях датчиков автомагистрали рекуррентными моделями"
+ },
+ {
+  "chunk_id": "2005.05128",
+  "question_short": "bidirectional recurrent network for city traffic volume forecasting",
+  "question_short_ru": "двунаправленная рекуррентная сеть для прогноза городского трафика"
+ },
+ {
+  "chunk_id": "2005.11031",
+  "question_short": "choosing features from brain and muscle signals for grasp classification",
+  "question_short_ru": "отбор признаков из сигналов мозга и мышц для классификации захвата"
+ },
+ {
+  "chunk_id": "2006.02636",
+  "question_short": "using road rules to improve motion forecasting for self-driving",
+  "question_short_ru": "использование дорожных правил для улучшения прогноза движения беспилотных авто"
+ },
+ {
+  "chunk_id": "2006.03351",
+  "question_short": "finding daily demand patterns in transit ridership",
+  "question_short_ru": "поиск суточных паттернов спроса в пассажиропотоке транспорта"
+ },
+ {
+  "chunk_id": "2006.07113",
+  "question_short": "estimating user satisfaction with voice assistants",
+  "question_short_ru": "оценка удовлетворённости пользователей голосовыми ассистентами"
+ },
+ {
+  "chunk_id": "2006.12715",
+  "question_short": "travel time prediction using navigation app data",
+  "question_short_ru": "прогноз времени в пути по данным навигационных приложений"
+ },
+ {
+  "chunk_id": "2007.00330",
+  "question_short": "writing traffic laws in formal logic for self-driving cars",
+  "question_short_ru": "запись правил дорожного движения в формальной логике для беспилотных авто"
+ },
+ {
+  "chunk_id": "2009.04450",
+  "question_short": "predicting vehicle paths using map lanes",
+  "question_short_ru": "предсказание траекторий автомобилей по полосам на карте"
+ },
+ {
+  "chunk_id": "2009.12222",
+  "question_short": "generating adversarial traffic to test autonomous vehicles",
+  "question_short_ru": "генерация состязательного трафика для тестирования беспилотных авто"
+ },
+ {
+  "chunk_id": "2009.13711",
+  "question_short": "reinforcement learning for traffic light timing at intersections",
+  "question_short_ru": "обучение с подкреплением для времени работы светофоров на перекрёстках"
+ },
+ {
+  "chunk_id": "2011.05073",
+  "question_short": "predicting highway congestion from past traffic patterns",
+  "question_short_ru": "прогноз заторов на трассе по прошлым паттернам трафика"
+ },
+ {
+  "chunk_id": "2012.13681",
+  "question_short": "making driving agents generalize with simulated road generation",
+  "question_short_ru": "обобщение агентов вождения с помощью генерации дорог в симуляторе"
+ },
+ {
+  "chunk_id": "2101.07578",
+  "question_short": "coordinating many drones flying through an air corridor",
+  "question_short_ru": "координация многих дронов в воздушном коридоре"
+ },
+ {
+  "chunk_id": "2104.09224",
+  "question_short": "merging camera and lidar data for driving policies",
+  "question_short_ru": "объединение данных камеры и лидара для политик вождения"
+ },
+ {
+  "chunk_id": "2105.00315",
+  "question_short": "predicting delivery dates for online shopping orders",
+  "question_short_ru": "прогноз дат доставки для онлайн-заказов"
+ },
+ {
+  "chunk_id": "2105.04991",
+  "question_short": "network analysis of subway passenger flows",
+  "question_short_ru": "сетевой анализ пассажиропотоков метро"
+ },
+ {
+  "chunk_id": "2105.08526",
+  "question_short": "predicting train delays across a rail network",
+  "question_short_ru": "прогноз задержек поездов по железнодорожной сети"
+ },
+ {
+  "chunk_id": "2105.14422",
+  "question_short": "bandit algorithm for seasonal demand patterns",
+  "question_short_ru": "бандитный алгоритм для сезонных паттернов спроса"
+ },
+ {
+  "chunk_id": "2106.10796",
+  "question_short": "reducing communication cost in distributed neural network training",
+  "question_short_ru": "снижение затрат на связь при распределённом обучении нейросетей"
+ },
+ {
+  "chunk_id": "2108.00505",
+  "question_short": "lightweight vehicle trajectory prediction for edge devices",
+  "question_short_ru": "лёгкое предсказание траекторий автомобилей для периферийных устройств"
+ },
+ {
+  "chunk_id": "2108.04036",
+  "question_short": "federated learning for electric car energy use",
+  "question_short_ru": "федеративное обучение для расхода энергии электромобилей"
+ },
+ {
+  "chunk_id": "2108.06491",
+  "question_short": "reinforcement learning competition for citywide signal control",
+  "question_short_ru": "соревнование по обучению с подкреплением для светофоров всего города"
+ },
+ {
+  "chunk_id": "2109.02173",
+  "question_short": "inferring hidden areas from other drivers' behavior",
+  "question_short_ru": "вывод скрытых областей по поведению других водителей"
+ },
+ {
+  "chunk_id": "2110.00640",
+  "question_short": "safe driving planning when sensors cannot see everything",
+  "question_short_ru": "безопасное планирование вождения, когда датчики видят не всё"
+ },
+ {
+  "chunk_id": "2110.07067",
+  "question_short": "making offline reinforcement learning safer for driving",
+  "question_short_ru": "повышение безопасности офлайн-обучения с подкреплением для вождения"
+ },
+ {
+  "chunk_id": "2110.09453",
+  "question_short": "restricted flight zones for drones in cities",
+  "question_short_ru": "запретные зоны полётов для дронов в городах"
+ },
+ {
+  "chunk_id": "2110.13805",
+  "question_short": "classifying aggressive and calm driving styles",
+  "question_short_ru": "классификация агрессивного и спокойного стиля вождения"
+ },
+ {
+  "chunk_id": "2111.00722",
+  "question_short": "explaining which connections matter in graph neural networks",
+  "question_short_ru": "объяснение значимости связей в графовых нейросетях"
+ },
+ {
+  "chunk_id": "2111.15542",
+  "question_short": "adapting traffic forecasts to new cities and time periods",
+  "question_short_ru": "адаптация прогнозов трафика к новым городам и периодам"
+ },
+ {
+  "chunk_id": "2112.09366",
+  "question_short": "safety testing procedure for approving self-driving cars",
+  "question_short_ru": "процедура проверки безопасности для допуска беспилотных авто"
+ },
+ {
+  "chunk_id": "2112.14602",
+  "question_short": "learning car following from human drivers in simulation",
+  "question_short_ru": "обучение следованию за лидером у водителей-людей в симуляции"
+ },
+ {
+  "chunk_id": "2201.06276",
+  "question_short": "automatic train schedule recovery after disruptions",
+  "question_short_ru": "автоматическое восстановление расписания поездов после сбоев"
+ },
+ {
+  "chunk_id": "2202.10339",
+  "question_short": "predicting bus ridership with graph learning",
+  "question_short_ru": "прогноз пассажиропотока автобусов графовым обучением"
+ },
+ {
+  "chunk_id": "2203.10749",
+  "question_short": "graph attention model for predicting traffic flow",
+  "question_short_ru": "графовая модель внимания для прогноза транспортного потока"
+ },
+ {
+  "chunk_id": "2203.12948",
+  "question_short": "incentives for competing ride services to reach equilibrium",
+  "question_short_ru": "стимулы для конкурирующих сервисов такси для достижения равновесия"
+ },
+ {
+  "chunk_id": "2204.01024",
+  "question_short": "merging onto highways safely with learned driving policies",
+  "question_short_ru": "безопасное слияние на трассе с обученными политиками вождения"
+ },
+ {
+  "chunk_id": "2204.02351",
+  "question_short": "efficient estimation of rare failures in autonomous vehicles",
+  "question_short_ru": "эффективная оценка редких отказов беспилотных автомобилей"
+ },
+ {
+  "chunk_id": "2204.05983",
+  "question_short": "comparing classical and deep learning for sign recognition",
+  "question_short_ru": "сравнение классических и глубоких методов распознавания знаков"
+ },
+ {
+  "chunk_id": "2204.06171",
+  "question_short": "roadside cameras that predict upcoming traffic",
+  "question_short_ru": "придорожные камеры, предсказывающие предстоящий трафик"
+ },
+ {
+  "chunk_id": "2204.07773",
+  "question_short": "when to stop federated training over wireless networks",
+  "question_short_ru": "когда останавливать федеративное обучение по беспроводным сетям"
+ },
+ {
+  "chunk_id": "2204.10817",
+  "question_short": "documenting how reinforcement learning systems change over time",
+  "question_short_ru": "документирование изменений систем обучения с подкреплением со временем"
+ },
+ {
+  "chunk_id": "2204.11177",
+  "question_short": "using self-driving cars to smooth highway congestion",
+  "question_short_ru": "использование беспилотных авто для сглаживания заторов на трассах"
+ },
+ {
+  "chunk_id": "2205.02911",
+  "question_short": "simulating realistic other drivers for testing automated vehicles",
+  "question_short_ru": "симуляция реалистичных других водителей для тестирования автоматизированных авто"
+ },
+ {
+  "chunk_id": "2206.00054",
+  "question_short": "reducing server load in federated learning",
+  "question_short_ru": "снижение нагрузки на сервер в федеративном обучении"
+ },
+ {
+  "chunk_id": "2206.09349",
+  "question_short": "how uncertain are traffic state estimates from neural networks",
+  "question_short_ru": "насколько неопределённы оценки состояния трафика нейросетей"
+ },
+ {
+  "chunk_id": "2206.09744",
+  "question_short": "describing lane change situations with a few parameters",
+  "question_short_ru": "описание ситуаций смены полосы малым числом параметров"
+ },
+ {
+  "chunk_id": "2207.05064",
+  "question_short": "transformer for traffic forecasting on road graphs",
+  "question_short_ru": "трансформер для прогноза трафика на дорожных графах"
+ },
+ {
+  "chunk_id": "2207.06553",
+  "question_short": "motion forecasting challenge solution for self-driving",
+  "question_short_ru": "решение конкурса по прогнозированию движения для беспилотных авто"
+ },
+ {
+  "chunk_id": "2207.11432",
+  "question_short": "benchmark for generalization of driving reinforcement learning",
+  "question_short_ru": "бенчмарк обобщения обучения с подкреплением для вождения"
+ },
+ {
+  "chunk_id": "2208.02121",
+  "question_short": "robot navigation through crowds of pedestrians",
+  "question_short_ru": "навигация робота в толпе пешеходов"
+ },
+ {
+  "chunk_id": "2208.04803",
+  "question_short": "balancing human-like and safe behavior in traffic simulation",
+  "question_short_ru": "баланс человекоподобного и безопасного поведения в симуляции трафика"
+ },
+ {
+  "chunk_id": "2208.05540",
+  "question_short": "simulating human driver behavior for crash detection testing",
+  "question_short_ru": "симуляция поведения водителей для тестирования обнаружения аварий"
+ },
+ {
+  "chunk_id": "2208.07194",
+  "question_short": "secure federated learning for public transit buses",
+  "question_short_ru": "защищённое федеративное обучение для общественного транспорта"
+ },
+ {
+  "chunk_id": "2210.07246",
+  "question_short": "machine learning and optimization for smart transport sensors",
+  "question_short_ru": "машинное обучение и оптимизация для датчиков умного транспорта"
+ },
+ {
+  "chunk_id": "2211.00641",
+  "question_short": "winning solution for traffic state forecasting competition",
+  "question_short_ru": "победившее решение соревнования по прогнозу состояния трафика"
+ },
+ {
+  "chunk_id": "2211.12733",
+  "question_short": "verifying safety of autonomous driving with learned models",
+  "question_short_ru": "проверка безопасности автономного вождения обученными моделями"
+ },
+ {
+  "chunk_id": "2212.00594",
+  "question_short": "path planning for warehouse robots with uncertain speed",
+  "question_short_ru": "планирование путей складских роботов при неопределённой скорости"
+ },
+ {
+  "chunk_id": "2301.00714",
+  "question_short": "learning scene representations for driver intention",
+  "question_short_ru": "обучение представлений сцены для намерений водителя"
+ },
+ {
+  "chunk_id": "2301.12738",
+  "question_short": "generating varied highway interchanges for vehicle testing",
+  "question_short_ru": "генерация разных дорожных развязок для тестирования авто"
+ },
+ {
+  "chunk_id": "2302.12973",
+  "question_short": "spatio-temporal graph network for traffic prediction with attention",
+  "question_short_ru": "пространственно-временная графовая сеть с вниманием для прогноза трафика"
+ },
+ {
+  "chunk_id": "2303.02309",
+  "question_short": "lane changing in heavy uncooperative traffic",
+  "question_short_ru": "смена полосы в плотном некооперативном трафике"
+ },
+ {
+  "chunk_id": "2303.06310",
+  "question_short": "detecting sleepy drivers with a camera",
+  "question_short_ru": "обнаружение сонных водителей с помощью камеры"
+ },
+ {
+  "chunk_id": "2303.16821",
+  "question_short": "decision making for merging among human drivers",
+  "question_short_ru": "принятие решений при слиянии среди водителей-людей"
+ },
+ {
+  "chunk_id": "2304.10260",
+  "question_short": "imitating trajectories to find unusual vessel movement",
+  "question_short_ru": "имитация траекторий для поиска необычного движения судов"
+ },
+ {
+  "chunk_id": "2305.11307",
+  "question_short": "using language models to spot unusual driving situations",
+  "question_short_ru": "использование языковых моделей для поиска необычных ситуаций вождения"
+ },
+ {
+  "chunk_id": "2306.08259",
+  "question_short": "dataset for forecasting traffic at large scale",
+  "question_short_ru": "набор данных для прогноза трафика в крупном масштабе"
+ },
+ {
+  "chunk_id": "2307.03494",
+  "question_short": "detecting road lane markings that are hidden or worn",
+  "question_short_ru": "обнаружение скрытой или стёртой дорожной разметки"
+ },
+ {
+  "chunk_id": "2307.15876",
+  "question_short": "dividing airspace to balance air traffic workload",
+  "question_short_ru": "разделение воздушного пространства для баланса нагрузки управления"
+ },
+ {
+  "chunk_id": "2308.01654",
+  "question_short": "sampling-based motion planning for self-driving cars",
+  "question_short_ru": "планирование движения беспилотных авто на основе выборки"
+ },
+ {
+  "chunk_id": "2308.03404",
+  "question_short": "explainable metamodels for air traffic simulation",
+  "question_short_ru": "объяснимые метамодели для симуляции воздушного движения"
+ },
+ {
+  "chunk_id": "2308.13563",
+  "question_short": "comparing chatbots for analyzing crash reports",
+  "question_short_ru": "сравнение чат-ботов для анализа отчётов об авариях"
+ },
+ {
+  "chunk_id": "2308.16544",
+  "question_short": "predicting hospital emergency room crowding",
+  "question_short_ru": "прогноз переполнения приёмного отделения больницы"
+ },
+ {
+  "chunk_id": "2309.00790",
+  "question_short": "privacy-preserving prediction of what other drivers will do",
+  "question_short_ru": "предсказание действий других водителей с защитой приватности"
+ },
+ {
+  "chunk_id": "2309.04976",
+  "question_short": "using drones to relieve sudden city congestion",
+  "question_short_ru": "использование дронов для снятия внезапных городских заторов"
+ },
+ {
+  "chunk_id": "2309.13363",
+  "question_short": "simple lightweight network for traffic prediction",
+  "question_short_ru": "простая лёгкая сеть для прогноза трафика"
+ },
+ {
+  "chunk_id": "2310.10357",
+  "question_short": "one generative model for driving prediction and planning",
+  "question_short_ru": "одна генеративная модель для прогноза и планирования вождения"
+ },
+ {
+  "chunk_id": "2310.17729",
+  "question_short": "comparing graph neural networks for traffic density",
+  "question_short_ru": "сравнение графовых нейросетей для плотности трафика"
+ },
+ {
+  "chunk_id": "2311.00280",
+  "question_short": "radio tags on roads read by passing vehicles",
+  "question_short_ru": "радиометки на дорогах, считываемые проезжающими авто"
+ },
+ {
+  "chunk_id": "2311.14770",
+  "question_short": "agents learning to communicate over noisy channels",
+  "question_short_ru": "агенты, учащиеся общаться по шумным каналам"
+ },
+ {
+  "chunk_id": "2312.00053",
+  "question_short": "automatic detection of sexism in online posts",
+  "question_short_ru": "автоматическое обнаружение сексизма в онлайн-публикациях"
+ },
+ {
+  "chunk_id": "2312.01659",
+  "question_short": "benchmark for identifying risks while driving",
+  "question_short_ru": "бенчмарк для выявления рисков при вождении"
+ },
+ {
+  "chunk_id": "2401.06305",
+  "question_short": "smooth speed planning among surrounding vehicles",
+  "question_short_ru": "плавное планирование скорости среди окружающих машин"
+ },
+ {
+  "chunk_id": "2401.14504",
+  "question_short": "saving battery in roadside traffic counters",
+  "question_short_ru": "экономия заряда в придорожных счётчиках трафика"
+ },
+ {
+  "chunk_id": "2401.15561",
+  "question_short": "protecting driver privacy in vehicle platoons",
+  "question_short_ru": "защита приватности водителей в колоннах автомобилей"
+ },
+ {
+  "chunk_id": "2402.01918",
+  "question_short": "game theory for autonomous car racing",
+  "question_short_ru": "теория игр для автономных гонок"
+ },
+ {
+  "chunk_id": "2402.13781",
+  "question_short": "scalable gradient compression for distributed training",
+  "question_short_ru": "масштабируемое сжатие градиентов для распределённого обучения"
+ },
+ {
+  "chunk_id": "2403.11914",
+  "question_short": "cooperative driving policies to reduce bottlenecks",
+  "question_short_ru": "кооперативные политики вождения для снятия узких мест"
+ },
+ {
+  "chunk_id": "2404.06732",
+  "question_short": "learning human driver models for safer platoon control",
+  "question_short_ru": "обучение моделей водителей для безопасного управления колоннами"
+ },
+ {
+  "chunk_id": "2404.07446",
+  "question_short": "learned digital twin of intersection traffic",
+  "question_short_ru": "обученный цифровой двойник трафика перекрёстка"
+ },
+ {
+  "chunk_id": "2404.10540",
+  "question_short": "event camera dataset for traffic perception",
+  "question_short_ru": "набор данных событийных камер для восприятия трафика"
+ },
+ {
+  "chunk_id": "2406.10661",
+  "question_short": "fast simulator for city-scale traffic optimization",
+  "question_short_ru": "быстрый симулятор для оптимизации трафика масштаба города"
+ },
+ {
+  "chunk_id": "2406.11921",
+  "question_short": "transformer with multiple views for traffic prediction",
+  "question_short_ru": "трансформер с несколькими видами для прогноза трафика"
+ },
+ {
+  "chunk_id": "2406.19781",
+  "question_short": "traffic simulator where driving style can be controlled",
+  "question_short_ru": "симулятор трафика с управляемым стилем вождения"
+ },
+ {
+  "chunk_id": "2407.01216",
+  "question_short": "making path planning follow traffic rules with learning",
+  "question_short_ru": "обучение планировщика пути соблюдать правила дорожного движения"
+ },
+ {
+  "chunk_id": "2407.04281",
+  "question_short": "language dataset for reasoning about driving interactions",
+  "question_short_ru": "языковой набор данных для рассуждений о взаимодействиях при вождении"
+ }
+]

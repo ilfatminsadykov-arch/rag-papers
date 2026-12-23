@@ -1,0 +1,11 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "depth": 10,
+  "max_len": 256,
+  "val_ndcg@10_hybrid": 0.8423,
+  "val_ndcg@10_base_reranker": 0.8717,
+  "val_ndcg@10_finetuned": 0.909,
+  "epochs": 2,
+  "lr": 2e-05,
+  "train_questions": 2400
+}

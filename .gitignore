@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+logs/
+_old/
+*.zip
+*.tgz
+
+# большие веса: энкодер e5 скачивается при сборке, PyTorch-веса реранкера сервису не нужны
+models/e5/
+models/reranker.onnx
+models/reranker-opt.onnx
+models/reranker-ft/*.safetensors
+models/reranker-ft/*.bin
+
+# черновики отчёта и личные заметки
+report/
+docs/*
+!docs/img/

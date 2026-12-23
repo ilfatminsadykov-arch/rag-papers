@@ -1,0 +1,802 @@
+[
+ {
+  "chunk_id": "PMC11837683",
+  "question": "Is higher internal exposure to acrylamide associated with short sleep duration among American adults?",
+  "answer": "Yes. Higher hemoglobin adduct and urinary biomarker levels of acrylamide were significantly associated with increased risk of short sleep duration, especially in smokers, and with higher systemic inflammation markers.",
+  "question_ru": "Связано ли более высокое внутреннее воздействие акриламида с короткой продолжительностью сна у взрослых американцев?",
+  "summary_ru": "На данных NHANES 2013–2016 (2753 взрослых) оценивали связь внутренней экспозиции акриламида (аддукты гемоглобина, мочевые биомаркеры) с показателями здоровья сна. Более высокие уровни биомаркеров были связаны с повышенным риском короткого сна, особенно у курильщиков, а также с ростом маркеров системного воспаления.",
+  "answer_ru": "Да. Более высокие уровни аддуктов гемоглобина и мочевых биомаркеров акриламида значимо связаны с повышенным риском короткого сна (особенно у курильщиков) и с более высокими маркерами системного воспаления."
+ },
+ {
+  "chunk_id": "PMC11854149",
+  "question": "Do sleep problems in infancy and toddlerhood predict sensory processing difficulties at age four in healthy children?",
+  "answer": "Yes. Sleep problems at 18 months predicted sensory processing at 4 years, sleep duration at 2 years predicted planning skills, and longer infant sleep predicted better social participation at 4 years.",
+  "question_ru": "Предсказывают ли нарушения сна в младенчестве и раннем детстве трудности сенсорной обработки в четыре года у здоровых детей?",
+  "summary_ru": "У 85 типично развивающихся детей, наблюдавшихся от 3–12 месяцев до 4 лет, по сообщениям родителей оценивали сон и сенсорную обработку. Проблемы со сном коррелировали с повышенной сенсорной чувствительностью, а проблемы сна в 18 месяцев предсказывали сенсорную обработку в 4 года.",
+  "answer_ru": "Да. Проблемы со сном в 18 месяцев предсказывали сенсорную обработку в 4 года, длительность сна в 2 года предсказывала навыки планирования, а более долгий сон в младенчестве предсказывал лучшее социальное участие в 4 года."
+ },
+ {
+  "chunk_id": "PMC11870627",
+  "question": "Which hypothalamic clock neurons promote wakefulness during the wake-maintenance zone, and how does their loss affect body temperature rhythms?",
+  "answer": "Neuromedin-S neurons of the suprachiasmatic nucleus drive wakefulness, projecting to the dorsomedial hypothalamus. Ablating them reduced dark-period wakefulness and abolished the circadian body temperature rhythm.",
+  "question_ru": "Какие нейроны гипоталамических часов поддерживают бодрствование в зоне поддержания бодрствования и как их потеря влияет на ритм температуры тела?",
+  "summary_ru": "С помощью хемогенетики, оптогенетики, фотометрии и абляции изучали нейроны нейромедина-S супрахиазматического ядра у мышей. Их активация вызывала бодрствование, а абляция нарушала цикл сна и бодрствования и устраняла суточный ритм температуры тела; описаны их проекции в дорсомедиальное ядро и входы из преоптической области.",
+  "answer_ru": "Нейроны нейромедина-S супрахиазматического ядра запускают бодрствование, проецируясь в дорсомедиальный гипоталамус. Их абляция снижала бодрствование в тёмный период и уничтожала суточный ритм температуры тела."
+ },
+ {
+  "chunk_id": "PMC11931099",
+  "question": "Can blood complement C1Q levels months after head injury serve as a prognostic marker of functional recovery?",
+  "answer": "Yes. Plasma C1Q was higher in TBI patients than in controls, and higher levels were associated with worse functional outcome on the Glasgow Outcome Scale-Extended independent of initial injury severity.",
+  "question_ru": "Может ли уровень комплемента C1Q в крови через несколько месяцев после черепно-мозговой травмы служить прогностическим маркером функционального восстановления?",
+  "summary_ru": "У 27 пациентов с ЧМТ и 30 здоровых контролей измеряли C1Q в плазме через 3–6 месяцев после травмы. Уровень был выше у пациентов, а более высокий C1Q коррелировал с худшим исходом по шкале GOSE независимо от тяжести исходной травмы.",
+  "answer_ru": "Да. Плазменный C1Q был выше у пациентов с ЧМТ, чем у контролей, а более высокие уровни были связаны с худшим функциональным исходом по GOSE независимо от тяжести исходной травмы."
+ },
+ {
+  "chunk_id": "PMC11950099",
+  "question": "How quickly does extended-release nighttime sodium oxybate improve sleepiness and sleep quality in narcolepsy patients after starting treatment?",
+  "answer": "Benefits began in the first week, with significant improvement in sleep quality and refreshing sleep at week 1, and significant improvement in Epworth sleepiness score as well at week 2 versus placebo.",
+  "question_ru": "Как быстро после начала лечения оксибат натрия один раз за ночь улучшает сонливость и качество сна у пациентов с нарколепсией?",
+  "summary_ru": "Постфактум-анализ фазы 3 REST-ON оценил раннюю эффективность оксибата натрия в режиме один раз за ночь на 1-й (4,5 г) и 2-й (6 г) неделях у участников с нарколепсией 1 и 2 типа по шкале Эпворт и визуальным шкалам сна. Значимое улучшение качества сна и освежающего эффекта отмечено уже на 1-й неделе, а сонливости — на 2-й.",
+  "answer_ru": "Польза проявлялась уже в первую неделю: на 1-й неделе значимо улучшились качество сна и его освежающий эффект, а на 2-й неделе также значимо снизилась сонливость по шкале Эпворт по сравнению с плацебо."
+ },
+ {
+  "chunk_id": "PMC12025018",
+  "question": "How can a transparent AI model combining electrocardiogram and oxygen saturation signals detect obstructive sleep apnea in real time?",
+  "answer": "Fusing separate ECG-based and SpO2-based models improved detection accuracy, and visual explanations showed which signal segments drove the predictions, making the model interpretable for clinicians.",
+  "question_ru": "Как прозрачная модель ИИ, объединяющая сигналы ЭКГ и насыщения кислородом, может выявлять обструктивное апноэ сна в реальном времени?",
+  "summary_ru": "Разработана объяснимая модель ИИ для обнаружения апноэ сна в реальном времени на основе ЭКГ и SpO2 с визуальными объяснениями вклада сегментов сигнала. Объединение отдельных моделей повысило точность, а объяснения сделали работу модели понятной врачам.",
+  "answer_ru": "Объединение отдельных моделей на основе ЭКГ и SpO2 повысило точность обнаружения, а визуальные объяснения показывали, какие сегменты сигнала определяют решение, делая модель интерпретируемой для врачей."
+ },
+ {
+  "chunk_id": "PMC12025138",
+  "question": "Is acetyl-L-carnitine safe and effective as an add-on for pain and quality of life in adults with fibromyalgia?",
+  "answer": "In a retrospective analysis, pain and fibromyalgia impact scores improved significantly and quality of life improved, while sleep quality did not change. About 17% reported adverse events and few discontinued treatment.",
+  "question_ru": "Безопасен ли и эффективен ли ацетил-L-карнитин как дополнительная терапия для боли и качества жизни у взрослых с фибромиалгией?",
+  "summary_ru": "Ретроспективно проанализированы данные 183 пациентов с фибромиалгией, получавших ацетил-L-карнитин дополнительно к терапии. Боль по ВАШ и показатель FIQ-R значимо снизились, качество жизни улучшилось, индекс качества сна Питтсбурга не изменился; нежелательные явления были у 16,7%.",
+  "answer_ru": "По ретроспективному анализу боль и показатели влияния фибромиалгии значимо улучшились, качество жизни выросло, а качество сна не изменилось. Нежелательные явления отмечены примерно у 17% пациентов, лишь немногие прекратили лечение."
+ },
+ {
+  "chunk_id": "PMC12049515",
+  "question": "How common are anxiety and depression symptoms among university students in southern Saudi Arabia, and does sleep duration relate to anxiety?",
+  "answer": "About 13% of students had depressive symptoms and 9.9% had anxiety symptoms. Anxiety was significantly associated with study year, daily sleep duration and smoking.",
+  "question_ru": "Насколько часты симптомы тревоги и депрессии среди студентов университета на юге Саудовской Аравии и связана ли тревога с продолжительностью сна?",
+  "summary_ru": "Проведён онлайн-опрос 323 студентов Университета короля Халида по шкалам GAD-7 и PHQ-9. Депрессивные симптомы выявлены у 13%, тревожные у 9,9%; тревога значимо связана с курсом обучения, продолжительностью сна и курением.",
+  "answer_ru": "Около 13% студентов имели симптомы депрессии и 9,9% — симптомы тревоги. Тревога значимо была связана с курсом обучения, суточной продолжительностью сна и курением."
+ },
+ {
+  "chunk_id": "PMC12066467",
+  "question": "Does disturbed sleep explain the attention deficits seen in people with chronic musculoskeletal pain, as measured by eye tracking?",
+  "answer": "Only partly. Patients had shorter fixation times and worse sleep, but only subjective sleep quality and sleep efficiency mediated the link between chronic pain and attention.",
+  "question_ru": "Объясняют ли нарушения сна дефицит внимания у людей с хронической скелетно-мышечной болью по данным айтрекинга?",
+  "summary_ru": "У 20 пациентов с хронической болью и 28 здоровых с помощью айтрекера изучали взгляд на эмоциональные лица и записывали сон портативной полисомнографией. Пациенты имели более короткие фиксации и худший сон, но посредниками связи боли и внимания были лишь субъективное качество сна и эффективность сна.",
+  "answer_ru": "Лишь частично. У пациентов были более короткие фиксации и худший сон, но связь хронической боли с вниманием опосредовали только субъективное качество сна и эффективность сна."
+ },
+ {
+  "chunk_id": "PMC12109302",
+  "question": "How accurate is a deep learning sleep stage classifier combining multi-scale convolution, channel attention and a state space module on Sleep-EDF data?",
+  "answer": "It reached accuracies of 83.84% on Sleep-EDF-20 and 82.30% on Sleep-EDF-78 in five-fold cross-subject testing.",
+  "question_ru": "Насколько точен классификатор стадий сна на основе глубокого обучения с многомасштабной свёрткой, канальным вниманием и модулем пространства состояний на данных Sleep-EDF?",
+  "summary_ru": "Предложена архитектура глубокого обучения для автоматического определения стадий сна: многомасштабная свёртка, механизм Squeeze-and-Excitation и модуль связи на основе пространства состояний вместо сложного внимания. Точность при пятикратной кросс-субъектной проверке составила 83,84% на Sleep-EDF-20 и 82,30% на Sleep-EDF-78.",
+  "answer_ru": "Точность составила 83,84% на Sleep-EDF-20 и 82,30% на Sleep-EDF-78 при пятикратной кросс-субъектной проверке."
+ },
+ {
+  "chunk_id": "PMC12109414",
+  "question": "How common is sleep apnea among patients with severe aortic stenosis, and does it worsen recovery after valve surgery?",
+  "answer": "About two thirds of the 30 patients had OSA, and those with OSA had more complicated postoperative recovery, including higher venous pressure, lower mixed venous oxygen saturation and longer hospital stays.",
+  "question_ru": "Насколько часто апноэ сна встречается у пациентов с тяжёлым аортальным стенозом и ухудшает ли оно восстановление после замены клапана?",
+  "summary_ru": "В проспективном исследовании 30 пациентов с тяжёлым аортальным стенозом разделили по наличию обструктивного апноэ сна по респираторной полиграфии. Апноэ выявлено у 66,6%; у них была выше масса левого желудочка, более сложное послеоперационное восстановление и более долгая госпитализация, поэтому рекомендован скрининг.",
+  "answer_ru": "Около двух третей из 30 пациентов имели апноэ сна, и у них послеоперационное восстановление было сложнее: выше центральное венозное давление, ниже смешанная венозная сатурация и дольше госпитализация."
+ },
+ {
+  "chunk_id": "PMC12141898",
+  "question": "What does the evidence say about exercise during pregnancy and after birth in relation to cardiovascular risk factors?",
+  "answer": "Perinatal exercise is consistently recommended to combat weight gain, high blood pressure and high glucose, and appears to improve poor sleep and depression, though data for some subgroups are limited.",
+  "question_ru": "Что говорят данные о физических упражнениях во время беременности и после родов в связи с факторами сердечно-сосудистого риска?",
+  "summary_ru": "Нарративный обзор обобщает рекомендации по физической активности в перинатальный период и её связь с риском сердечно-сосудистых заболеваний. Активность рекомендуется для контроля веса, давления и глюкозы и, по-видимому, улучшает сон и настроение; для некоторых подгрупп данных мало.",
+  "answer_ru": "Упражнения в перинатальный период последовательно рекомендуют для борьбы с избыточной прибавкой веса, высоким давлением и глюкозой; они, по-видимому, улучшают сон и депрессию, но данных для некоторых подгрупп мало."
+ },
+ {
+  "chunk_id": "PMC12153023",
+  "question": "Does a smartphone-based program for tracking daily caregiving and sleep reduce burden and depression in family caregivers of older adults in Japan?",
+  "answer": "Yes. Caregivers who joined the program showed significantly greater reductions in caregiver burden and depression than non-participants.",
+  "question_ru": "Снижает ли программа отслеживания повседневного ухода и сна нагрузку и депрессию у членов семей, ухаживающих за пожилыми в Японии?",
+  "summary_ru": "Среди 1628 семейных опекунов пожилых в Японии сравнили участников программы с инструментами самоквантификации (опросы дважды в день, актиграф) и неучастников. Участники показали значимое снижение бремени ухода и депрессии.",
+  "answer_ru": "Да. Опекуны, участвовавшие в программе, имели значимо большее снижение бремени ухода и депрессии, чем неучастники."
+ },
+ {
+  "chunk_id": "PMC12156089",
+  "question": "What proportion of breastfeeding mothers in urban slums and rural areas of South India have depression, anxiety or stress, and what predicts it?",
+  "answer": "Poor mental health affected 23.6% of rural and 27.3% of urban slum lactating women. Predictors included cesarean delivery and low socioeconomic class in rural areas, and nuclear family, infrequent breastfeeding and unintended pregnancy in slums.",
+  "question_ru": "Какая доля кормящих матерей в городских трущобах и сельских районах Южной Индии страдает депрессией, тревогой или стрессом и что это предсказывает?",
+  "summary_ru": "В поперечном исследовании 220 кормящих женщин в районе Анантапураму использовали шкалу DASS-21. Проблемы психического здоровья выявлены у 23,6% сельских жительниц и 27,3% жительниц трущоб; названы разные предикторы для сельской и городской групп.",
+  "answer_ru": "Плохое психическое здоровье отмечено у 23,6% сельских и 27,3% городских кормящих женщин из трущоб. Предикторами были кесарево сечение и низкий социально-экономический класс в селе, а в трущобах — нуклеарная семья, редкое кормление и незапланированная беременность."
+ },
+ {
+  "chunk_id": "PMC12236747",
+  "question": "How do metabolites produced by gut bacteria from tryptophan and dietary fiber influence sleep through the gut-brain axis?",
+  "answer": "The review summarizes links between gut microbiota metabolites, mainly from tryptophan and dietary fiber metabolism, and sleep, discussing pathways and molecular processes and the feasibility of microbiota-based treatment of sleep disorders.",
+  "question_ru": "Как метаболиты кишечных бактерий из триптофана и пищевых волокон влияют на сон через ось кишечник–мозг?",
+  "summary_ru": "Обзор обобщает связи между метаболитами кишечной микробиоты (главным образом из триптофана и пищевых волокон) и сном. Обсуждаются возможные пути и молекулярные механизмы и осуществимость лечения нарушений сна воздействием на микробиоту.",
+  "answer_ru": "Обзор описывает связи метаболитов микробиоты, в основном из обмена триптофана и пищевых волокон, со сном, обсуждает пути и молекулярные процессы и возможность лечения нарушений сна через микробиоту."
+ },
+ {
+  "chunk_id": "PMC12251346",
+  "question": "Which maternal and infant factors are linked to growth measurements of exclusively breastfed babies under six months in Chinese cities?",
+  "answer": "Inadequate or excessive gestational weight gain, poor maternal sleep quality, mastitis, higher maternal fat intake and infant gastrointestinal symptoms were associated with lower infant anthropometry Z-scores.",
+  "question_ru": "Какие факторы матери и ребёнка связаны с показателями роста младенцев до шести месяцев на исключительно грудном вскармливании в городах Китая?",
+  "summary_ru": "В поперечном исследовании 383 пар мать–ребёнок из 10 городов Китая оценивали антропометрические Z-показатели младенцев 0–6 месяцев и факторы матери. Недостаточная или избыточная прибавка веса при беременности, плохой сон матери, мастит, высокое потребление жира и желудочно-кишечные симптомы ребёнка были связаны с более низкими Z-показателями.",
+  "answer_ru": "Недостаточная или избыточная прибавка веса при беременности, плохое качество сна матери, мастит, более высокое потребление жира и желудочно-кишечные симптомы у ребёнка были связаны с более низкими Z-показателями."
+ },
+ {
+  "chunk_id": "PMC12267335",
+  "question": "Does loss of muscle atonia during REM sleep increase epileptic discharges in adults with frontal or temporal lobe epilepsy?",
+  "answer": "Yes. REM sleep without atonia was found in 15.1% of patients, and those patients had more interictal epileptiform discharges in both phasic and tonic REM, especially with treatment-resistant epilepsy.",
+  "question_ru": "Увеличивает ли потеря мышечной атонии в REM-сне эпилептические разряды у взрослых с лобной или височной эпилепсией?",
+  "summary_ru": "Ретроспективно проанализированы 205 взрослых с фронто-темпоральной эпилепсией (ЭЭГ и полисомнография). REM-сон без атонии выявлен у 15,1%, и у них было больше интерикальных эпилептиформных разрядов в фазическом и тоническом REM, особенно при резистентной эпилепсии.",
+  "answer_ru": "Да. REM-сон без атонии выявлен у 15,1% пациентов, и у них было больше интерикальных эпилептиформных разрядов как в фазическом, так и в тоническом REM, особенно при резистентной эпилепсии."
+ },
+ {
+  "chunk_id": "PMC12281675",
+  "question": "Which glucose-lowering drugs are linked to poor sleep, anxiety or depression in people with type 2 diabetes?",
+  "answer": "SGLT-2 inhibitors were associated with poorer sleep quality and insulin with greater anxiety, while sulfonylureas and glinides were associated with lower odds of depression.",
+  "question_ru": "Какие сахароснижающие препараты связаны с плохим сном, тревогой или депрессией у людей с диабетом 2 типа?",
+  "summary_ru": "В поперечном исследовании 229 пациентов с диабетом 2 типа сопоставляли виды терапии с шкалами PSQI, GAD-7 и PHQ-9. Ингибиторы SGLT-2 были связаны с худшим сном, инсулин — с тревогой, а производные сульфонилмочевины и глиниды — с меньшей вероятностью депрессии.",
+  "answer_ru": "Ингибиторы SGLT-2 были связаны с худшим качеством сна, инсулин — с большей тревогой, а сульфонилмочевины и глиниды — с меньшей вероятностью депрессии."
+ },
+ {
+  "chunk_id": "PMC12302761",
+  "question": "How does relaxation or sports massage before a daytime nap change brain activity and sleep latency in people with poor sleep?",
+  "answer": "Sports massage reduced muscle tone by 7.2%, and relaxation massage raised relaxation scores by 23.4% and improved N1 sleep latency compared with the other conditions.",
+  "question_ru": "Как расслабляющий или спортивный массаж перед дневным сном меняет активность мозга и латентность сна у людей с плохим сном?",
+  "summary_ru": "В рандомизированном исследовании 15 человек с плохим сном получили 30-минутный спортивный или расслабляющий массаж либо контроль, затем записывали ЭЭГ и полисомнографию. Спортивный массаж снизил мышечный тонус, расслабляющий повысил показатели расслабления и улучшил латентность N1.",
+  "answer_ru": "Спортивный массаж снизил мышечный тонус на 7,2%, а расслабляющий повысил показатели расслабления на 23,4% и улучшил латентность сна N1 по сравнению с другими условиями."
+ },
+ {
+  "chunk_id": "PMC12310073",
+  "question": "How are wearable-measured sleep, heart rate variability and activity associated with depression, anxiety and stress in a large longitudinal cohort?",
+  "answer": "Longer and more consistent sleep, higher HRV, lower resting heart rate and more activity were associated with less depression, anxiety and stress; within individuals, longer sleep was linked to higher depression.",
+  "question_ru": "Как показатели сна, вариабельности сердечного ритма и активности с носимого устройства связаны с депрессией, тревогой и стрессом в большой продольной когорте?",
+  "summary_ru": "Анализировали ежемесячные опросники 181 574 пользователей носимого устройства в течение 13 месяцев. Лучший сон, более высокая вариабельность ритма, меньший пульс покоя и активность коррелировали с меньшей депрессией, тревогой и стрессом, но внутри человека более долгий сон сочетался с более высокой депрессией.",
+  "answer_ru": "Более долгий и регулярный сон, высокая вариабельность ритма, низкий пульс покоя и активность были связаны с меньшей депрессией, тревогой и стрессом; внутри одного человека более долгий сон сочетался с более высокой депрессией."
+ },
+ {
+  "chunk_id": "PMC12352242",
+  "question": "Is it feasible to perform daytime sleep studies at the bedside in the neonatal intensive care unit for infants under three months?",
+  "answer": "Yes. All daytime studies were successfully completed and sleep efficiency was equivalent to overnight studies, so they were feasible and clinically useful.",
+  "question_ru": "Возможно ли проводить дневные исследования сна у постели в отделении интенсивной терапии новорождённых для младенцев младше трёх месяцев?",
+  "summary_ru": "Проспективно сравнили 28 дневных полисомнографий в отделении интенсивной терапии новорождённых и 32 ночных в лаборатории сна у детей младше 3 месяцев. Все дневные исследования были успешными, эффективность сна была сопоставимой, а доля REM-сна выше.",
+  "answer_ru": "Да. Все дневные исследования были успешно завершены, а эффективность сна была эквивалентна ночным, поэтому они осуществимы и клинически полезны."
+ },
+ {
+  "chunk_id": "PMC12387220",
+  "question": "How common is vestibular migraine in women with dizziness, and how much does it impair daily functioning and work?",
+  "answer": "Vestibular migraine was diagnosed in 42.86% of 196 women with dizziness, and these women had longer dizziness episodes, higher handicap and work impairment scores, and more missed workdays.",
+  "question_ru": "Насколько часто вестибулярная мигрень встречается у женщин с головокружением и как сильно она нарушает повседневное функционирование и работу?",
+  "summary_ru": "В поперечном исследовании 196 женщин 20–50 лет с головокружением вестибулярная мигрень диагностирована у 42,86%. У них были дольше приступы, выше показатели нарушений по DHI и WPAI и больше пропусков работы; предикторами нарушения работы были также плохой сон и тревога/депрессия.",
+  "answer_ru": "Вестибулярная мигрень диагностирована у 42,86% из 196 женщин с головокружением; у них приступы были длиннее, показатели ограничений и нарушения работы выше, а пропусков работы больше."
+ },
+ {
+  "chunk_id": "PMC12402042",
+  "question": "Do patients with both COPD and sleep apnea have worse memory and cognition than patients with sleep apnea alone?",
+  "answer": "Yes. Overlap syndrome was associated with more severe impairment, especially in memory and global cognition, whereas OSA alone mainly affected attention and executive function.",
+  "question_ru": "Хуже ли память и когнитивные функции у пациентов с ХОБЛ и апноэ сна одновременно, чем у пациентов только с апноэ сна?",
+  "summary_ru": "Систематический обзор 12 исследований (7424 участника) сравнил когнитивные исходы при обструктивном апноэ сна и при синдроме перекреста ХОБЛ/апноэ. Апноэ само по себе вызывало мягкое–умеренное нарушение внимания и исполнительных функций, а перекрёст — более тяжёлое, особенно памяти и общего познания.",
+  "answer_ru": "Да. Синдром перекреста был связан с более тяжёлыми нарушениями, особенно памяти и общего познания, тогда как апноэ само по себе в основном затрагивало внимание и исполнительные функции."
+ },
+ {
+  "chunk_id": "PMC12417176",
+  "question": "Do sleep spindle density and REM-stage apnea index predict neurological recovery after ischemic stroke in sleep apnea patients treated with CPAP?",
+  "answer": "Yes. CPAP patients had better stroke scale scores, and N2 spindle density, mean oxygen saturation and REM-stage apnea-hypopnea index were significant predictors of functional outcome.",
+  "question_ru": "Предсказывают ли плотность сонных веретён и индекс апноэ в REM-фазе неврологическое восстановление после ишемического инсульта у пациентов с апноэ сна, получающих CPAP?",
+  "summary_ru": "Наблюдали 141 пациента с ишемическим инсультом и умеренным или тяжёлым апноэ; 68 получали ранний CPAP 14 дней. В группе CPAP были ниже баллы mRS и NIHSS, а плотность веретён N2, средняя сатурация и индекс апноэ в REM оказались значимыми предикторами исхода.",
+  "answer_ru": "Да. У пациентов с CPAP баллы шкал инсульта были лучше, а плотность веретён в N2, средняя сатурация и индекс апноэ-гипопноэ в REM были значимыми предикторами функционального исхода."
+ },
+ {
+  "chunk_id": "PMC12517038",
+  "question": "Which clinical and psychological factors are associated with severe fatigue in people with chronic obstructive pulmonary disease?",
+  "answer": "Pain, sleep quality, dyspnoea and fatigue-catastrophising were the significant associated factors in the final model, which explained 46.6% of the variance in fatigue.",
+  "question_ru": "Какие клинические и психологические факторы связаны с выраженной усталостью у людей с хронической обструктивной болезнью лёгких?",
+  "summary_ru": "В поперечном исследовании 247 пациентов с ХОБЛ 51% сообщили о тяжёлой усталости. Многофакторный анализ показал, что значимыми факторами были боль, качество сна, одышка и катастрофизация усталости (модель объясняет 46,6% дисперсии).",
+  "answer_ru": "Значимыми факторами в итоговой модели были боль, качество сна, одышка и катастрофизация усталости; модель объяснила 46,6% дисперсии усталости."
+ },
+ {
+  "chunk_id": "PMC12550039",
+  "question": "Do full-day activity patterns recorded by wrist actigraphy differ between children with ADHD and healthy children?",
+  "answer": "No significant differences were found between children with and without ADHD, but the profiles differed between combined and inattentive ADHD presentations around sleep onset on free days.",
+  "question_ru": "Различаются ли суточные паттерны активности по данным актиграфии на запястье у детей с СДВГ и здоровых детей?",
+  "summary_ru": "74 ребёнка 6–12 лет (35 с СДВГ, 39 контролей) носили актиграф две недели, данные анализировали функциональным линейным моделированием. Различий между СДВГ и контролем не найдено, но профили различались между комбинированным и невнимательным типами СДВГ около времени засыпания в выходные.",
+  "answer_ru": "Значимых различий между детьми с СДВГ и без него не найдено, но профили различались между комбинированным и невнимательным типами СДВГ около времени засыпания в свободные дни."
+ },
+ {
+  "chunk_id": "PMC12563213",
+  "question": "What types of sleep complaints are most common in patients with post-COVID syndrome, and what clusters do they form?",
+  "answer": "Sleep-related breathing complaints affected 57.5%, insomnia 42.5% and excessive daytime sleepiness 28.5%, and clustering identified a higher-burden phenotype with more insomnia, sleepiness and parasomnias.",
+  "question_ru": "Какие виды жалоб на сон наиболее часты у пациентов с постковидным синдромом и какие кластеры они образуют?",
+  "summary_ru": "Поперечный анализ 200 взрослых из клиники длительного COVID Стэнфорда с анкетой Alliance Sleep Questionnaire, факторным анализом и кластеризацией. Респираторные жалобы во сне были у 57,5%, бессонница у 42,5%, дневная сонливость у 28,5%; выделен кластер с более высокой нагрузкой, а госпитализация при остром COVID связана с бессонницей.",
+  "answer_ru": "Респираторные жалобы во сне отмечены у 57,5%, бессонница у 42,5%, избыточная дневная сонливость у 28,5%; кластеризация выявила фенотип с более высокой нагрузкой — больше бессонницы, сонливости и парасомний."
+ },
+ {
+  "chunk_id": "PMC12571010",
+  "question": "What is known about balance, gait and motor control problems in fibromyalgia and how they could guide rehabilitation?",
+  "answer": "The review notes that fibromyalgia is increasingly associated with impaired balance, altered gait and reduced postural stability, which contribute to sedentary behaviour and disability and remain underexplored compared with pain.",
+  "question_ru": "Что известно о нарушениях равновесия, походки и моторного контроля при фибромиалгии и как они могут направлять реабилитацию?",
+  "summary_ru": "Обзор обобщает данные о нарушениях моторного контроля, равновесия и походки при фибромиалгии, а также психологических и реабилитационных подходах. Эти нарушения способствуют малоподвижности и инвалидности, но изучены хуже, чем боль.",
+  "answer_ru": "Обзор отмечает, что фибромиалгия всё чаще связывается с нарушением равновесия, изменённой походкой и сниженной постуральной устойчивостью, что ведёт к малоподвижности и инвалидности и изучено хуже, чем боль."
+ },
+ {
+  "chunk_id": "PMC12583057",
+  "question": "Does esketamine reduce postoperative pain, opioid use and insomnia in patients undergoing laparoscopic surgery according to randomized trials?",
+  "answer": "Yes. The meta-analysis of 15 trials found esketamine lowered pain scores, insomnia scores and remifentanil consumption, and raised plasma BDNF.",
+  "question_ru": "Уменьшает ли эскетамин послеоперационную боль, потребление опиоидов и бессонницу у пациентов после лапароскопических операций по данным рандомизированных исследований?",
+  "summary_ru": "Систематический обзор и метаанализ 15 РКИ (1553 участника) оценил эскетамин при лапароскопической хирургии. Он снижал боль, баллы бессонницы, потребление и скорость инфузии реми­фентанила и повышал плазменный BDNF, хотя гетерогенность высока.",
+  "answer_ru": "Да. Метаанализ 15 исследований показал, что эскетамин снижал боль, бессонницу и потребление ремифентанила и повышал плазменный BDNF."
+ },
+ {
+  "chunk_id": "PMC12633831",
+  "question": "Is exposure to traffic-related nitrogen dioxide in early life linked to sleep problems in school-age children, and does childhood adversity modify this?",
+  "answer": "Higher early-infancy NO2 was linked to lower sleep-related impairment, but NO2-by-adverse-experience interactions suggested greater impairment with more adverse experiences; otherwise little evidence of associations was found.",
+  "question_ru": "Связано ли раннее воздействие диоксида азота с нарушениями сна у детей школьного возраста и меняют ли это неблагоприятные детские переживания?",
+  "summary_ru": "В когортах ECHO-PATHWAYS изучали связь PM2.5, NO2, O3 и неблагоприятных переживаний детства с нарушениями сна у детей 8–9 лет. Найдено мало связей: более высокий NO2 в младенчестве был связан с меньшим нарушением, но взаимодействие NO2 с числом неблагоприятных переживаний указывало на большее нарушение.",
+  "answer_ru": "Более высокий NO2 в раннем младенчестве был связан с меньшим нарушением, связанным со сном, но взаимодействие NO2 с неблагоприятными переживаниями указывало на большее нарушение при их большем числе; в остальном связей почти не найдено."
+ },
+ {
+  "chunk_id": "PMC12648271",
+  "question": "How comprehensively do published clinical guidance documents on interstitial lung disease cover aspects of care beyond diagnosis and drug therapy?",
+  "answer": "Of 79 documents reviewed, most focused on aetiology and diagnosis, while only about a third covered behavioural or lifestyle factors and 28% covered extrapulmonary morbidities, leaving content gaps outside diagnosis and pharmacotherapy.",
+  "question_ru": "Насколько полно опубликованные клинические руководства по интерстициальным заболеваниям лёгких охватывают аспекты помощи помимо диагностики и лекарственной терапии?",
+  "summary_ru": "Систематический обзор оценил 79 клинических руководящих документов по интерстициальным заболеваниям лёгких, опубликованных в 2011–2025 годах. Большинство посвящено этиологии и диагностике, тогда как внелёгочные заболевания (28%) и образ жизни (34%) освещены слабо.",
+  "answer_ru": "Из 79 документов большинство сосредоточено на этиологии и диагностике, а поведенческие факторы охвачены примерно в трети, внелёгочная патология — в 28%, поэтому за пределами диагностики и фармакотерапии есть пробелы."
+ },
+ {
+  "chunk_id": "PMC12666347",
+  "question": "Are objectively measured physical activity and sleep duration related to executive function in children and teenagers with ADHD?",
+  "answer": "Yes. Higher moderate-to-vigorous activity and longer sleep duration were significantly correlated with better overall executive functions, and activity was also negatively associated with psychopathology.",
+  "question_ru": "Связаны ли объективно измеренные физическая активность и продолжительность сна с исполнительными функциями у детей и подростков с СДВГ?",
+  "summary_ru": "Систематический обзор и метаанализ 13 исследований (738 детей и подростков с СДВГ) оценил связь акселерометрической активности и длительности сна с показателями здоровья. Умеренная и высокая активность и более долгий сон коррелировали с лучшими исполнительными функциями, а активность — с меньшей психопатологией.",
+  "answer_ru": "Да. Более высокая умеренная и интенсивная активность и более долгий сон значимо коррелировали с лучшими исполнительными функциями, а активность также отрицательно связана с психопатологией."
+ },
+ {
+  "chunk_id": "PMC12723812",
+  "question": "How do differing scoring definitions of partial airflow reduction events change the diagnosis of central versus obstructive sleep-disordered breathing in heart failure?",
+  "answer": "Inconsistent hypopnoea definitions across guidelines, and the distinction between central and obstructive hypopnoeas, substantially affect classification and may lead to inappropriate treatment, so standardised, heart-failure-specific scoring is advocated.",
+  "question_ru": "Как различия в определениях частичного снижения воздушного потока меняют диагностику центральных и обструктивных нарушений дыхания во сне при сердечной недостаточности?",
+  "summary_ru": "Обзор рассматривает влияние различий в определениях гипопноэ и разграничения центральных и обструктивных гипопноэ на диагностику нарушений дыхания во сне при сердечной недостаточности. Авторы обосновывают стандартизацию подсчёта гипопноэ и разработку методик, специфичных для сердечной недостаточности.",
+  "answer_ru": "Несогласованные определения гипопноэ в руководствах и различение центральных и обструктивных гипопноэ существенно влияют на классификацию и могут вести к неверным показаниям к лечению, поэтому нужна стандартизация и методики для сердечной недостаточности."
+ },
+ {
+  "chunk_id": "PMC12797748",
+  "question": "Does teeth grinding during sleep influence snoring patterns in adults who snore without sleep apnea?",
+  "answer": "Snore trains were not shortened by bruxism, but in patients with bruxism the snore index was higher in NREM stage 1 and lower in NREM stages 2 and 3 in the non-supine position, suggesting an effect on upper airway dynamics.",
+  "question_ru": "Влияет ли скрежет зубами во сне на характер храпа у взрослых, храпящих без апноэ?",
+  "summary_ru": "По данным полисомнографии 2018–2025 годов сравнили взрослых с первичным храпом с бруксизмом и без него по индексу эпизодов бруксизма. Бруксизм не сокращал серии храпа, но увеличивал индекс храпа в N1 и снижал в N2 и N3 вне положения на спине, что указывает на влияние на динамику верхних дыхательных путей.",
+  "answer_ru": "Бруксизм не сокращал серии храпа, но у пациентов с ним индекс храпа был выше в стадии N1 и ниже в стадиях N2 и N3 вне положения на спине, что говорит о влиянии на динамику верхних дыхательных путей."
+ },
+ {
+  "chunk_id": "PMC12798309",
+  "question": "What psychological problems and protective or risk factors have been reported in children and adolescents forced to flee conflict?",
+  "answer": "Depression, PTSD and anxiety were the main problems, along with sleep disturbances and nightmares, which did not fade over time. Mental health services and religious activities helped, while prior trauma, female sex, poverty, abuse and separation worsened outcomes.",
+  "question_ru": "Какие психологические проблемы и защитные или рискованные факторы описаны у детей и подростков, вынужденных бежать от конфликта?",
+  "summary_ru": "Обзор-картирование 27 исследований из 4548 выявил, что главные проблемы вынужденно перемещённых детей — депрессия, ПТСР и тревога, а также нарушения сна и кошмары. Благоприятно влияли службы психического здоровья и религиозные практики, а неблагоприятно — прежняя травма, женский пол, бедность, жестокое обращение и разлука; ряд психотерапий был эффективен.",
+  "answer_ru": "Основными проблемами были депрессия, ПТСР и тревога, а также нарушения сна и кошмары, не ослабевавшие со временем. Помогали службы психического здоровья и религиозные практики, а ухудшали — прежняя травма, женский пол, бедность, жестокое обращение и разлука."
+ },
+ {
+  "chunk_id": "PMC12980799",
+  "question": "How do sleep duration, fatigue and trouble sleeping change between the teenage years and early adulthood, and do they differ by sex or income?",
+  "answer": "Weekday sleep was slightly longer in young adulthood (8.3 vs 8.1 hours), but more young adults reported fatigue and trouble sleeping, and females and the low socioeconomic group reported more of both.",
+  "question_ru": "Как меняются продолжительность сна, усталость и трудности со сном от подросткового возраста к ранней взрослости и различаются ли они по полу или доходу?",
+  "summary_ru": "В лонгитюдном исследовании 1559 участников, опрошенных в среднем в 14,3 и 22,0 года, сравнивали сон в будни и выходные, усталость и трудности со сном. Продолжительность сна в будни немного выросла, но усталость и трудности со сном стали чаще, особенно у женщин и в группе с низким социально-экономическим статусом.",
+  "answer_ru": "Сон в будни в молодом возрасте был чуть дольше (8,3 против 8,1 часа), но больше молодых людей сообщали об усталости и трудностях со сном, причём женщины и группа с низким статусом — чаще."
+ },
+ {
+  "chunk_id": "PMC12999263",
+  "question": "Which environmental exposures have been implicated in the rising incidence of ulcerative colitis and Crohn's disease?",
+  "answer": "The review covers early-life influences, diet and nutrition, urbanization and air pollution, smoking, appendectomy, medications, psychological stress, sleep, and latitude and geography as environmental factors in IBD.",
+  "question_ru": "Какие факторы окружающей среды связывают с ростом заболеваемости язвенным колитом и болезнью Крона?",
+  "summary_ru": "Обзор обобщает современные данные о факторах среды при воспалительных заболеваниях кишечника, учитывая генетику, микробиом и иммунитет. Рассмотрены факторы раннего детства, питание, урбанизация и загрязнение воздуха, курение, аппендэктомия, лекарства, стресс, сон, широта и география.",
+  "answer_ru": "Обзор охватывает факторы раннего детства, питание, урбанизацию и загрязнение воздуха, курение, аппендэктомию, лекарства, психологический стресс, сон, а также широту и географию как средовые факторы ВЗК."
+ },
+ {
+  "chunk_id": "PMC7052550",
+  "question": "Does adding palatal and pharyngeal reconstruction to adenotonsillectomy improve outcomes in children with obstructive sleep apnea?",
+  "answer": "The cure rate was higher with the added procedure, though not significantly. It reduced postoperative bleeding and fever and swallowing pain, and was considered simple, safe and effective.",
+  "question_ru": "Улучшает ли добавление пластики мягкого нёба и глотки к аденотонзиллэктомии исходы у детей с обструктивным апноэ сна?",
+  "summary_ru": "150 детей с храпом и подтверждённым по полисомнографии апноэ сна случайно разделили на группы: аденотонзиллэктомия с пластикой мягкого нёба и без неё. Эффективность в группе с пластикой была выше, но без статистической значимости, при меньшем числе кровотечений, лихорадки и меньшей боли при глотании.",
+  "answer_ru": "Доля излечения была выше при дополнительной процедуре, но недостоверно. Она снижала послеоперационные кровотечения, лихорадку и боль при глотании и признана простой, безопасной и эффективной."
+ },
+ {
+  "chunk_id": "PMC7145832",
+  "question": "How does brain wave power during non-REM sleep differ between people who only snore and those with obstructive sleep apnea?",
+  "answer": "Delta and beta power during NREM sleep were higher in the OSA group than in simple snorers, and beta power correlated with apnoea-hypopnoea index.",
+  "question_ru": "Чем различается мощность мозговых волн в медленной фазе сна у людей, которые только храпят, и у пациентов с обструктивным апноэ сна?",
+  "summary_ru": "Сравнили спектральную плотность мощности ЭЭГ в NREM-сне у 42 пациентов с простым храпом и 129 с обструктивным апноэ с поправкой на возраст и пол. У группы с апноэ были выше мощность дельта- и бета-ритмов, а бета-мощность коррелировала с индексом апноэ-гипопноэ.",
+  "answer_ru": "Мощность дельта- и бета-ритмов в NREM-сне была выше в группе апноэ, чем у простых храпунов, а бета-мощность коррелировала с индексом апноэ-гипопноэ."
+ },
+ {
+  "chunk_id": "PMC7189682",
+  "question": "How can wide-field calcium imaging in mice under anesthesia and a simulator be used to analyze propagation of cortical slow oscillations?",
+  "answer": "Wide-field fluorescence imaging of GCaMP6f mice under ketamine was analyzed with a pipeline quantifying wave propagation, and a simulator reproducing several observed features was used to calibrate and validate the analysis.",
+  "question_ru": "Как широкопольная кальциевая визуализация у мышей под наркозом и симулятор могут использоваться для анализа распространения медленных корковых колебаний?",
+  "summary_ru": "Широкопольной флуоресцентной микроскопией у трансгенных мышей с индикатором GCaMP6f под кетаминовым наркозом изучали распространение медленных волн. Разработаны конвейер анализа и компьютерный симулятор, воспроизводящий признаки наблюдаемых волн и служащий для калибровки анализа.",
+  "answer_ru": "Широкопольную флуоресцентную визуализацию мышей с GCaMP6f под кетамином анализировали конвейером, количественно описывающим распространение волн, а симулятор, воспроизводящий ряд наблюдаемых признаков, служил калибровкой и проверкой анализа."
+ },
+ {
+  "chunk_id": "PMC7358209",
+  "question": "How common is poor sleep among soldiers stationed in remote border regions and extreme cold, and how does it affect their quality of life?",
+  "answer": "40.9% of 489 personnel reported poor sleep quality, and sleep scores correlated negatively with quality of life, especially physical and social functioning.",
+  "question_ru": "Насколько распространён плохой сон у военнослужащих в отдалённых приграничных районах и при сильном холоде и как он влияет на качество жизни?",
+  "summary_ru": "В опросе 489 военнослужащих пограничных и холодных районов Китая использовали PSQI, шкалы совладания, тревоги и SF-36. Плохое качество сна выявлено у 40,9%, оно отрицательно коррелировало с качеством жизни; предикторами низкого физического компонента были тревога, семейное положение, образование и показатель PSQI.",
+  "answer_ru": "Плохое качество сна отмечено у 40,9% из 489 военнослужащих, и оно отрицательно коррелировало с качеством жизни, особенно физическим и социальным функционированием."
+ },
+ {
+  "chunk_id": "PMC7384535",
+  "question": "What proportion of Colombian university undergraduates sleep poorly, and which habits are linked to worse or better sleep?",
+  "answer": "58.9% had poor sleep quality. Smoking and eating in bed were associated with poor sleep, while sleeping at the same time daily and eating breakfast five or more days weekly were protective.",
+  "question_ru": "Какая доля колумбийских студентов плохо спит и какие привычки связаны с худшим или лучшим сном?",
+  "summary_ru": "В поперечном исследовании 414 студентов университета в Боготе качество сна оценивали по PSQI. Плохой сон выявлен у 58,9%; с ним были связаны курение и еда в постели, а защитными были засыпание в одно время и завтрак 5 и более дней в неделю.",
+  "answer_ru": "Плохой сон отмечен у 58,9%. Курение и еда в постели были связаны с плохим сном, а засыпание в одно и то же время и завтрак пять и более дней в неделю — защитными факторами."
+ },
+ {
+  "chunk_id": "PMC7387309",
+  "question": "What mental health problems did hospitalized coronavirus patients in Shanghai experience and how were psychiatric consultations used to treat them?",
+  "answer": "25.5% of 329 patients received psychiatric consultation, mostly for sleep disorders, anxiety and depressive symptoms. 86.9% received psychotropic drugs and most discharged patients had recovered.",
+  "question_ru": "Какие проблемы психического здоровья были у госпитализированных пациентов с коронавирусом в Шанхае и как использовались психиатрические консультации для их лечения?",
+  "summary_ru": "Ретроспективно проанализированы записи 329 пациентов с COVID-19 в Шанхае; психиатрическая консультация проведена у 25,5%, чаще у тяжёлых больных. Преобладали нарушения сна, тревога и депрессия; 86,9% получили психотропные препараты, а у 79% выписанных проблемы разрешились.",
+  "answer_ru": "Психиатрическую консультацию получили 25,5% из 329 пациентов, чаще из-за нарушений сна, тревоги и депрессивных симптомов. 86,9% назначили психотропные препараты, и большинство выписанных выздоровели."
+ },
+ {
+  "chunk_id": "PMC7445848",
+  "question": "Is poor sleep during a cardiac unit stay associated with unplanned return to hospital within 30 days?",
+  "answer": "Objective total sleep time did not differ, but readmitted patients reported significantly poorer sleep quality on the Pittsburgh Sleep Quality Index.",
+  "question_ru": "Связан ли плохой сон во время пребывания в кардиологическом отделении с незапланированной повторной госпитализацией в течение 30 дней?",
+  "summary_ru": "В пилотном исследовании 75 пациентов блока коронарной терапии сон измеряли актиграфом и анкетой PSQI и отслеживали повторные госпитализации за 30 дней. Общее время сна не различалось, но у повторно госпитализированных субъективное качество сна было значимо хуже.",
+  "answer_ru": "Объективное общее время сна не различалось, но у повторно госпитализированных пациентов качество сна по индексу Питтсбурга было значимо хуже."
+ },
+ {
+  "chunk_id": "PMC7468850",
+  "question": "Are plant-based or meat-heavy eating patterns in teenagers associated with later sleep timing and duration measured by actigraphy?",
+  "answer": "A plant-based and lean protein pattern was linked to earlier sleep timing and shorter weekend sleep, and an eggs, milk and refined grain pattern to earlier timing, while a meat and starchy pattern was related to higher social jetlag.",
+  "question_ru": "Связаны ли растительные или мясные пищевые паттерны у подростков со временем и продолжительностью сна, измеренными актиграфией, спустя два года?",
+  "summary_ru": "В когорте 458 подростков из Мехико пищевые паттерны по опроснику частоты питания сопоставляли с актиграфией сна через 2 года. Растительный паттерн с постным белком был связан с более ранним засыпанием, яичный и молочный — также с ранним, а мясной и крахмалистый — с большим социальным джетлагом.",
+  "answer_ru": "Растительный паттерн с постным белком был связан с более ранним временем сна и более короткой продолжительностью в выходные, яичный-молочный — с более ранним временем, а мясной и крахмалистый — с более высоким социальным джетлагом."
+ },
+ {
+  "chunk_id": "PMC7475652",
+  "question": "What changes in brain functional connectivity accompany spinal direct current stimulation therapy for restless legs syndrome?",
+  "answer": "Stimulation improved sleep and symptoms and altered resting-state activity: lower fALFF in the right anterior insula, lower ReHo in the supplementary motor area, higher degree centrality in the left primary visual cortex and lower in the right posterior cerebellum.",
+  "question_ru": "Какие изменения функциональной связности мозга сопровождают терапию постоянным током на спинной мозг при синдроме беспокойных ног?",
+  "summary_ru": "У 15 пациентов с идиопатическим синдромом беспокойных ног и 20 здоровых контролей с помощью фМРТ покоя изучали эффект чрескожной спинальной стимуляции постоянным током. Лечение улучшило сон и симптомы и нормализовало паттерны активности в островке, дополнительной моторной коре, зрительной коре и мозжечке.",
+  "answer_ru": "Стимуляция улучшила сон и симптомы и изменила активность покоя: снизились fALFF в правом переднем островке, ReHo в дополнительной моторной области и степень центральности в правом заднем мозжечке, а в левой первичной зрительной коре она выросла."
+ },
+ {
+  "chunk_id": "PMC7487845",
+  "question": "How satisfied were migraine patients with long-term fremanezumab, and did they prefer quarterly or monthly dosing?",
+  "answer": "Satisfaction was high (mean 6.1 of 7), 69.2% preferred quarterly dosing, and patients reported improved anxiety, sleep quality and time with others.",
+  "question_ru": "Насколько пациенты с мигренью были удовлетворены длительным лечением фреманезумабом и какой режим дозирования они предпочитали — раз в квартал или ежемесячно?",
+  "summary_ru": "После 52-недельного расширенного исследования 253 пациента с мигренью ответили на анкету об удовлетворённости и предпочтениях. Удовлетворённость была высокой (6,1 из 7), 69,2% предпочли квартальное дозирование, и многие отметили улучшение тревоги, сна и общения.",
+  "answer_ru": "Удовлетворённость была высокой (в среднем 6,1 из 7), 69,2% предпочли квартальное дозирование, а пациенты сообщали об улучшении тревоги, качества сна и времени с близкими."
+ },
+ {
+  "chunk_id": "PMC7502839",
+  "question": "Is habitual sleep duration in healthy young adults linked to white matter integrity and cognitive performance?",
+  "answer": "Yes. Shorter sleep was associated with reduced fractional anisotropy in the left superior longitudinal fasciculus, which mediated the link between sleep duration and cognition; subjective sleep quality showed no such association.",
+  "question_ru": "Связана ли привычная продолжительность сна у здоровых молодых взрослых с целостностью белого вещества и когнитивными показателями?",
+  "summary_ru": "У 1065 участников Human Connectome Project сопоставляли диффузионно-тензорную МРТ, когнитивные тесты и PSQI. Более короткий сон был связан со снижением фракционной анизотропии в левом верхнем продольном пучке, который опосредовал связь сна с когнитивными функциями; субъективное качество сна такой связи не показало.",
+  "answer_ru": "Да. Более короткий сон был связан со сниженной фракционной анизотропией в левом верхнем продольном пучке, который опосредовал связь длительности сна с познанием; субъективное качество сна такой связи не имело."
+ },
+ {
+  "chunk_id": "PMC7512220",
+  "question": "What do proteome differences in white blood cells reveal about energy metabolism in chronic fatigue syndrome patients?",
+  "answer": "Differentially expressed proteins involved mitochondrial function, oxidative phosphorylation and redox regulation, supporting a model of deficient ATP production compensated by upstream pathways and raised oxidative stress.",
+  "question_ru": "Что различия в протеомах лейкоцитов говорят об энергетическом обмене у пациентов с синдромом хронической усталости?",
+  "summary_ru": "Методом SWATH-MS изучили протеомы мононуклеаров периферической крови у небольшой группы пациентов с ME/CFS и контролей. Дифференциально экспрессированные белки (60, а в подгруппе 99) были связаны с функцией митохондрий, окислительным фосфорилированием и редокс-регуляцией, что говорит о дефиците АТФ и окислительном стрессе.",
+  "answer_ru": "Дифференциально экспрессированные белки были связаны с функцией митохондрий, окислительным фосфорилированием и редокс-регуляцией, что поддерживает модель дефицита производства АТФ с компенсацией и повышенным окислительным стрессом."
+ },
+ {
+  "chunk_id": "PMC7708305",
+  "question": "Does sleeping fewer hours explain gum inflammation and periodontal problems in people who work night shifts?",
+  "answer": "No. Night-shift workers had shorter sleep, lower salivary melatonin and worse oral inflammation and periodontal measures, but sleep duration was not related to those periodontal and inflammatory outcomes.",
+  "question_ru": "Объясняет ли более короткий сон воспаление дёсен и пародонтальные проблемы у людей, работающих в ночную смену?",
+  "summary_ru": "Сравнили 27 работников ночных смен и 27 работающих днём по глубине кармана, кровоточивости и слюнным маркерам (мелатонин, MDA, TNF-α). У ночных работников сон был короче, мелатонин ниже, воспаление и пародонтальные показатели хуже, но длительность сна с ними не была связана.",
+  "answer_ru": "Нет. У работников ночных смен сон был короче, мелатонин в слюне ниже, а воспаление и пародонтальные показатели хуже, но продолжительность сна не была связана с этими исходами."
+ },
+ {
+  "chunk_id": "PMC7754116",
+  "question": "What are the long-term outcomes of a single-stage skull advancement protocol for children born with Saethre–Chotzen craniosynostosis?",
+  "answer": "A single one-stage fronto-orbital advancement prevented intracranial hypertension in 80% of 32 patients, and an aberrant transverse sinus was associated with papilledema.",
+  "question_ru": "Каковы отдалённые исходы протокола одноэтапного выдвижения лобно-глазничного комплекса у детей с краниосиностозом Сетре–Хоцена?",
+  "summary_ru": "Оценили долгосрочные результаты протокола лечения 32 пациентов с синдромом Сетре–Хоцена, родившихся в 1992–2017 годах (окружность головы, глазное дно, нейровизуализация, полисомнография). Одноэтапное выдвижение предотвратило внутричерепную гипертензию у 80%, а аномальный поперечный синус был связан с отёком диска зрительного нерва.",
+  "answer_ru": "Однократное одноэтапное лобно-глазничное выдвижение предотвратило внутричерепную гипертензию у 80% из 32 пациентов, а аберрантный поперечный синус был связан с отёком диска зрительного нерва."
+ },
+ {
+  "chunk_id": "PMC7754482",
+  "question": "Do short-acting anaesthetics lessen the postoperative worsening of sleep apnoea compared with standard agents after hip replacement?",
+  "answer": "No. Supine apnoea-hypopnoea index on the first and third postoperative nights did not differ between desflurane-remifentanil and sevoflurane-fentanyl anaesthesia.",
+  "question_ru": "Уменьшают ли короткодействующие анестетики послеоперационное ухудшение апноэ сна по сравнению со стандартными препаратами после эндопротезирования бедра?",
+  "summary_ru": "В рандомизированном тройном слепом исследовании 60 пациентов с эндопротезированием тазобедренного сустава получили десфлуран-ремифентанил или севофлуран-фентанил, апноэ оценивали полиграфией до операции и в 1-ю и 3-ю ночи после. Индексы апноэ-гипопноэ значимо не различались, поэтому рекомендации нужно пересмотреть.",
+  "answer_ru": "Нет. Индекс апноэ-гипопноэ в положении на спине в первую и третью послеоперационные ночи не различался между анестезией десфлуран-ремифентанил и севофлуран-фентанил."
+ },
+ {
+  "chunk_id": "PMC7822764",
+  "question": "Does spa-based water therapy add benefit to standard physiotherapy for shoulder rotator cuff tendon problems?",
+  "answer": "Yes. Adding balneotherapy to physical therapy gave additional improvements in shoulder range of motion, pain, handgrip strength, function and quality of life in subacute supraspinatus tendinopathy.",
+  "question_ru": "Даёт ли водолечение дополнительную пользу к стандартной физиотерапии при поражении сухожилий вращательной манжеты плеча?",
+  "summary_ru": "В рандомизированном исследовании 90 пациентов с подострой тендинопатией надостной мышцы одна группа получала физиотерапию (TENS, тепло, ультразвук, упражнения), другая — то же плюс бальнеотерапию. Добавление бальнеотерапии дало дополнительное улучшение объёма движений, боли, силы хвата, функции и качества жизни.",
+  "answer_ru": "Да. Добавление бальнеотерапии к физиотерапии дало дополнительное улучшение объёма движений в плече, боли, силы хвата, функции и качества жизни при подострой тендинопатии надостной мышцы."
+ },
+ {
+  "chunk_id": "PMC7956377",
+  "question": "What behavioral effects does oral intake of plant seed-derived vesicles have in rats with reduced dopamine transporter expression?",
+  "answer": "Treated heterozygous rats were more active early in the light period, suggesting delayed sleep, wild-type rats showed more depressive behavior in the swim test, and hemoglobin and hematocrit changed in opposite directions in the genotypes.",
+  "question_ru": "Какое влияние на поведение оказывает приём внутрь везикул из семян растения у крыс со сниженной экспрессией транспортёра дофамина?",
+  "summary_ru": "Крысам Wistar-DAT дикого типа и гетерозиготным по гену DAT два месяца давали микровезикулы из семян моринги. У гетерозигот отмечена повышенная двигательная активность в начале светлого периода (задержка сна), у дикого типа — более депрессивное поведение в тесте плавания, а гемоглобин и гематокрит менялись разнонаправленно.",
+  "answer_ru": "Леченые гетерозиготные крысы были активнее в начале светлого периода, что говорит о задержке сна, крысы дикого типа проявляли больше депрессивного поведения в тесте плавания, а гемоглобин и гематокрит изменялись в противоположных направлениях."
+ },
+ {
+  "chunk_id": "PMC8069491",
+  "question": "Do people who survived oral cancer for five years have worse sleep, anxiety and depression than healthy matched controls?",
+  "answer": "Yes. Survivors had significantly higher sleep disturbance, sleepiness, anxiety, depression and pain scores, with impaired subjective sleep quality, sleep latency and daytime dysfunction.",
+  "question_ru": "Хуже ли спят и сильнее ли тревожатся и подавлены люди, пять лет прожившие после рака полости рта, по сравнению со здоровыми подобранными контролями?",
+  "summary_ru": "50 выживших после рака полости рта (пять лет) сравнили с 50 здоровыми по PSQI, шкале Эпворт, шкалам Гамильтона для депрессии и тревоги и шкалам боли. Все показатели были значимо выше у выживших, особенно нарушены субъективное качество сна, латентность и дневная дисфункция.",
+  "answer_ru": "Да. У выживших были значимо выше баллы нарушений сна, сонливости, тревоги, депрессии и боли, с нарушением субъективного качества сна, латентности и дневной дисфункции."
+ },
+ {
+  "chunk_id": "PMC8262326",
+  "question": "Can transplanting washed gut bacteria reverse the sleep loss and stress changes caused by extended night lighting in tree shrews?",
+  "answer": "Yes. Extending light at night caused weight loss, behavior changes, reduced sleep and higher urinary cortisol, and these were rescued by washed microbiota transplantation or ketamine, with a longer-lasting effect for the transplantation.",
+  "question_ru": "Может ли пересадка отмытой кишечной микробиоты устранить потерю сна и стрессовые изменения, вызванные продлённым ночным освещением у тупай?",
+  "summary_ru": "Пятнадцати самцам тупай на четыре часа продлевали освещение ночью, моделируя позднее бодрствование людей. Это вызвало потерю веса, поведенческие изменения, сокращение сна и рост кортизола в моче; трансплантация отмытой микробиоты и кетамин устраняли эти изменения, причём эффект трансплантации был стабильнее.",
+  "answer_ru": "Да. Продление света ночью вызывало потерю веса, поведенческие сдвиги, сокращение сна и рост кортизола в моче, а трансплантация отмытой микробиоты или кетамин их устраняли, причём эффект трансплантации держался дольше."
+ },
+ {
+  "chunk_id": "PMC8341641",
+  "question": "How does exposure to ethanol during larval development affect adult fruit fly sleep and gene expression in the brain?",
+  "answer": "Flies raised on ethanol medium had reduced viability, lower ethanol sensitivity and disrupted sleep and activity, with sexually dimorphic brain gene expression changes resembling those after cocaine consumption.",
+  "question_ru": "Как воздействие этанола в период развития личинок влияет на сон взрослых плодовых мушек и экспрессию генов в мозге?",
+  "summary_ru": "Взрослых дрозофил, развивавшихся на среде с этанолом, изучали на жизнеспособность, чувствительность к алкоголю, сон и активность, а в мозге проводили РНК-секвенирование одиночных клеток. Выявлены сниженная жизнеспособность, нарушения сна и половой диморфизм экспрессии генов, сходный с эффектами кокаина.",
+  "answer_ru": "У мух, выращенных на этаноле, снижались жизнеспособность и чувствительность к этанолу и нарушались сон и активность; изменения экспрессии генов в мозге были половозависимыми и напоминали эффекты потребления кокаина."
+ },
+ {
+  "chunk_id": "PMC8379469",
+  "question": "Does excitotoxic injury explain the selective loss of orexin and other hypothalamic neurons in transgenic mouse models of Huntington disease?",
+  "answer": "No. Quinolinic acid injections did not affect orexin, MCH, CART or oxytocin neurons in either HD mouse model, so there was no support for excitotoxicity as the cause of hypothalamic neuronal loss.",
+  "question_ru": "Объясняет ли эксайтотоксическое повреждение избирательную потерю орексиновых и других гипоталамических нейронов у трансгенных мышей — моделей болезни Гентингтона?",
+  "summary_ru": "Исследовали чувствительность гипоталамуса к эксайтотоксину хинолиновой кислоте у мышей дикого типа и моделей R6/2 и BACHD. Нейроны MCH и CART чувствительны к кислоте у дикого типа, но у HD-мышей инъекции не влияли на орексиновые, MCH, CART и окситоциновые нейроны.",
+  "answer_ru": "Нет. Инъекции хинолиновой кислоты не влияли на орексиновые, MCH, CART и окситоциновые нейроны ни у одной из моделей, поэтому роль эксайтотоксичности в потере гипоталамических нейронов не подтвердилась."
+ },
+ {
+  "chunk_id": "PMC8391650",
+  "question": "How are physical activity, sedentary time and sleep related to adiposity and mental health in school-age children from Arabic-speaking countries?",
+  "answer": "Low physical activity and sleep and high sedentary time were unfavourably associated with adiposity, behavioural problems, depression and low self-esteem, while activity was favourably related to self-esteem and adiposity.",
+  "question_ru": "Как физическая активность, малоподвижность и сон связаны с ожирением и психическим здоровьем у школьников из арабоязычных стран?",
+  "summary_ru": "Систематический обзор 16 исследований (15 346 детей 5–12 лет из девяти стран) оценил связь 24-часового режима движения с показателями здоровья. Низкая активность и сон и высокая малоподвижность в целом были связаны с ожирением, поведенческими проблемами, депрессией и низкой самооценкой, а активность — с улучшением самооценки и показателей ожирения.",
+  "answer_ru": "Низкая физическая активность и сон и высокая малоподвижность были неблагоприятно связаны с ожирением, поведенческими проблемами, депрессией и низкой самооценкой, а активность благоприятно — с самооценкой и ожирением."
+ },
+ {
+  "chunk_id": "PMC8419528",
+  "question": "Why might a multimodal serotonergic antidepressant be useful for chronic nerve pain accompanied by mood and cognitive problems?",
+  "answer": "It inhibits the serotonin transporter and acts on several serotonin receptors, and in clinical studies it was effective in chronic orofacial pain with better tolerability and faster action than other antidepressants, making it a candidate for neuropathic pain in elderly patients with mood and cognitive impairment.",
+  "question_ru": "Почему мультимодальный серотонинергический антидепрессант может быть полезен при хронической нейропатической боли с нарушениями настроения и познания?",
+  "summary_ru": "Обзор представляет вортиоксетин, который ингибирует транспортёр серотонина, блокирует рецепторы 5-HT3, 5-HT1D и 5-HT7 и активирует 5-HT1A и 5-HT1B. В клинических исследованиях при хронической орофациальной боли он показал лучший ответ, переносимость и скорость действия, поэтому его считают кандидатом для нейропатической боли, особенно у пожилых.",
+  "answer_ru": "Он ингибирует транспортёр серотонина и действует на несколько серотониновых рецепторов, а при хронической орофациальной боли был эффективен, лучше переносился и действовал быстрее других антидепрессантов, поэтому подходит для нейропатической боли у пожилых с нарушениями настроения и познания."
+ },
+ {
+  "chunk_id": "PMC8502348",
+  "question": "What work and lifestyle factors are linked to fatigue among tugboat crew members working on a river in Indonesia?",
+  "answer": "Fatigue affected 40.2% of crew, and was associated with working over 72 hours per week, poor sleep quality and work-family conflict, but not with age, smoking, coffee or alcohol.",
+  "question_ru": "Какие рабочие и бытовые факторы связаны с усталостью у членов экипажа буксиров на реке в Индонезии?",
+  "summary_ru": "В поперечном исследовании 127 членов экипажей буксиров в порту Самарында усталость измеряли реакциометром и анкетами. Усталость выявлена у 40,2%; её определяли работа более 72 часов в неделю, плохой сон и конфликт работы и семьи, но не возраст, курение, кофе или алкоголь.",
+  "answer_ru": "Усталость была у 40,2% экипажа и была связана с работой более 72 часов в неделю, плохим качеством сна и конфликтом работы и семьи, но не с возрастом, курением, кофе или алкоголем."
+ },
+ {
+  "chunk_id": "PMC8555797",
+  "question": "Is there a free Python library for reading, visualizing and analyzing wrist-worn rest-activity recordings and detecting sleep periods?",
+  "answer": "Yes. The open-source package reads multiple data formats, quantifies rest-activity rhythm properties, visualizes sleep agendas, automatically detects rest periods and supports advanced signal processing.",
+  "question_ru": "Существует ли свободная библиотека на Python для чтения, визуализации и анализа записей покоя и активности с наручных устройств и определения периодов сна?",
+  "summary_ru": "Представлен открытый пакет на Python для визуализации и анализа данных актиграфии с несколькими алгоритмами определения сна и показателями ритма покоя-активности. Он читает разные форматы, автоматически выявляет периоды покоя и поддерживает продвинутую обработку сигналов.",
+  "answer_ru": "Да. Открытый пакет читает разные форматы данных, количественно описывает свойства ритма покоя-активности, визуализирует графики сна, автоматически определяет периоды покоя и поддерживает продвинутую обработку сигналов."
+ },
+ {
+  "chunk_id": "PMC8571439",
+  "question": "How does general anesthesia with target-controlled infusion alter neuronal oscillation power recorded in the subthalamic nucleus during Parkinson's surgery?",
+  "answer": "Propofol-remifentanil anesthesia increased delta, theta and alpha power of subthalamic neuronal activity compared with the awake technique, without differences in firing rate, burst index or clinical outcomes at 6 months.",
+  "question_ru": "Как общая анестезия с контролируемой по мишени инфузией меняет мощность нейронных колебаний в субталамическом ядре во время операции при болезни Паркинсона?",
+  "summary_ru": "Ретроспективно сравнили 68 пациентов с болезнью Паркинсона при стимуляции субталамического ядра: в состоянии сна (пропофол-ремифентанил) и бодрствования. Под пропофолом выросла мощность дельта-, тета- и альфа-ритмов, при отсутствии различий в частоте разрядов, индексе пачек и клинических исходах через 6 месяцев.",
+  "answer_ru": "Анестезия пропофол-ремифентанил повышала мощность дельта-, тета- и альфа-ритмов нейронной активности субталамического ядра по сравнению с бодрствованием без различий в частоте разрядов, индексе пачек и клинических исходах через 6 месяцев."
+ },
+ {
+  "chunk_id": "PMC8590646",
+  "question": "Can daytime electrical stimulation of the tongue with a mouth device reduce snoring and mild sleep apnea?",
+  "answer": "Yes. After six weeks of 20-minute daily use, snoring time fell by 48% on average, and in mild OSA the apnea-hypopnea index dropped from 9.8 to 4.7 per hour with minimal adverse effects.",
+  "question_ru": "Может ли дневная электростимуляция языка внутриротовым устройством уменьшить храп и лёгкое апноэ сна?",
+  "summary_ru": "В проспективном когортном исследовании 70 пациентов с нарушениями дыхания во сне использовали внутриротовое устройство для нервно-мышечной стимуляции по 20 минут в день 6 недель. Время храпа сократилось в среднем на 48%, а при лёгком апноэ индекс апноэ-гипопноэ снизился с 9,8 до 4,7 в час при минимальных побочных эффектах.",
+  "answer_ru": "Да. После шести недель ежедневного 20-минутного использования время храпа снизилось в среднем на 48%, а при лёгком апноэ индекс апноэ-гипопноэ упал с 9,8 до 4,7 в час при минимальных побочных эффектах."
+ },
+ {
+  "chunk_id": "PMC8671746",
+  "question": "Is short-sightedness associated with anxiety or depression in first-year university students during the coronavirus pandemic?",
+  "answer": "Myopia was associated with anxiety, with higher anxiety scores for greater degrees of myopia, but not with depression; shorter sleep time was associated with higher depression scores.",
+  "question_ru": "Связана ли близорукость с тревогой или депрессией у студентов-первокурсников университета во время пандемии коронавируса?",
+  "summary_ru": "В поперечном исследовании первокурсников Тяньцзиньского медицинского университета в 2020 году оценили распространённость тревоги (10,34%), депрессии (25,13%) и миопии (92,02%). Миопия была связана с тревогой, причём чем выше степень, тем выше балл, но не с депрессией; сокращение сна повышало балл депрессии.",
+  "answer_ru": "Близорукость была связана с тревогой (чем сильнее миопия, тем выше балл тревоги), но не с депрессией; более короткий сон был связан с более высоким баллом депрессии."
+ },
+ {
+  "chunk_id": "PMC8769857",
+  "question": "Can turmeric-derived curcumin help treat Alzheimer's disease and the consequences of sleep deprivation despite its poor solubility?",
+  "answer": "The review reports that curcumin significantly improves pathological processes in Alzheimer's disease, but low solubility and bioavailability limit its use, so new approaches beyond current nanoformulations are needed.",
+  "question_ru": "Может ли куркумин из куркумы помочь в лечении болезни Альцгеймера и последствий недосыпания, несмотря на плохую растворимость?",
+  "summary_ru": "Обзор обобщает данные о применении куркумина при болезни Альцгеймера и последствиях лишения сна, где нарушения сна — характерный симптом заболевания. Куркумин улучшает патологические процессы, но низкая растворимость и биодоступность ограничивают его, и нужны новые подходы.",
+  "answer_ru": "Обзор сообщает, что куркумин значимо улучшает патологический процесс при болезни Альцгеймера, но низкая растворимость и биодоступность ограничивают его применение, поэтому нужны новые подходы помимо нанорецептур."
+ },
+ {
+  "chunk_id": "PMC8775933",
+  "question": "Are different patterns of device use in bed at night linked to diet, sleep and body fat among adolescents?",
+  "answer": "Four patterns were found (no screens, mainly phone, TV plus portable devices, multiple portable devices). Most sleep and adiposity differences vanished after adjustment, but the TV plus devices group had a larger waist circumference.",
+  "question_ru": "Связаны ли разные паттерны использования устройств ночью с питанием, сном и жировой массой у подростков?",
+  "summary_ru": "У 273 подростков 10–16 лет выделили четыре кластера ночного просмотра экранов: без экранов, в основном телефон, ТВ и портативные устройства, несколько портативных устройств. Большинство различий по сну и ожирению исчезло после поправок, но у группы ТВ и устройств был больше обхват талии.",
+  "answer_ru": "Выделено четыре паттерна (без экранов, в основном телефон, ТВ и портативные устройства, несколько портативных устройств). Большинство различий сна и ожирения исчезло после поправок, но у группы ТВ с устройствами был больший обхват талии."
+ },
+ {
+  "chunk_id": "PMC8786795",
+  "question": "Which non-motor symptoms are linked to excessive daytime sleepiness in patients with multiple system atrophy?",
+  "answer": "Sleepiness was associated with higher fatigue, anxiety, depression and non-motor symptom burden, lower cognition and higher apnea-hypopnea index, but not with motor symptom severity.",
+  "question_ru": "Какие немоторные симптомы связаны с избыточной дневной сонливостью у пациентов с мультисистемной атрофией?",
+  "summary_ru": "У 66 китайских пациентов с мультисистемной атрофией сравнивали группы с сонливостью (27,3%) и без неё по шкалам немоторных симптомов, полисомнографии и логистической регрессии. Сонливость была связана с усталостью, тревогой, депрессией, когнитивными нарушениями и нарушением дыхания во сне, но не с моторной дисфункцией.",
+  "answer_ru": "Сонливость была связана с более высокой усталостью, тревогой, депрессией и общей выраженностью немоторных симптомов, более низкими когнитивными показателями и более высоким индексом апноэ-гипопноэ, но не с тяжестью моторных симптомов."
+ },
+ {
+  "chunk_id": "PMC8822304",
+  "question": "What risk factors predict how soon delirium appears and whether it recurs in intensive care patients, including lighting exposure?",
+  "answer": "Exposure only to artificial light, restraints, high nursing needs and longer stays raised delirium risk, earlier onset correlated with baseline sleep disturbance, and recurrence correlated with age over 65, high nursing needs and artificial light.",
+  "question_ru": "Какие факторы риска предсказывают, как быстро возникает делирий и повторяется ли он у пациентов реанимации, включая освещение?",
+  "summary_ru": "Ретроспективно проанализированы данные 4200 пациентов двух университетских центров с помощью моделей Кокса и дерева решений CHAID. Риск делирия повышали только искусственный свет, физические ограничения, высокая потребность в уходе и долгое пребывание; более быстрое начало связано с исходными нарушениями сна, а повторы — с возрастом старше 65 лет.",
+  "answer_ru": "Только искусственный свет, фиксация, высокая потребность в уходе и длительное пребывание повышали риск делирия, раннее начало коррелировало с исходными нарушениями сна, а повторы — с возрастом старше 65 лет, высокой потребностью в уходе и искусственным светом."
+ },
+ {
+  "chunk_id": "PMC8865846",
+  "question": "How does a data-driven computational model of hippocampal area CA3 generate sharp wave-ripples and forward or reverse sequence replay?",
+  "answer": "The chain-like recurrent excitatory structure formed during learning determines replay content and is essential for generating ripples, while bidirectional replay requires a symmetric plasticity rule together with cellular adaptation.",
+  "question_ru": "Как основанная на данных вычислительная модель области CA3 гиппокампа порождает острые волны-рябь и прямое или обратное воспроизведение последовательностей?",
+  "summary_ru": "Построена и смоделирована сетевая модель области CA3 гиппокампа, объясняющая механизмы острых волн-ряби и реплея последовательностей клеток места. Цепочечная структура возбуждающих связей, сформированная при обучении, определяет содержание реплея и необходима для ряби, а двунаправленный реплей требует симметричной пластичности и клеточной адаптации.",
+  "answer_ru": "Цепочечная структура рекуррентных возбуждающих связей, сформированная при обучении, определяет содержание реплея и необходима для генерации ряби, а двунаправленный реплей требует симметричного правила пластичности вместе с клеточной адаптацией."
+ },
+ {
+  "chunk_id": "PMC8959969",
+  "question": "Can an internet-based nursing management system with mindfulness training detect negative emotions in pregnant women and improve their sleep?",
+  "answer": "The system identified negative emotions with 89.7% accuracy and, through mindfulness interventions, improved sleep quality during pregnancy.",
+  "question_ru": "Может ли интернет-система сестринского управления с тренингом осознанности выявлять негативные эмоции у беременных и улучшать их сон?",
+  "summary_ru": "Создана платформа управления сестринской помощью в акушерстве и гинекологии, отслеживающая физические показатели и психическое состояние беременных и проводящая интервенции осознанности. Точность распознавания негативных эмоций составила 89,7%, а качество сна беременных улучшилось.",
+  "answer_ru": "Система выявляла негативные эмоции с точностью 89,7% и с помощью интервенций осознанности улучшала качество сна во время беременности."
+ },
+ {
+  "chunk_id": "PMC9012114",
+  "question": "How is the brain network organization of the occipital lobe altered in people with dream-enactment sleep disorder who have no other neurological disease?",
+  "answer": "Patients showed reduced global and local network efficiency, longer path length, lower occipital nodal efficiency and decreased occipital connectivity, with occipital efficiency correlating with attention test scores.",
+  "question_ru": "Как изменена организация мозговых сетей затылочной доли у людей с расстройством поведения в REM-сне без других неврологических заболеваний?",
+  "summary_ru": "С помощью фМРТ покоя и теории графов сравнили 21 пациента с изолированным расстройством поведения в REM-сне и 22 здоровых. У пациентов снижены глобальная и локальная эффективность сети, увеличена длина пути, снижена эффективность узлов затылочной доли и связность, а эффективность затылочной извилины коррелировала с тестом внимания TMT-A.",
+  "answer_ru": "У пациентов снижены глобальная и локальная эффективность сети, длиннее путь, ниже эффективность узлов затылочной доли и затылочная связность, а эффективность затылочной извилины коррелировала с баллами теста внимания."
+ },
+ {
+  "chunk_id": "PMC9021408",
+  "question": "What symptoms and outcomes occur in children who carry both CASPR2 and LGI1 autoantibodies?",
+  "answer": "Among 17 children, Morvan syndrome was the commonest phenotype, with dysautonomia, pain, sleep disorders and encephalopathy frequent; no tumors were found, and about 53% recovered completely with immunotherapy.",
+  "question_ru": "Какие симптомы и исходы наблюдаются у детей с одновременными аутоантителами к CASPR2 и LGI1?",
+  "summary_ru": "Описаны два пациента из детской больницы Чунцина и обзор литературы, всего 17 детей с двойными антителами к CASPR2 и LGI1. Чаще всего диагностировали синдром Морвана; преобладали дизавтономия, боль, нарушения сна и энцефалопатия, опухолей не было, а после иммунотерапии полностью выздоровели около 53%.",
+  "answer_ru": "Среди 17 детей чаще всего встречался синдром Морвана с дизавтономией, болью, нарушениями сна и энцефалопатией; опухолей не выявлено, и около 53% полностью выздоровели при иммунотерапии."
+ },
+ {
+  "chunk_id": "PMC9076297",
+  "question": "Does recurrent low oxygen exposure alter liver enzyme expression and slow elimination of the asthma drug aminophylline in an animal model of sleep apnea?",
+  "answer": "Yes. Intermittent hypoxia reduced hepatic CYP1A2 expression and raised aminophylline half-life and exposure, delaying its metabolism.",
+  "question_ru": "Меняет ли повторяющаяся гипоксия экспрессию ферментов печени и замедляет ли выведение препарата для лечения астмы аминофиллина в животной модели апноэ сна?",
+  "summary_ru": "На культуре клеток печени человека и в модели апноэ сна у кроликов изучили влияние перемежающейся гипоксии на CYP1A2 и фармакокинетику аминофиллина и варфарина. Гипоксия снижала экспрессию CYP1A2 и повышала период полувыведения и площадь под кривой аминофиллина, замедляя его метаболизм.",
+  "answer_ru": "Да. Перемежающаяся гипоксия снижала экспрессию CYP1A2 в печени и повышала период полувыведения и экспозицию аминофиллина, замедляя его метаболизм."
+ },
+ {
+  "chunk_id": "PMC9202518",
+  "question": "Can sleep-promoting drugs correct reduced sleep and behavioral abnormalities in a knockout mouse model of fragile X syndrome?",
+  "answer": "The hypnotics increased and caffeine decreased sleep duration as expected, but behavioral effects were limited: caffeine and DORA-22 reduced open-field activity regardless of genotype, and other effects were not apparent.",
+  "question_ru": "Могут ли снотворные препараты исправить сниженный сон и поведенческие нарушения у нокаутной мышиной модели синдрома ломкой X-хромосомы?",
+  "summary_ru": "Взрослым самцам мышей Fmr1 KO и дикого типа вводили три класса снотворных (DORA-22, рамелтеон, золпидем) и кофеин и оценивали сон и поведение. Снотворные увеличивали, а кофеин сокращал сон, но поведенческие эффекты были слабыми: кофеин и DORA-22 снижали активность в открытом поле независимо от генотипа.",
+  "answer_ru": "Снотворные, как и ожидалось, увеличивали сон, а кофеин сокращал, но поведенческие эффекты были ограничены: кофеин и DORA-22 снижали активность в открытом поле независимо от генотипа, остальные эффекты были неочевидны."
+ },
+ {
+  "chunk_id": "PMC9290304",
+  "question": "Does working shifts under low-blue hospital lighting affect nurses' sleep, sleepiness and caffeine use?",
+  "answer": "Sleep measures did not differ, but nurses reported 17% higher sleepiness during evening shifts in the blue-depleted light and drank slightly fewer caffeinated drinks during night shifts than under standard light.",
+  "question_ru": "Влияет ли работа в сменах при больничном освещении с пониженной долей синего на сон, сонливость и потребление кофеина у медсестёр?",
+  "summary_ru": "25 медсестёр больницы в Тронхейме две недели носили актиграф и вели дневники в двух световых условиях: с обеднённым синим светом и стандартном. Показатели сна не различались, но вечерняя сонливость в обеднённом свете была выше на 17%, а кофеиновых напитков в ночные смены при стандартном свете выпивали больше.",
+  "answer_ru": "Показатели сна не различались, но медсёстры сообщали о сонливости, большей на 17% в вечерние смены при освещении с пониженным синим, и пили чуть меньше кофеиновых напитков в ночные смены, чем при стандартном освещении."
+ },
+ {
+  "chunk_id": "PMC9291940",
+  "question": "How do surgery and general anaesthesia shift the timing of sleep and sleep quality in the days around an operation?",
+  "answer": "The midpoint of sleep advanced by about 40 minutes the night after surgery, and patients had lower subjective sleep quality, worse sleep efficiency and more daytime fatigue, with disruption lasting until six days after surgery.",
+  "question_ru": "Как операция и общая анестезия сдвигают время сна и меняют его качество в дни вокруг вмешательства?",
+  "summary_ru": "В проспективной когорте 94 пациентов, оперированных в плановом порядке под общей анестезией не менее 30 минут, оценивали хронотип и ритмы сна. Середина сна сместилась раньше примерно на 40 минут в ночь после операции, ухудшились субъективное качество и эффективность сна, а нарушения сохранялись до 6 дней после операции.",
+  "answer_ru": "Середина сна сместилась на раннее время примерно на 40 минут в ночь после операции; у пациентов было ниже субъективное качество сна, хуже эффективность и больше дневной усталости, а нарушения длились до шести дней после операции."
+ },
+ {
+  "chunk_id": "PMC9344896",
+  "question": "What drives life satisfaction in older Koreans who spend their time in a balanced way across daily activities, and how does their time use differ?",
+  "answer": "Among adults over 65, being younger, female, better educated, having lower care need, higher income and rural residence were linked to higher life satisfaction in the balanced group, and social participation showed the largest time-use difference between groups.",
+  "question_ru": "От чего зависит удовлетворённость жизнью у пожилых корейцев, сбалансированно распределяющих время между повседневными занятиями, и чем отличается использование ими времени?",
+  "summary_ru": "Проанализированы данные Корейского обследования использования времени 2014 года по 9228 участникам старше 65 лет, сгруппированные по восьми видам деятельности. Больше всего различались группы по социальному участию, а удовлетворённость жизнью в сбалансированной группе была выше у более молодых, женщин, более образованных, с меньшей потребностью в уходе, более высоким доходом и сельским проживанием.",
+  "answer_ru": "У людей старше 65 лет в сбалансированной группе более высокая удовлетворённость жизнью была у более молодых, женщин, более образованных, с меньшей потребностью в уходе, более высоким доходом и сельским проживанием, а наибольшее различие во времени между группами касалось социального участия."
+ },
+ {
+  "chunk_id": "PMC9353919",
+  "question": "Does anesthesia with intravenous propofol give better sleep on the first night after minor gynecologic day surgery than inhaled sevoflurane?",
+  "answer": "Yes. Global PSQI scores improved after propofol (from 4.9 to 3.3) but worsened after sevoflurane (from 5.5 to 6.5), and 80% of propofol patients versus 17% of sevoflurane patients reported improved sleep.",
+  "question_ru": "Обеспечивает ли внутривенная анестезия пропофолом лучший сон в первую ночь после малых гинекологических операций в день обращения, чем ингаляционный севофлуран?",
+  "summary_ru": "Сравнили 61 амбулаторную пациентку (ASA I–II) после малых гинекологических операций под пропофолом или севофлураном по индексу PSQI до и после операции. После пропофола показатель улучшился (4,9 до 3,3), после севофлурана ухудшился (5,5 до 6,5); улучшение сна отметили 80% против 17%.",
+  "answer_ru": "Да. Общий балл PSQI улучшился после пропофола (с 4,9 до 3,3) и ухудшился после севофлурана (с 5,5 до 6,5), а улучшение сна отметили 80% пациенток после пропофола и 17% после севофлурана."
+ },
+ {
+  "chunk_id": "PMC9357714",
+  "question": "Does the phlegm-resolving approach of traditional Chinese medicine improve apnea index and sleepiness when combined with CPAP in sleep apnea patients?",
+  "answer": "Yes. Across 13 trials with 882 patients, adding the phlegm-resolving method to CPAP or to health guidance improved the apnea-hypopnea index, Epworth score and lowest oxygen saturation more than controls, with few side effects.",
+  "question_ru": "Улучшает ли метод устранения мокроты традиционной китайской медицины индекс апноэ и сонливость в сочетании с CPAP у пациентов с апноэ сна?",
+  "summary_ru": "Метаанализ 13 рандомизированных исследований (882 пациента) оценил метод устранения мокроты традиционной китайской медицины при обструктивном апноэ сна. В сочетании с CPAP или с рекомендациями по здоровью он значимо улучшал индекс апноэ-гипопноэ, шкалу Эпворт и минимальную сатурацию при редких побочных эффектах.",
+  "answer_ru": "Да. По 13 исследованиям с 882 пациентами добавление метода к CPAP или к рекомендациям улучшало индекс апноэ-гипопноэ, шкалу Эпворт и минимальную сатурацию сильнее, чем в контроле, при редких побочных эффектах."
+ },
+ {
+  "chunk_id": "PMC9359118",
+  "question": "How did national healthcare attendances for mental health problems and sleep complaints change after the first coronavirus lockdown in England?",
+  "answer": "Mental health presentations fell sharply early in the pandemic, then after lockdown exceeded prepandemic levels in most services, with 10% above expected for NHS 111 and 21% for out-of-hours GP, and calls about sleep problems increased.",
+  "question_ru": "Как изменились обращения в национальную систему здравоохранения по поводу психических проблем и жалоб на сон после первого карантина из-за коронавируса в Англии?",
+  "summary_ru": "Ретроспективно оценили обращения по психическому здоровью в NHS 111, к врачам общей практики, в скорую и неотложную помощь с января 2019 по сентябрь 2020 с помощью анализа прерванных временных рядов. Обращения резко упали в начале пандемии, затем в большинстве служб превысили допандемийный уровень, а звонков о проблемах со сном стало больше.",
+  "answer_ru": "Обращения по психическому здоровью резко снизились в начале пандемии, а после карантина превысили допандемийный уровень в большинстве служб (на 10% выше ожидаемого для NHS 111 и на 21% для внеурочной службы врачей), также выросли звонки о проблемах со сном."
+ },
+ {
+  "chunk_id": "PMC9364121",
+  "question": "Does a nasal sedative before surgery reduce breathing complications in children having their tonsils and adenoids removed?",
+  "answer": "Intranasal dexmedetomidine reduced respiratory adverse events compared with saline (24.2% vs 40.8%), whereas intranasal midazolam increased them (56.5%).",
+  "question_ru": "Снижает ли назальный седативный препарат перед операцией дыхательные осложнения у детей при удалении миндалин и аденоидов?",
+  "summary_ru": "В рандомизированном двойном слепом исследовании 384 детей 0–12 лет перед тонзиллэктомией и аденоидэктомией получали интраназально мидазолам, дексмедетомидин или физраствор. Периоперационные респираторные осложнения встречались реже после дексмедетомидина (24,2%) и чаще после мидазолама (56,5%) по сравнению с плацебо (40,8%).",
+  "answer_ru": "Интраназальный дексмедетомидин снижал дыхательные осложнения по сравнению с физраствором (24,2% против 40,8%), а интраназальный мидазолам увеличивал их (56,5%)."
+ },
+ {
+  "chunk_id": "PMC9368592",
+  "question": "Is a bedtime story smartphone app feasible and acceptable for improving sleep in young children and their parents?",
+  "answer": "In a 10-day pre-post study of 25 parent-child pairs, child sleep habit scores were lower after using the audio app than at baseline and parent sleep showed a trend, suggesting potential.",
+  "question_ru": "Осуществимо ли и приемлемо ли мобильное приложение с историями на ночь для улучшения сна у маленьких детей и их родителей?",
+  "summary_ru": "В 10-дневном исследовании до и после 25 пар «родитель–ребёнок» (дети 3–8 лет) пять ночей использовали аудиоприложение с историей. Показатели нарушений сна у детей по SF-CSHQ стали ниже, чем на исходном уровне, а у родителей отмечена тенденция к улучшению сна.",
+  "answer_ru": "В 10-дневном исследовании 25 пар родитель–ребёнок показатели нарушений сна у детей после использования аудиоприложения были ниже исходных, а у родителей отмечалась тенденция, что говорит о потенциале приложения."
+ },
+ {
+  "chunk_id": "PMC9368707",
+  "question": "Does having both insomnia or other sleep disorders and depression raise the risk of developing cancer in a Taiwanese national database?",
+  "answer": "Yes. Sleep disorders were more common in cancer patients (adjusted OR 1.44), and patients with both sleep disorders and depression had a much higher cancer risk (adjusted OR 6.857).",
+  "question_ru": "Повышает ли сочетание нарушений сна и депрессии риск развития рака по национальной базе данных Тайваня?",
+  "summary_ru": "Из страховой базы Тайваня сравнили 105 071 пациента с раком и 420 284 подобранных без рака в 2000–2015 годах. Нарушения сна чаще встречались у больных раком (скорректированное отношение шансов 1,44), а сочетание нарушений сна и депрессии давало гораздо более высокий риск (6,857).",
+  "answer_ru": "Да. Нарушения сна чаще встречались у больных раком (скорректированное ОШ 1,44), а у пациентов с нарушениями сна и депрессией риск рака был значительно выше (ОШ 6,857)."
+ },
+ {
+  "chunk_id": "PMC9374363",
+  "question": "Which short-acting benzodiazepine and Z-drug hypnotics preserve sleep physiology and brain plasticity while modulating the stress system in insomnia?",
+  "answer": "Triazolam, brotizolam and eszopiclone may produce more physiological sleep, and triazolam, eszopiclone and zaleplon did not alter neuroplasticity in animal models; triazolam and eszopiclone may regulate the stress system.",
+  "question_ru": "Какие короткодействующие бензодиазепины и Z-препараты сохраняют физиологию сна и пластичность мозга, модулируя систему стресса при бессоннице?",
+  "summary_ru": "Нарративный обзор рассматривает влияние GABA-A-агонистов (короткодействующих бензодиазепиновых снотворных и Z-препаратов) на сон, нейропластичность и стресс-системы при бессоннице. Триазолам, бротизолам и эсзопиклон могут давать более физиологичный сон; триазолам, эсзопиклон и залеплон не нарушали нейропластичность у животных.",
+  "answer_ru": "Триазолам, бротизолам и эсзопиклон могут давать более физиологичный сон, а триазолам, эсзопиклон и залеплон не изменяли нейропластичность на моделях животных; триазолам и эсзопиклон могут регулировать систему стресса."
+ },
+ {
+  "chunk_id": "PMC9407786",
+  "question": "Do compression stockings worn overnight reduce lower leg swelling in students and shop cashiers?",
+  "answer": "The stockings had only minimal benefit for reducing shank circumference and caused relatively high discomfort and tightness, so wearing them for sleep may not be effective.",
+  "question_ru": "Уменьшают ли компрессионные чулки, надетые на ночь, отёк голени у студенток и кассиров магазинов?",
+  "summary_ru": "10 студенток и 10 кассиров тестировали компрессионные чулки для сна, измеряя окружность голени и субъективный дискомфорт после пробуждения. Чулки давали минимальное уменьшение окружности при высоком дискомфорте и ощущении стягивания, поэтому ношение для сна может быть неэффективным.",
+  "answer_ru": "Чулки давали лишь минимальное уменьшение окружности голени и вызывали относительно высокий дискомфорт и ощущение стягивания, поэтому ношение их во время сна может быть неэффективным."
+ },
+ {
+  "chunk_id": "PMC9459661",
+  "question": "Which patient characteristics and symptoms are associated with persistent smell loss among people with prolonged post-coronavirus illness in the Brazilian Amazon?",
+  "answer": "63.5% had olfactory dysfunction. Loss of taste was strongly associated with it, while headache and sleep disorders were inversely associated, and women and adults were most affected.",
+  "question_ru": "Какие характеристики пациентов и симптомы связаны с постоянной потерей обоняния у людей с затяжным постковидным состоянием в бразильской Амазонии?",
+  "summary_ru": "В поперечном исследовании 219 пациентов с постковидным синдромом в Амазонии у 63,5% выявлено нарушение обоняния по тесту CCCRC. С ним была связана потеря вкуса (ОШ 11,14), а головная боль и нарушения сна — обратно; чаще страдали женщины и взрослые.",
+  "answer_ru": "Нарушение обоняния было у 63,5%; с ним сильно связана потеря вкуса, а головная боль и нарушения сна — обратно, причём чаще страдали женщины и взрослые."
+ },
+ {
+  "chunk_id": "PMC9464283",
+  "question": "How fast and how durable is the efficacy of an IL-4 and IL-13 blocking antibody for moderate-to-severe eczema across adults, teenagers and children?",
+  "answer": "Phase 3 trials show improvements in as little as one week and sustained efficacy up to four years, with benefits for itch, sleep and quality of life and a generally favorable safety profile.",
+  "question_ru": "Насколько быстро и устойчиво действует антитело, блокирующее IL-4 и IL-13, при среднетяжёлой и тяжёлой экземе у взрослых, подростков и детей?",
+  "summary_ru": "Обзор фазы 3 исследований дупилумаба при атопическом дерматите у взрослых, подростков и детей от 6 лет. Улучшение наступает уже через неделю и сохраняется до 4 лет, помимо кожи улучшаются зуд, нарушения сна, боль и качество жизни, а профиль безопасности в целом благоприятный.",
+  "answer_ru": "Исследования фазы 3 показывают улучшение уже через неделю и устойчивую эффективность до четырёх лет, с пользой для зуда, сна и качества жизни и в целом благоприятным профилем безопасности."
+ },
+ {
+  "chunk_id": "PMC9532923",
+  "question": "Which groups of hypertensive patients should be tested for excess aldosterone production, including those with sleep apnea or atrial fibrillation?",
+  "answer": "Screening is recommended for stage 2-3 or drug-resistant hypertension, hypokalemia, adrenal incidentaloma, family history of early hypertension or stroke, and first-degree relatives of patients; sleep apnea and atrial fibrillation have also been linked to primary aldosteronism.",
+  "question_ru": "Каких групп пациентов с гипертонией следует обследовать на избыточную выработку альдостерона, включая людей с апноэ сна или фибрилляцией предсердий?",
+  "summary_ru": "Обзор обсуждает, кого обследовать на первичный альдостеронизм (5–10% гипертоников). Рекомендации включают гипертонию 2–3 стадии, резистентную гипертонию, гипокалиемию, инциденталому надпочечника, семейный анамнез и родственников первой линии; недавно показана связь с апноэ сна и фибрилляцией предсердий.",
+  "answer_ru": "Скрининг рекомендуется при гипертонии 2–3 стадии или резистентной, при гипокалиемии, инциденталоме надпочечника, семейном анамнезе ранней гипертонии или инсульта и у родственников первой линии; с первичным альдостеронизмом связывают также апноэ сна и фибрилляцию предсердий."
+ },
+ {
+  "chunk_id": "PMC9539084",
+  "question": "What is known about the stimulant-induced circadian rhythm in rodents that runs independently of the master clock in the hypothalamus?",
+  "answer": "It is generated by an oscillator that controls activity rhythms independently of the suprachiasmatic nucleus and does not require circadian genes. Its anatomical location is unknown, and it may regulate sleep-wake cycles.",
+  "question_ru": "Что известно о вызываемом стимуляторами циркадном ритме у грызунов, не зависящем от главных часов гипоталамуса?",
+  "summary_ru": "Обзор описывает методамфетамин-чувствительный циркадный осциллятор (MASCO), управляющий ритмами активности независимо от супрахиазматического ядра и без необходимости циркадных генов. Его локализация неизвестна, а генетические подходы на мутантных мышах могут помочь найти нейронную сеть; предполагается роль в регуляции цикла сна и бодрствования.",
+  "answer_ru": "Он порождается осциллятором, управляющим ритмами активности независимо от супрахиазматического ядра и без необходимости циркадных генов. Его анатомическая локализация неизвестна, и он может регулировать цикл сна и бодрствования."
+ },
+ {
+  "chunk_id": "PMC9557986",
+  "question": "What is the design of a crossover trial testing a pineal hormone against placebo for nerve pain that worsens at night?",
+  "answer": "Thirty adults with neuropathic pain will receive melatonin or placebo for 4 weeks each in a double-blind crossover with a 7-day washout, with mean daily pain intensity at maximally tolerated dose as the primary outcome.",
+  "question_ru": "Каков дизайн перекрёстного исследования гормона шишковидной железы против плацебо при нейропатической боли, усиливающейся ночью?",
+  "summary_ru": "Описан протокол двойного слепого плацебо-контролируемого перекрёстного исследования мелатонина у 30 взрослых с нейропатической болью. Каждый период длится 4 недели с 7-дневным отмыванием; первичный исход — средняя ежедневная интенсивность боли при максимально переносимой дозе.",
+  "answer_ru": "30 взрослых с нейропатической болью получат мелатонин или плацебо по 4 недели в двойном слепом перекрёстном дизайне с 7-дневным отмыванием, первичный исход — средняя ежедневная интенсивность боли при максимально переносимой дозе."
+ },
+ {
+  "chunk_id": "PMC9583651",
+  "question": "How do sleep loss and irregular schedules affect alertness and reaction time in pilots, long-haul truckers and astronauts?",
+  "answer": "Shorter sleep, short off-duty time and early-morning starts were associated with slower reaction times, more attention lapses and premature responses, with about 6 hours of sleep common in these workers.",
+  "question_ru": "Как недосыпание и нерегулярные графики влияют на бдительность и время реакции у пилотов, дальнобойщиков и астронавтов?",
+  "summary_ru": "Обзор-картирование 28 исследований о сне, усталости и работоспособности у пилотов, водителей грузовиков и астронавтов. Типичным был сон около 6 часов, нерегулярность графика, ранний старт и рискованные задачи ухудшали сон, а короткий сон и ранний старт были связаны с замедленной реакцией и пропусками внимания.",
+  "answer_ru": "Более короткий сон, короткое время отдыха и ранний старт были связаны с замедленной реакцией, большим числом пропусков внимания и преждевременными ответами; у таких работников типичен сон около 6 часов."
+ },
+ {
+  "chunk_id": "PMC9590674",
+  "question": "What factors are linked to severe anxiety and insomnia among depressed outpatients in Malaysia during the coronavirus pandemic?",
+  "answer": "More severe depressive symptoms were associated with more severe insomnia, while high anxiety was associated with younger age, greater insomnia severity and pandemic-related social media addiction.",
+  "question_ru": "Какие факторы связаны с выраженной тревогой и бессонницей у амбулаторных пациентов с депрессией в Малайзии во время пандемии коронавируса?",
+  "summary_ru": "В онлайн-исследовании 178 пациентов с депрессией университетского центра в Малайзии использовали GAD-7, MADRS-S, ISI и другие шкалы. Более тяжёлая депрессия была связана с более выраженной бессонницей, а высокая тревога — с молодым возрастом, тяжёлой бессонницей и зависимостью от соцсетей, связанной с COVID-19.",
+  "answer_ru": "Более тяжёлые депрессивные симптомы были связаны с более выраженной бессонницей, а высокая тревога — с молодым возрастом, большей тяжестью бессонницы и зависимостью от соцсетей, связанной с пандемией."
+ },
+ {
+  "chunk_id": "PMC9597146",
+  "question": "Is a nine-item questionnaire for problematic social media use psychometrically valid in a nationally representative sample of Dutch teenagers?",
+  "answer": "Yes. It showed a single underlying factor, good internal consistency, measurement invariance across subgroups and criterion validity, with higher scores linked to mental, school and sleep problems.",
+  "question_ru": "Психометрически ли валиден девятипунктный опросник проблемного использования соцсетей на национально репрезентативной выборке нидерландских подростков?",
+  "summary_ru": "На выборке 6626 нидерландских подростков 12–16 лет оценили психометрические свойства шкалы расстройства использования соцсетей. Выявлен один фактор, хорошая внутренняя согласованность, инвариантность измерения и критериальная валидность: более высокие баллы были связаны с проблемами психики, учёбы и сна.",
+  "answer_ru": "Да. Выявлен один фактор, хорошая внутренняя согласованность, инвариантность измерения в подгруппах и критериальная валидность, а более высокие баллы были связаны с психическими, школьными проблемами и нарушениями сна."
+ },
+ {
+  "chunk_id": "PMC9606586",
+  "question": "How is functional connectivity of cholinergic basal forebrain subregions altered in people with chronic insomnia compared with good sleepers?",
+  "answer": "Insomnia patients showed decreased connectivity between Ch_123 and the medial superior frontal gyrus and increased connectivity between the midbrain and Ch_4, the latter correlating negatively with anxiety scores.",
+  "question_ru": "Как изменена функциональная связность подобластей холинергического базального отдела переднего мозга у людей с хронической бессонницей по сравнению с хорошо спящими?",
+  "summary_ru": "С помощью фМРТ покоя сравнили 102 пациента с инсомнией и 96 здоровых. При инсомнии связность между Ch_123 и медиальной верхней лобной извилиной снижена, а между средним мозгом и Ch_4 повышена, причём последнее отрицательно коррелировало с тревогой.",
+  "answer_ru": "У пациентов с бессонницей снижена связность между Ch_123 и медиальной верхней лобной извилиной и повышена между средним мозгом и Ch_4, причём последняя отрицательно коррелировала с баллом тревоги."
+ },
+ {
+  "chunk_id": "PMC9714918",
+  "question": "Are parents more worried than non-parents about their homes overheating, and how does this affect air conditioning and fan use in the UK and US?",
+  "answer": "Parents were not generally more worried, but they were more likely to upgrade or install air conditioning (US) and get electric fans (UK), and worry was higher among parents citing children's health.",
+  "question_ru": "Больше ли родители, чем бездетные, беспокоятся о перегреве дома и как это влияет на использование кондиционеров и вентиляторов в Великобритании и США?",
+  "summary_ru": "Два онлайн-опроса (по 1000 человек) в Великобритании и США сравнили родителей и людей без детей по беспокойству о перегреве и мерам защиты. Родители в целом не беспокоились больше, но чаще устанавливали кондиционеры (США) и вентиляторы (Великобритания), а беспокойство о здоровье детей усиливало тревогу.",
+  "answer_ru": "Родители в целом не беспокоились больше, но чаще собирались установить или улучшить кондиционер (США) и купить вентиляторы (Великобритания), а беспокойство было выше у родителей, упоминавших здоровье детей."
+ },
+ {
+  "chunk_id": "PMC9818907",
+  "question": "How do clinical features and microcirculation changes compare between chronic fatigue syndrome and post-COVID fatigue in a Russian community sample?",
+  "answer": "Both groups showed similar laser Doppler microcirculation changes, and orthostatic tachycardia was more common in post-COVID cases (75%) than in ME/CFS (37.5%). Fatigue correlated with symptoms of exhaustion, immune, sleep and autonomic problems, but not with anxiety or depression severity.",
+  "question_ru": "Как сравниваются клинические признаки и изменения микроциркуляции при синдроме хронической усталости и постковидной усталости в российской выборке из сообщества?",
+  "summary_ru": "Первое поперечное исследование ME/CFS в российской популяции: у 56 из 76 диагностирован ME/CFS, все 14 постковидных пациентов отвечали критериям. Микроциркуляция по лазерной допплеровской флоуметрии менялась сходно, а ортостатическая тахикардия была чаще при постковидном варианте (75% против 37,5%).",
+  "answer_ru": "В обеих группах были сходные изменения микроциркуляции по лазерной допплеровской флоуметрии, а ортостатическая тахикардия чаще была при постковидном варианте (75%), чем при ME/CFS (37,5%). Усталость коррелировала с симптомами истощения, иммунными, сонными и вегетативными нарушениями, но не с тяжестью тревоги или депрессии."
+ },
+ {
+  "chunk_id": "PMC9862347",
+  "question": "What types of digital health interventions have been tested in randomized trials for adults with cancer, and for which outcomes do they work?",
+  "answer": "Of 231 trials, most were home-based (81%) and web-based (50.2%); web-based interventions for symptoms, cognitive function and fear of recurrence consistently worked, while effects on mood, fatigue, pain and sleep depended on type and function.",
+  "question_ru": "Какие виды цифровых медицинских вмешательств проверялись в рандомизированных исследованиях у взрослых с раком и по каким исходам они работают?",
+  "summary_ru": "Обзор-картирование 231 рандомизированного исследования цифровых вмешательств для взрослых с раком. Большинство применялось дома (81%) и в веб-формате (50,2%); веб-вмешательства по симптомам, когнитивной функции и страху рецидива стабильно давали эффект, а влияние на настроение, усталость, боль и сон зависело от типа и функции.",
+  "answer_ru": "Из 231 исследования большинство проводилось дома (81%) и в вебе (50,2%); веб-вмешательства при симптомах, когнитивной функции и страхе рецидива стабильно были эффективны, а влияние на настроение, усталость, боль и сон зависело от типа и функции."
+ },
+ {
+  "chunk_id": "PMC9880202",
+  "question": "Does shorter sleep explain the link between childhood maltreatment and compulsive internet use in vocational college students in southern China?",
+  "answer": "Partly. Sleep duration mediated a significant portion of the indirect effect of emotional and sexual abuse on internet addiction in 14,263 students.",
+  "question_ru": "Объясняет ли более короткий сон связь между жестоким обращением в детстве и компульсивным использованием интернета у студентов профессионального колледжа на юге Китая?",
+  "summary_ru": "У 14 263 студентов политехнического колледжа в Шэньчжэне оценили сон, интернет-зависимость (IAT) и детскую травму (CTQ) и провели путевой анализ. Эмоциональное и сексуальное насилие было связано с интернет-зависимостью, а продолжительность сна значимо опосредовала эту связь.",
+  "answer_ru": "Частично. Продолжительность сна опосредовала значимую долю косвенного эффекта эмоционального и сексуального насилия на интернет-зависимость у 14 263 студентов."
+ },
+ {
+  "chunk_id": "PMC9951040",
+  "question": "What forms of moral distress do surgeons deployed near the front line in Iraq and Afghanistan report, and how does it affect them afterward?",
+  "answer": "Moral injury arose from distressing outcomes such as guilt over horrific injuries and from medical rules of engagement such as forced transfer of civilian patients and limited resources, and afterward affected sleep, medical practice and relationships.",
+  "question_ru": "Какие формы морального дистресса отмечают хирурги, работавшие вблизи линии фронта в Ираке и Афганистане, и как он влияет на них позднее?",
+  "summary_ru": "Смешанное качественное исследование 20 военных хирургов США с боевыми командировками в Ирак и Афганистан: опросник MMD-HP и интервью. Моральный вред возникал из-за тяжёлых исходов (вина за ужасные ранения, лечение детей и беременных) и правил медицинского взаимодействия (вынужденная передача гражданских пациентов, ограниченные ресурсы), а после командировки нарушал сон, практику и отношения.",
+  "answer_ru": "Моральный вред возникал из-за тяжёлых исходов, например вины за ужасные ранения, и из-за правил медицинского взаимодействия, например вынужденной передачи гражданских пациентов и ограниченных ресурсов, а позднее влиял на сон, медицинскую практику и отношения."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "chunk_id": "2407.06629",
+  "question": "How can cooperative behavior help factory robots avoid collisions and resolve intersection standoffs between vehicles?",
+  "answer": "A collective-intelligence approach is used to make industrial autonomous vehicles adaptive, targeting collision and obstacle avoidance, notably deadlocks when two vehicles cross an intersection simultaneously. Simulation is used to adapt, validate and prepare experiments for these algorithms.",
+  "question_ru": "Как кооперативное поведение может помочь заводским роботам избегать столкновений и разрешать взаимные блокировки транспортных средств на перекрёстках?",
+  "summary_ru": "Рассматривается развитие автономности промышленных автономных транспортных средств (замена AGV) за счёт алгоритмов, перенесённых из дорожного транспорта, и коллективного интеллекта. Основное внимание уделено избеганию столкновений и препятствий, а также взаимным блокировкам на перекрёстках; важную роль играет моделирование и эксперименты.",
+  "answer_ru": "Используется подход на основе коллективного интеллекта, делающий поведение промышленных автономных транспортных средств адаптивным; он направлен на избегание столкновений и препятствий, в частности взаимных блокировок при одновременном пересечении перекрёстка двумя машинами. Моделирование применяется для адаптации и проверки алгоритмов и подготовки экспериментов."
+ },
+ {
+  "chunk_id": "2408.10064",
+  "question": "Can bicycle riders tell that an approaching car has no human driver, and where do they look when they see it?",
+  "answer": "Yes: about 30% of cyclists spontaneously mentioned the missing driver, and when instructed they detected driver presence or absence with 93% accuracy. They looked at the area in front of the vehicle when it was far and at the windshield when it was close.",
+  "question_ru": "Могут ли велосипедисты определить, что приближающийся автомобиль без водителя, и куда они смотрят при этом?",
+  "summary_ru": "В эксперименте методом Wizard-of-Oz 37 велосипедистов многократно встречали автономный автомобиль; регистрировались взгляд (айтрекинг) и ответы в интервью. Около 30% заметили отсутствие водителя спонтанно, а при инструкции точность составила 93%; вдали взгляд направлен перед машиной, вблизи на лобовое стекло.",
+  "answer_ru": "Да: около 30% велосипедистов самопроизвольно упомянули отсутствие водителя, а при инструкции они определяли наличие или отсутствие водителя с точностью 93%. Они смотрели на область перед автомобилем, когда он был далеко, и на лобовое стекло, когда он был близко."
+ },
+ {
+  "chunk_id": "2409.00607",
+  "question": "Which combination of deep learning and classical machine learning predicts delays of major United States airlines' flights?",
+  "answer": "A hybrid approach combining features of deep learning with classic machine learning techniques is proposed for flight delay prediction and validated against several other algorithms using accuracy, precision, recall, F1-score, ROC and AUC.",
+  "question_ru": "Какое сочетание глубокого обучения и классического машинного обучения позволяет предсказывать задержки рейсов крупных авиакомпаний США?",
+  "summary_ru": "Предложен гибридный подход, объединяющий признаки глубокого обучения и классических методов машинного обучения, для прогнозирования задержек рейсов американских авиакомпаний. Результаты проверены на нескольких алгоритмах по метрикам accuracy, precision, recall, F1, ROC и AUC.",
+  "answer_ru": "Предложен гибридный подход, объединяющий признаки глубокого обучения с классическими методами машинного обучения; он проверяется на нескольких алгоритмах по метрикам accuracy, precision, recall, F1, ROC и AUC."
+ },
+ {
+  "chunk_id": "2409.14196",
+  "question": "What approaches exist for simulating realistic and adversarial surrounding road users to test self-driving planners beyond log replay?",
+  "answer": "The work is a survey that categorizes existing approaches by classes of traffic entity behavior and scenario behavior control, collects traffic datasets, reviews default entities in existing simulators, and identifies open challenges.",
+  "question_ru": "Какие существуют подходы к моделированию реалистичных и враждебных участников движения для тестирования планировщиков беспилотных автомобилей помимо воспроизведения записей?",
+  "summary_ru": "Обзор исследований по симуляции трафика с реалистичными и состязательными (адверсарными) участниками движения для валидации планировщиков беспилотных автомобилей. Подходы классифицируются по типам поведения и управлению сценарием, также собраны наборы данных и выявлены открытые проблемы.",
+  "answer_ru": "Работа представляет собой обзор, где подходы классифицируются по классам поведения участников движения и управлению поведением сценария; также собраны наборы данных о трафике, рассмотрены стандартные участники в существующих симуляторах и выделены открытые проблемы."
+ },
+ {
+  "chunk_id": "2409.15224",
+  "question": "Does adding information about the trips of surrounding crowds improve how accurately walkers' future paths are predicted?",
+  "answer": "Yes. A model using crowd trip information to capture global social interactions improved ADE/FDE of several pedestrian trajectory predictors, for example by 1.3/2.2% on Social-LSTM and 6.5/28.4% on Social-STGCNN.",
+  "question_ru": "Улучшает ли добавление информации о поездках окружающей толпы точность прогнозирования будущих траекторий пешеходов?",
+  "summary_ru": "Предложена модель RNTransformer, использующая информацию о поездках толпы как новую модальность для учёта глобальных социальных взаимодействий в прогнозировании траекторий пешеходов. Её добавление улучшает ADE/FDE нескольких моделей на разных датасетах.",
+  "answer_ru": "Да. Модель, использующая информацию о поездках толпы для учёта глобальных социальных взаимодействий, улучшила ADE/FDE нескольких предсказателей траекторий, например на 1,3/2,2% для Social-LSTM и 6,5/28,4% для Social-STGCNN."
+ },
+ {
+  "chunk_id": "2410.11008",
+  "question": "How can LiDAR sensors on vehicles and roadside units be aligned at intersections without relying on GPS-based initial positions?",
+  "answer": "By associating perception objects across endpoints with a new distance metric, combining global consistency search with optimal transport to extract co-observed targets and compute extrinsic parameters, without positioning priors and in real time.",
+  "question_ru": "Как можно совместить датчики LiDAR на автомобилях и придорожных устройствах на перекрёстках без начальных позиций по GPS?",
+  "summary_ru": "Предложен метод калибровки многотерминальных систем LiDAR (V2I) на городских перекрёстках, не требующий априорных данных позиционирования. Он ассоциирует объекты восприятия с помощью новой метрики, сочетая поиск глобальной согласованности и оптимальный транспорт; проверен на V2X-Sim и DAIR-V2X.",
+  "answer_ru": "Путём ассоциации объектов восприятия между терминалами с помощью новой метрики расстояния, с комбинацией поиска глобальной согласованности и оптимального транспорта для выделения совместно наблюдаемых целей и расчёта внешних параметров, без априорного позиционирования и в реальном времени."
+ },
+ {
+  "chunk_id": "2410.12672",
+  "question": "How can text, categorical and other external context be plugged into an already trained forecasting model to improve its predictions?",
+  "answer": "A plug-and-play method integrates multimodal contextual information into existing pre-trained forecasters by distilling forecast-relevant information from categorical, continuous, time-varying and textual contexts, outperforming state-of-the-art models by up to 30% on energy, traffic, environmental and financial datasets.",
+  "question_ru": "Как можно подключить текстовый, категориальный и другой внешний контекст к уже обученной модели прогнозирования для улучшения предсказаний?",
+  "summary_ru": "Предложен подключаемый (plug-and-play) метод ContextFormer, интегрирующий мультимодальный контекст (категориальный, непрерывный, изменяющийся во времени, текстовый) в предобученные прогностические модели. Он превосходит современные модели до 30% на данных по энергетике, трафику, экологии и финансам.",
+  "answer_ru": "Подключаемый метод интегрирует мультимодальный контекст в существующие предобученные модели, выделяя значимую для прогноза информацию из категориальных, непрерывных, временных и текстовых данных, и превосходит современные модели до 30% на датасетах по энергетике, трафику, экологии и финансам."
+ },
+ {
+  "chunk_id": "2410.12799",
+  "question": "How can the number of ads shown to each social media user be personalized using doubly robust estimation of long-term effects?",
+  "answer": "A streamlined framework uses doubly robust learning to exploit data-collection policy information, improving long-term treatment effect estimates, lowering computational cost and scaling to billions of users; it was deployed on a major social media platform with consistent business metric gains.",
+  "question_ru": "Как можно персонализировать количество рекламы для каждого пользователя соцсети с помощью устойчивой (doubly robust) оценки долгосрочных эффектов?",
+  "summary_ru": "Предложена упрощённая схема персонализации объёма рекламы, балансирующая доход и вовлечённость пользователей. Метод на основе doubly robust learning повышает точность оценки долгосрочных эффектов воздействия, масштабируется до миллиардов пользователей и внедрён в одной из крупнейших соцсетей.",
+  "answer_ru": "Упрощённая схема использует doubly robust learning, учитывая информацию о политиках сбора данных; это повышает точность оценок долгосрочных эффектов, снижает вычислительные затраты и масштабируется на миллиарды пользователей. Система внедрена на крупной платформе с устойчивым ростом бизнес-метрик."
+ },
+ {
+  "chunk_id": "2410.14281",
+  "question": "How can a pre-trained language model fill in missing GPS points in sparse movement tracks sampled at different intervals?",
+  "answer": "By converting the sampling interval and movement features into natural language for the language model, using a trajectory encoder to unify intervals, and inferring road conditions of missing points from area traffic flows and observed points; it was fine-tuned with limited dense data.",
+  "question_ru": "Как предобученная языковая модель может восстановить пропущенные GPS-точки в разреженных траекториях движения с разными интервалами дискретизации?",
+  "summary_ru": "Предложена модель восстановления траекторий на основе предобученной языковой модели, которая дообучается на малом числе плотных траекторий. Интервал и движение переводятся в текст, энкодер объединяет разные интервалы, а условия дороги выводятся из потоков по районам; эффективность показана на двух открытых датасетах.",
+  "answer_ru": "Интервал дискретизации и признаки движения преобразуются в естественный язык для языковой модели, энкодер траекторий унифицирует интервалы, а дорожные условия пропущенных точек выводятся по потокам в районах и по наблюдаемым точкам; модель дообучается на малом наборе плотных данных."
+ },
+ {
+  "chunk_id": "2410.20687",
+  "question": "How can federated reinforcement learning help connected vehicles choose access points for message transmission?",
+  "answer": "A federated deep reinforcement learning approach using federated Proximal Policy Optimization lets vehicles share experience, improving communication reliability while minimizing transmission costs and channel switches in realistic simulations.",
+  "question_ru": "Как федеративное обучение с подкреплением может помочь подключённым автомобилям выбирать точки доступа для передачи сообщений?",
+  "summary_ru": "Рассматривается задача совместного выбора каналов в V2X, где автомобили выбирают точки доступа на основе позиции, скорости, SINR и типа дороги. Применён федеративный глубокий RL (FedPPO), позволяющий использовать опыт других машин; в симуляциях повышается надёжность связи при меньших затратах и переключениях каналов.",
+  "answer_ru": "Подход на основе федеративного глубокого обучения с подкреплением (federated PPO) позволяет автомобилям делиться опытом, повышая надёжность связи и сводя к минимуму затраты на передачу и переключения каналов в реалистичных симуляциях."
+ },
+ {
+  "chunk_id": "2411.00662",
+  "question": "How can parallelization strategy for training large sparse expert models be chosen based on communication volume and cluster network topology?",
+  "answer": "A network-traffic-aware method selects the optimal parallel strategy using communication volume and inter-node and intra-node topologies, giving 8x AllToAll improvement over DeepSpeed under 8-card tensor parallelism and 13% lower latency when training a 2x70B model on 16 A800 cards.",
+  "question_ru": "Как выбирать стратегию параллелизации при обучении больших разреженных моделей экспертов с учётом объёма коммуникаций и топологии сети кластера?",
+  "summary_ru": "Предложен метод параллельной оптимизации Mixture-of-Experts с учётом сетевого трафика: стратегия выбирается по объёму коммуникаций и топологии сети между и внутри узлов. Достигнуто 8-кратное ускорение AllToAll по сравнению с DeepSpeed и снижение задержки на 13% при обучении модели 2x70B.",
+  "answer_ru": "Метод, учитывающий сетевой трафик, выбирает оптимальную стратегию по объёму коммуникаций и топологиям сети; он даёт 8-кратный выигрыш AllToAll относительно DeepSpeed при тензорном параллелизме на 8 картах и снижение задержки на 13% при обучении модели 2x70B на 16 картах A800."
+ },
+ {
+  "chunk_id": "2411.01608",
+  "question": "How can connected automated vehicles make cooperative decisions in mixed traffic using graph networks and attention-based scene encoding with reinforcement learning?",
+  "answer": "The framework builds agent-centric occupancy grid scene representations with a Transformer, models spatial interactions as graphs with a GNN, and formulates cooperative decisions as an MDP solved by reinforcement learning, outperforming baselines in a highway off-ramp scenario.",
+  "question_ru": "Как подключённые автономные автомобили могут принимать кооперативные решения в смешанном потоке, используя графовые сети, кодирование сцены на основе внимания и обучение с подкреплением?",
+  "summary_ru": "Предложена система представления сцены для кооперативного принятия решений несколькими автомобилями в смешанном трафике (CAV и водители-люди). Используются Transformer для локальной сцены, GNN для пространственных взаимодействий и RL для решения MDP; проверка на сценарии съезда с шоссе показала превосходство над базовыми методами.",
+  "answer_ru": "Каркас строит агентоцентрическое представление сцены на сетке занятости с помощью Transformer, моделирует пространственные взаимодействия графом через GNN и формулирует совместное решение как MDP, решаемый обучением с подкреплением; в сценарии съезда с шоссе он превосходит базовые методы."
+ },
+ {
+  "chunk_id": "2411.12014",
+  "question": "How can a robot or drone quickly replan its route when obstacles are moving in an urban environment?",
+  "answer": "A dynamic real-time path planning approach combines the efficiency of conventional potential-function planners with rapid adjustments to moving obstacles and environmental changes, shown in simulation to work in known and unknown environments.",
+  "question_ru": "Как робот или дрон может быстро перестраивать маршрут при наличии движущихся препятствий в городской среде?",
+  "summary_ru": "Предложен динамический метод планирования пути в реальном времени для автономных систем, сочетающий эффективность традиционных планировщиков (на потенциальных функциях) с быстрой коррекцией при движущихся препятствиях. Симуляции показали применимость в известных и неизвестных средах.",
+  "answer_ru": "Динамический подход к планированию пути в реальном времени сочетает эффективность классических планировщиков на потенциальных функциях с быстрой адаптацией к движущимся препятствиям и изменениям среды; в симуляциях он работает в известных и неизвестных средах."
+ },
+ {
+  "chunk_id": "2412.03925",
+  "question": "How does imperfect camera-based vehicle detection affect multi-agent reinforcement learning control of traffic lights in a combined 3D and traffic simulation?",
+  "answer": "Using CARLA and SUMO co-simulation with YOLO-based camera detection, agents still achieve significant traffic improvements despite faulty or sparse sensing; better detection accuracy improves performance, and YOLOv5 and YOLOv8 were compared.",
+  "question_ru": "Как неидеальное обнаружение автомобилей камерами влияет на управление светофорами с помощью мультиагентного обучения с подкреплением в совмещённой 3D- и транспортной симуляции?",
+  "summary_ru": "Предложена ко-симуляция CARLA и SUMO: камеры на столбах светофоров с детектором YOLO подсчитывают машины, а MARL-агенты с четырьмя функциями вознаграждения оптимизируют сигналы. Оценена устойчивость к неисправным или разреженным датчикам и сравнены YOLOv5 и YOLOv8.",
+  "answer_ru": "В ко-симуляции CARLA и SUMO с детекцией на основе YOLO агенты всё равно существенно улучшают транспортную ситуацию при неисправных или разреженных датчиках; более высокая точность детекции повышает результат, сравнивались YOLOv5 и YOLOv8."
+ },
+ {
+  "chunk_id": "2412.07872",
+  "question": "Is it practical to train image classifiers for corn plant disease diagnosis without sending data to a central server?",
+  "answer": "Federated learning was evaluated for maize leaf disease with five CNNs, measuring training time, classification performance, network traffic and parameter counts; results suggest it can improve data privacy in heterogeneous domains.",
+  "question_ru": "Практично ли обучать классификаторы изображений для диагностики болезней кукурузы без отправки данных на центральный сервер?",
+  "summary_ru": "Впервые оценено применение федеративного обучения для болезней листьев кукурузы: пять свёрточных сетей обучались распределённо, сравнивались время обучения, качество, сетевой трафик и число параметров. Результаты указывают, что федеративное обучение потенциально повышает приватность данных.",
+  "answer_ru": "Федеративное обучение оценено на пяти CNN для болезней листьев кукурузы с учётом времени обучения, качества классификации, сетевого трафика и числа параметров; результаты показывают, что оно может повысить приватность данных в гетерогенных областях."
+ },
+ {
+  "chunk_id": "2412.09719",
+  "question": "How can a single learned traffic light policy work on unseen road networks without retraining?",
+  "answer": "A weight-tied policy using a hierarchical heterogeneous directed graph neural network, a log-distance reward, decentralized multi-agent training with global rewards, state transition priors and domain randomization scales zero-shot to any road network.",
+  "question_ru": "Как единая обученная политика управления светофорами может работать на незнакомых дорожных сетях без переобучения?",
+  "summary_ru": "Представлена система управления светофорами, обобщающаяся на произвольные дорожные сети и геометрии перекрёстков. Используются логарифмическая функция вознаграждения, иерархическая гетерогенная направленная GNN, децентрализованный мультиагентный подход и рандомизация домена; единая политика применима без дообучения.",
+  "answer_ru": "Политика с общими весами на иерархической гетерогенной направленной графовой нейросети, с логарифмическим вознаграждением, децентрализованным мультиагентным обучением с глобальными наградами, априорными переходами состояний и рандомизацией домена масштабируется zero-shot на любую дорожную сеть."
+ },
+ {
+  "chunk_id": "2501.08941",
+  "question": "Can reinforcement learning adjust flight altitudes of small urban aircraft to reduce noise while keeping vertical separation?",
+  "answer": "Yes. A multi-agent reinforcement learning agent uses altitude adjustments in a multi-layer network to balance noise mitigation and separation, revealing tradeoffs among noise impact, congestion and separation.",
+  "question_ru": "Может ли обучение с подкреплением регулировать высоту полёта малых городских летательных аппаратов, снижая шум и сохраняя вертикальное эшелонирование?",
+  "summary_ru": "Предложен мультиагентный подход RL для управления трафиком городской воздушной мобильности (UAM), нацеленный на вертикальное эшелонирование и снижение шума. Агент балансирует цели, меняя высоту в многослойной сети, и выявлены компромиссы между шумом, загруженностью и разделением.",
+  "answer_ru": "Да. Мультиагентный RL-агент использует изменение высоты в многослойной сети, балансируя снижение шума и эшелонирование, и выявляет компромиссы между шумовым воздействием, загруженностью и разделением."
+ },
+ {
+  "chunk_id": "2501.15850",
+  "question": "How can multiple language model agents pick the most dangerous surrounding vehicle to generate safety-critical scenarios that improve a driving system?",
+  "answer": "A closed-loop framework coordinates several LLM agents to identify optimal attackers, optimizes their trajectories to create adversarial scenarios, and refines them using driving system performance; the resulting trained system had half the collision rate of one trained on normal scenarios.",
+  "question_ru": "Как несколько агентов на основе языковых моделей могут выбрать самое опасное окружающее транспортное средство для генерации критических для безопасности сценариев, улучшающих систему вождения?",
+  "summary_ru": "Предложена замкнутая система генерации состязательных сценариев для систем автономного вождения на основе LLM: агенты определяют оптимальных нападающих, оптимизируются их траектории, а сценарии итеративно уточняются по результатам системы. Обученная на них система имела вдвое меньше столкновений.",
+  "answer_ru": "Замкнутая система координирует нескольких LLM-агентов для выбора оптимальных атакующих, оптимизирует их траектории для создания состязательных сценариев и уточняет их по качеству системы вождения; обученная таким образом система имела вдвое меньшую частоту столкновений, чем при обычных сценариях."
+ },
+ {
+  "chunk_id": "2502.12175",
+  "question": "Does modeling relationships between neighboring smart meters as a graph improve short-term electricity consumption forecasts?",
+  "answer": "It improves forecasting accuracy at the residential level, but this effect does not appear at the aggregate level, according to a benchmark of selected spatiotemporal graph neural network models.",
+  "question_ru": "Улучшает ли моделирование связей между соседними умными счётчиками в виде графа краткосрочные прогнозы потребления электроэнергии?",
+  "summary_ru": "Обзор литературы и бенчмарк пространственно-временных графовых нейросетей для краткосрочного прогнозирования нагрузки на данных умных счётчиков. Графовые признаки повышают точность на уровне отдельных домохозяйств, но не на агрегированном уровне.",
+  "answer_ru": "Да, на уровне отдельных домохозяйств точность прогноза повышается, но на агрегированном уровне этот эффект не наблюдается, согласно бенчмарку выбранных пространственно-временных графовых нейросетей."
+ },
+ {
+  "chunk_id": "2502.12178",
+  "question": "How can a diffusion model generate controllable driving scenarios that follow traffic rules without drifting from realistic behavior?",
+  "answer": "A multi-guided diffusion model trained with a multi-task framework to accept various guides and fine-tuned with Direct Preference Optimization based on guide scores keeps adherence to traffic priors, giving a strong baseline on nuScenes for realism, diversity and controllability.",
+  "question_ru": "Как диффузионная модель может генерировать управляемые дорожные сценарии, соблюдающие правила, не отклоняясь от реалистичного поведения?",
+  "summary_ru": "Предложена диффузионная модель с несколькими направляющими сигналами, обученная в мультизадачной постановке и дообученная алгоритмом Direct Preference Optimization по оценкам направляющих. Это сохраняет близость к реальным априорным распределениям; на nuScenes достигается баланс реалистичности, разнообразия и управляемости.",
+  "answer_ru": "Диффузионная модель с несколькими направляющими, обученная в мультизадачном режиме с различными входами направляющих и дообученная методом Direct Preference Optimization по оценкам направляющих, сохраняет соответствие дорожным априорным данным и даёт сильную базовую модель на nuScenes по реалистичности, разнообразию и управляемости."
+ },
+ {
+  "chunk_id": "2502.20789",
+  "question": "What are the most common crash situations and causal factors in California reports of self-driving vehicle collisions?",
+  "answer": "Rear-end and intersection scenarios are the two key crash types; rear-end crashes were associated with traffic control type, location type and light, while intersection crashes had causal factors of habitual violations and expectations of certain behavior.",
+  "question_ru": "Каковы наиболее распространённые ситуации аварий и причинные факторы в калифорнийских отчётах о столкновениях беспилотных автомобилей?",
+  "summary_ru": "Проанализированы отчёты о столкновениях беспилотных автомобилей в Калифорнии с использованием обновлённой типологии предаварийных сценариев; правила автоматического извлечения выявили 24 типа с точностью 98,1%. Ключевыми оказались сценарии наезда сзади и на перекрёстках, для которых найдены влияющие и причинные факторы.",
+  "answer_ru": "Основные типы аварий: наезд сзади и аварии на перекрёстках; наезды сзади связаны с типом регулирования, типом места и освещением, а в авариях на перекрёстках причинными факторами названы привычные нарушения и ожидания определённого поведения."
+ },
+ {
+  "chunk_id": "2503.05997",
+  "question": "Can a self-driving planner be trained better by treating the observed trajectories of nearby cars as extra demonstrations?",
+  "answer": "Yes. Using selected trajectories of surrounding vehicles as additional demonstrations reduces collision rates and improves safety metrics, and with only 10% of the original dataset it matches or exceeds full-data performance; random selection can degrade results.",
+  "question_ru": "Можно ли лучше обучить планировщик беспилотного автомобиля, используя наблюдаемые траектории соседних машин как дополнительные демонстрации?",
+  "summary_ru": "Исследована аугментация данных для имитационного обучения: траектории окружающих автомобилей, зафиксированные датчиками, используются как дополнительные демонстрации с отбором информативных и разнообразных поведений. Это снижает частоту столкновений, а при 10% исходных данных результат не хуже полного набора.",
+  "answer_ru": "Да. Использование отобранных траекторий окружающих автомобилей в качестве дополнительных демонстраций снижает частоту столкновений и улучшает показатели безопасности; при 10% исходного набора результат не хуже, чем на полном наборе, а случайный отбор может ухудшить качество."
+ },
+ {
+  "chunk_id": "2504.01996",
+  "question": "How can a small drone reduce the computing load of detecting traffic signs for onboard camera navigation?",
+  "answer": "A Markov Decision Process framework reduces the workload of object detection (feature-based and neural-network-based), giving significant energy and speed benefits with only limited accuracy loss in simulation and hardware-in-the-loop tests.",
+  "question_ru": "Как небольшой дрон может снизить вычислительную нагрузку при обнаружении дорожных знаков для навигации по бортовой камере?",
+  "summary_ru": "Предложена структура на основе марковского процесса принятия решений, снижающая нагрузку алгоритмов компьютерного зрения при навигации дронов по семантической информации (например, дорожным знакам). Тесты показали значимую экономию энергии и выигрыш в скорости при небольшой потере точности.",
+  "answer_ru": "Структура на основе марковского процесса принятия решений снижает нагрузку обнаружения объектов (как на признаках, так и на нейросетях), давая значительную экономию энергии и скорости при ограниченной потере точности в симуляциях и тестах с аппаратной частью в контуре."
+ },
+ {
+  "chunk_id": "2504.02450",
+  "question": "How can game-theoretic reasoning levels be used to make self-driving agents behave diversely and humanlike and to generate varied traffic scenarios?",
+  "answer": "A Level-k game theory agent trained with reinforcement learning pretraining and supervised fine-tuning exhibits human-like diverse behavior, and a Poisson cognitive hierarchy sampling framework controls the distribution of driving styles to generate diverse, realistic scenarios.",
+  "question_ru": "Как уровни рассуждения из теории игр можно использовать, чтобы агенты автономного вождения вели себя разнообразно и по-человечески, и для генерации разнообразных дорожных сценариев?",
+  "summary_ru": "Предложен агент на основе игры уровня k, обученный предобучением с подкреплением и контролируемым дообучением, воспроизводящий человекоподобное разнообразное поведение. Дополнительно разработана генерация сценариев с распределением стилей вождения по пуассоновской когнитивной иерархии.",
+  "answer_ru": "Агент на основе теории игр уровня k, обученный RL-предобучением и контролируемым дообучением, демонстрирует разнообразное человекоподобное поведение, а выборка по пуассоновской когнитивной иерархии управляет распределением стилей вождения для создания разнообразных реалистичных сценариев."
+ },
+ {
+  "chunk_id": "2504.10828",
+  "question": "Can a robot move through a crowd safely by simply following a well-chosen pedestrian instead of using a complex planner?",
+  "answer": "Yes. The robot picks a suitable human leader through rule-based evaluation and follows them via short-horizon subgoals with a simple base planner, producing safe, efficient and human-like plans in simulated and real experiments without predictive or data-driven modules.",
+  "question_ru": "Может ли робот безопасно двигаться в толпе, просто следуя за подходящим пешеходом, вместо использования сложного планировщика?",
+  "summary_ru": "Предложена схема навигации в толпе, где робот использует людей как планировщиков: по правилам выбирается подходящий лидер, за которым робот следует через краткосрочные подцели с простым базовым планировщиком. Подход безопасен и эффективен в симуляции и реальных экспериментах и даёт человекоподобное поведение.",
+  "answer_ru": "Да. Робот выбирает подходящего человека-лидера по правилам и следует за ним через краткосрочные подцели с простым планировщиком, формируя безопасные, эффективные и человекоподобные планы в симуляциях и реальных экспериментах без предсказательных или основанных на данных модулей."
+ },
+ {
+  "chunk_id": "2504.14248",
+  "question": "Why should traffic flow forecasting model node-level generation separately from graph-level transition, and can this reduce model size?",
+  "answer": "Existing models assume Markovian transitions and use one structure for both processes, ignoring multi-periodicity of flow generation; encoding them separately with a multi-branch similarity module plus attention and GNN gave better results, and a variant used only 18% of the parameters of a transition-based model while matching its performance.",
+  "question_ru": "Почему при прогнозировании транспортного потока стоит моделировать генерацию на уровне узлов отдельно от переходов на уровне графа и может ли это уменьшить размер модели?",
+  "summary_ru": "Работа указывает, что существующие модели прогноза трафика учитывают только переходы потока и игнорируют процесс его генерации (многопериодичность в узлах). Предложен трансформер с многоветвевым модулем сходства для генерации и вниманием плюс GNN для переходов; на трёх датасетах он лучше базовых, а вариант использует лишь 18% параметров.",
+  "answer_ru": "Существующие модели опираются на марковские переходы и одну структуру для обоих процессов, игнорируя многопериодичность генерации потока; раздельное кодирование многоветвевым модулем сходства, вниманием и GNN дало лучшие результаты, а вариант с 18% параметров достиг той же точности, что модель на переходах."
+ },
+ {
+  "chunk_id": "2504.16374",
+  "question": "How can a single monocular camera predict zones where pedestrians or objects may suddenly rush into the road?",
+  "answer": "A hybrid 2D-3D fusion framework uses unsupervised depth prediction, since such zones align with depth discontinuities, and fuses multiple feature embeddings; it outperformed existing methods on a new 12K-image annotated dataset while remaining cost-effective.",
+  "question_ru": "Как одна монокулярная камера может предсказывать зоны, откуда пешеходы или объекты могут внезапно выбежать на дорогу?",
+  "summary_ru": "Предложен гибридный 2D-3D фреймворк предсказания зон внезапного появления пешеходов и объектов только по монокулярной камере. Используется неконтролируемое предсказание глубины (зоны совпадают с разрывами глубины) и слияние признаков; создан набор из 12 тыс. размеченных изображений, метод превосходит аналоги.",
+  "answer_ru": "Гибридный 2D-3D фреймворк использует неконтролируемое предсказание глубины, поскольку такие зоны совпадают с разрывами глубины, и объединяет несколько эмбеддингов признаков; он превзошёл существующие методы на новом наборе из 12 тыс. изображений при невысокой стоимости."
+ },
+ {
+  "chunk_id": "2505.05738",
+  "question": "How can long-range dependencies in multivariate time series be captured in linear time using clustered prototypes of recurring events?",
+  "answer": "Prototypes extracted through offline clustering of time segments represent high-level events, and the online phase models dependencies between the input and these prototypes, reducing complexity from quadratic to linear while reaching state-of-the-art accuracy.",
+  "question_ru": "Как можно уловить дальние зависимости в многомерных временных рядах за линейное время с помощью кластеризованных прототипов повторяющихся событий?",
+  "summary_ru": "Предложен метод прогнозирования многомерных рядов, где прототипы, полученные офлайн-кластеризацией сегментов, обобщают высокоуровневые события. В онлайн-фазе модель связывает входной сегмент с прототипами, снижая сложность с квадратичной до линейной и достигая лучшей точности.",
+  "answer_ru": "Прототипы, выделенные офлайн-кластеризацией сегментов, отражают высокоуровневые события, а онлайн-фаза моделирует зависимости между входом и прототипами, снижая сложность с квадратичной до линейной при точности на уровне лучших методов."
+ },
+ {
+  "chunk_id": "2505.06737",
+  "question": "How should reward functions for driving agents trained with reinforcement learning account for risk rather than just collision penalties?",
+  "answer": "A hierarchically structured, normalized set of driving objectives plus a risk-aware objective based on a two-dimensional ellipsoid function and an extension of Responsibility-Sensitive Safety reduced collision rates by 21% on average at unsignalized intersections while improving route progress and cumulative reward.",
+  "question_ru": "Как функции вознаграждения для агентов вождения, обучаемых с подкреплением, должны учитывать риск, а не только штрафы за столкновения?",
+  "summary_ru": "Предложена переработка функции вознаграждения для RL в автономном вождении: иерархически структурированные нормированные цели и новая риск-ориентированная цель на основе двумерной эллипсоидной функции и расширения RSS. На нерегулируемых перекрёстках частота столкновений снижается в среднем на 21%.",
+  "answer_ru": "Иерархически структурированный нормированный набор целей и риск-ориентированная цель на основе двумерной эллипсоидной функции и расширения Responsibility-Sensitive Safety снизили частоту столкновений в среднем на 21% на нерегулируемых перекрёстках, улучшив также прогресс по маршруту и суммарную награду."
+ },
+ {
+  "chunk_id": "2505.13693",
+  "question": "How can machine learning pipelines adapt themselves at runtime to balance accuracy and energy use, tested on a digital twin of traffic prediction?",
+  "answer": "An architectural approach using the MAPE-K loop lets architects define sustainability goals and thresholds, monitors accuracy, energy and data drift at runtime and triggers adaptations; on a traffic flow digital twin it adapted effectively while keeping accuracy and meeting goals.",
+  "question_ru": "Как конвейеры машинного обучения могут саморегулироваться во время работы, балансируя точность и энергопотребление, на примере цифрового двойника прогнозирования трафика?",
+  "summary_ru": "Предложен архитектурный подход к устойчивому MLOps с самоадаптацией на основе цикла MAPE-K: цели устойчивости и пороги задаются при проектировании, а во время работы отслеживаются точность, энергопотребление и сдвиг данных. Проверка на цифровом двойнике интеллектуальной транспортной системы показала эффективную адаптацию.",
+  "answer_ru": "Архитектурный подход на цикле MAPE-K позволяет задавать цели устойчивости и пороги, отслеживать точность, энергопотребление и сдвиг данных во время работы и запускать адаптации; на цифровом двойнике прогноза потока он эффективно адаптировался, сохраняя точность и цели."
+ },
+ {
+  "chunk_id": "2505.18334",
+  "question": "Can autonomous vehicles use human-readable messages generated by language model agents to cooperate and avoid collisions?",
+  "answer": "Yes. Language model agents trained with a multi-agent learning framework that uses trial and error and debriefing produce more meaningful, human-understandable messages and cooperate better than baselines, and the knowledge is distilled into one policy that generalizes across scenarios with lower latency.",
+  "question_ru": "Могут ли автономные автомобили использовать понятные человеку сообщения, генерируемые агентами на основе языковых моделей, для кооперации и избегания столкновений?",
+  "summary_ru": "Исследуется естественный язык как протокол V2V-связи: разработаны LLM-агенты и симулятор, где общение помогает избежать столкновений. Мультиагентная система с обучением методом проб и ошибок и совместным разбором даёт более осмысленные сообщения и лучшую кооперацию, а знания дистиллируются в единую политику.",
+  "answer_ru": "Да. LLM-агенты, обученные в мультиагентной схеме с пробами и ошибками и совместным разбором, создают более осмысленные понятные человеку сообщения и лучше кооперируются, чем базовые методы; знания дистиллируются в единую политику с обобщением на разные сценарии и меньшей задержкой."
+ },
+ {
+  "chunk_id": "2506.05378",
+  "question": "What computer vision methods for detecting and tracking objects enable real-time autonomous navigation of drones for surveillance and disaster management?",
+  "answer": "The paper reviews approaches proposed by various authors for autonomous UAV navigation using real-time object detection and tracking via computer vision and deep learning, with applications such as disaster management, dense area exploration and vehicle surveillance.",
+  "question_ru": "Какие методы компьютерного зрения для обнаружения и отслеживания объектов обеспечивают автономную навигацию дронов в реальном времени для наблюдения и ликвидации последствий катастроф?",
+  "summary_ru": "Обзор подходов к автономной навигации беспилотных летательных аппаратов на основе обнаружения и отслеживания объектов алгоритмами компьютерного зрения и глубокого обучения в реальном времени. Рассматриваются проблемы дистанционного управления и приложения: управление катастрофами, исследование плотных территорий, наблюдение за транспортом.",
+  "answer_ru": "Работа рассматривает подходы разных авторов к автономной навигации БПЛА с обнаружением и отслеживанием объектов в реальном времени на основе компьютерного зрения и глубокого обучения для задач вроде ликвидации катастроф, исследования плотных районов и наблюдения за транспортом."
+ },
+ {
+  "chunk_id": "2506.07980",
+  "question": "How can realistic 24-hour city traffic patterns be generated in a simulator without a central server, preserving privacy?",
+  "answer": "A framework combining deep reinforcement learning agents with SUMO uses decentralized federated learning, where each detector and urban zone is a learning node exchanging parameters with neighboring peers; on Barcelona data it beat RouteSampler and centralized approaches.",
+  "question_ru": "Как сгенерировать реалистичные суточные паттерны городского трафика в симуляторе без центрального сервера с сохранением приватности?",
+  "summary_ru": "Предложен фреймворк, объединяющий агентов глубокого RL с симулятором SUMO для генерации 24-часового трафика с помощью децентрализованного федеративного обучения: каждый детектор и зона города — узел, обменивающийся параметрами с соседями. На данных Барселоны метод превзошёл RouteSampler и централизованные подходы.",
+  "answer_ru": "Фреймворк сочетает агентов глубокого RL с SUMO и использует децентрализованное федеративное обучение, где каждый детектор и городская зона является узлом, обменивающимся параметрами с соседями; на данных Барселоны он превзошёл RouteSampler и централизованные подходы."
+ },
+ {
+  "chunk_id": "2506.23995",
+  "question": "How can testing find situations where several self-driving cars block each other in a circular wait?",
+  "answer": "A testing technique combines a black-box deadlock oracle, conflict feedback and conflict-aware scenario generation to push vehicles into simultaneous competition over shared spatial regions and timing, generating more deadlock scenarios than the best baseline on Roach and OpenCDA.",
+  "question_ru": "Как с помощью тестирования найти ситуации, в которых несколько беспилотных автомобилей блокируют друг друга в циклическом ожидании?",
+  "summary_ru": "Предложена первая техника тестирования на предотвращение взаимных блокировок для систем автономного вождения в многомашинном трафике. Она включает оракул блокировок, обратную связь по конфликтам и генерацию сценариев с учётом конфликтов; на Roach и OpenCDA генерирует больше сценариев блокировок, чем лучший базовый метод.",
+  "answer_ru": "Метод сочетает чёрный ящик-оракул тупиков, обратную связь по конфликтам и генерацию сценариев с учётом конфликтов, заставляя машины одновременно претендовать на общие участки и время, и на Roach и OpenCDA создаёт больше сценариев блокировки, чем лучший базовый метод."
+ },
+ {
+  "chunk_id": "2507.08871",
+  "question": "How can generative models replace traditional activity-based travel demand simulation for a city of ten million people?",
+  "answer": "A generative, data-driven framework synthesizes household-coordinated daily activities from socio-demographic profiles and integrates population synthesis, location assignment and microscopic traffic simulation; in Los Angeles it matched legacy models (OD cosine similarity 0.97) with lower modeling cost.",
+  "question_ru": "Как генеративные модели могут заменить традиционное агентное моделирование спроса на поездки для города с десятью миллионами жителей?",
+  "summary_ru": "Предложен обучаемый генеративный фреймворк моделирования спроса на поездки: синтезирует скоординированные суточные активности домохозяйств по социально-демографическому профилю и объединяет синтез населения, назначение локаций и микроскопическую симуляцию. В Лос-Анджелесе с 10 млн жителей он воспроизводит реальные паттерны на уровне традиционных моделей при меньших затратах.",
+  "answer_ru": "Генеративный, управляемый данными фреймворк синтезирует скоординированные по домохозяйствам суточные активности по социально-демографическим профилям и объединяет синтез населения, назначение локаций и микросимуляцию; в Лос-Анджелесе он сравнялся с традиционными моделями (косинусное сходство OD 0,97) при меньших затратах."
+ },
+ {
+  "chunk_id": "2507.11991",
+  "question": "How can a fast diffusion model sample sensor-noise failure cases at a four-way crossing to make a self-driving planner more robust?",
+  "answer": "A 1000-step diffusion model generating collision-causing noise sequences is distilled into a single-step model, which lets a planner quickly sample potential failures; the robust planner had significantly lower failure and delay rates than an Intelligent Driver Model baseline.",
+  "question_ru": "Как быстрая диффузионная модель может выбирать случаи отказа из-за шума датчиков на четырёхстороннем перекрёстке, чтобы сделать планировщик беспилотного автомобиля устойчивее?",
+  "summary_ru": "Обучена 1000-шаговая диффузионная модель, генерирующая последовательности шума датчиков, ведущие к столкновению на перекрёстке, затем дистиллированная в одношаговую модель. Планировщик с её помощью быстро выбирает потенциальные отказы и показывает значительно меньшую частоту отказов и задержек, чем базовый IDM.",
+  "answer_ru": "1000-шаговая диффузионная модель, порождающая шумовые последовательности, приводящие к столкновению, дистиллируется в одношаговую, позволяя планировщику быстро отбирать потенциальные отказы; такой планировщик имеет значительно меньшие частоту отказов и задержек, чем базовый контроллер Intelligent Driver Model."
+ },
+ {
+  "chunk_id": "2507.15174",
+  "question": "How can multi-agent reinforcement learning traffic light policies be adapted to close the simulation-to-reality gap under bad weather?",
+  "answer": "A decentralized extension of Grounded Action Transformation that incorporates information from neighboring agents balances scalability and grounding, and was shown effective in experiments on various road networks under simulated adverse weather conditions.",
+  "question_ru": "Как политики светофоров на основе мультиагентного RL можно адаптировать для сокращения разрыва между симуляцией и реальностью при плохой погоде?",
+  "summary_ru": "Предложено применение Grounded Action Transformation к многоагентному RL для управления светофорами с учётом информации соседних агентов. Децентрализованный подход масштабируем и улавливает взаимодействия; эффективность подтверждена на разных сетях при имитации неблагоприятной погоды.",
+  "answer_ru": "Децентрализованное расширение Grounded Action Transformation с использованием информации соседних агентов сочетает масштабируемость и привязку к реальности и показало эффективность в экспериментах на разных дорожных сетях при имитации неблагоприятной погоды."
+ },
+ {
+  "chunk_id": "2508.14804",
+  "question": "How can graph neural networks speed up solving the traffic assignment problem compared with iterative simulations to reach user equilibrium?",
+  "answer": "Recent machine learning methods, notably graph neural networks and hybrid approaches, aim to predict traffic flow distribution faster than costly iterative simulations while maintaining accuracy.",
+  "question_ru": "Как графовые нейронные сети могут ускорить решение задачи назначения трафика по сравнению с итеративными симуляциями для достижения пользовательского равновесия?",
+  "summary_ru": "Аннотация кратко описывает задачу назначения трафика, которая традиционно требует затратных итеративных симуляций для достижения пользовательского равновесия. Современные методы машинного обучения, в частности графовые нейросети и гибридные подходы, нацелены на более быстрое решение при сохранении точности.",
+  "answer_ru": "Современные методы машинного обучения, в частности графовые нейронные сети и гибридные подходы, нацелены на более быстрое предсказание распределения потоков, чем дорогие итеративные симуляции, при сохранении точности."
+ },
+ {
+  "chunk_id": "2509.06687",
+  "question": "How can autonomous boats be guided safely through narrow inland canals using robust predictive control with barrier functions?",
+  "answer": "Robust Model Predictive Control combined with Control Barrier Functions treats channel borders and obstacles as safety constraints, ensuring collision avoidance and robust navigation, with simulations showing improved safety and adaptability over state-of-the-art.",
+  "question_ru": "Как безопасно вести автономные суда по узким внутренним каналам с помощью робастного прогнозирующего управления и барьерных функций?",
+  "summary_ru": "Предложен метод планирования движения автоматизированных надводных судов во внутренних водных путях на основе робастного MPC с барьерными функциями управления. Границы канала и препятствия задаются как ограничения безопасности; симуляции показывают лучшую безопасность и адаптивность, чем у современных методов.",
+  "answer_ru": "Робастное прогнозирующее управление в сочетании с барьерными функциями управления рассматривает границы канала и препятствия как ограничения безопасности, обеспечивая избегание столкновений и устойчивую навигацию; симуляции показали лучшую безопасность и адаптивность, чем у современных методов."
+ },
+ {
+  "chunk_id": "2509.16894",
+  "question": "Can a lightweight learned policy outperform rule-based methods in head-to-head racing between 1/10-scale autonomous cars?",
+  "answer": "Yes. An end-to-end learning framework yields a policy with inference latency below 1 ms on an onboard computer that generalizes to new tracks and unseen opponents, with high speed, safety and adaptive overtaking, outperforming prior learning-based and rule-based baselines.",
+  "question_ru": "Может ли лёгкая обученная политика превзойти методы на правилах в гонках между автомобилями масштаба 1/10 один на один?",
+  "summary_ru": "Предложена сквозная обучаемая система для гонок нескольких автономных автомобилей на платформе F1Tenth. Вычислительно эффективная сеть имеет задержку менее 1 мс, обобщается на новые трассы и поведения соперников и превосходит как обучаемые, так и правиловые базовые методы.",
+  "answer_ru": "Да. Сквозной обучаемый фреймворк даёт политику с задержкой вывода менее 1 мс на бортовом компьютере, обобщающуюся на новые трассы и неизвестных соперников, с высокой скоростью, безопасностью и адаптивными обгонами, превосходящую предыдущие обучаемые и правиловые базовые методы."
+ },
+ {
+  "chunk_id": "2509.20218",
+  "question": "What practical problems arise when deploying cooperative lane change prediction on real hardware in mixed traffic?",
+  "answer": "The real deployment exposed bottlenecks, reliability issues and operational constraints that shaped system behavior, and documenting these experiences provides guidance for similar pipelines.",
+  "question_ru": "Какие практические проблемы возникают при внедрении кооперативного прогнозирования перестроений на реальном оборудовании в смешанном потоке?",
+  "summary_ru": "Исследование описывает реальное аппаратное развёртывание кооперативного прогнозирования смены полосы в смешанном трафике, в отличие от симуляций и записанных наборов данных. Приведены практические трудности, узкие места, проблемы надёжности и эксплуатационные ограничения, а также уроки для других.",
+  "answer_ru": "Реальное развёртывание выявило узкие места, проблемы надёжности и эксплуатационные ограничения, повлиявшие на поведение системы; документирование этого опыта служит руководством для похожих конвейеров."
+ },
+ {
+  "chunk_id": "2510.00460",
+  "question": "How can anomalies that are sparse and smooth over space and time be detected without supervision using tensors?",
+  "answer": "The problem is formulated as a regularized robust low-rank plus sparse tensor decomposition with total variation on spatial and temporal graphs to capture smoothness, followed by a statistical anomaly scoring framework that accounts for local spatiotemporal dependencies.",
+  "question_ru": "Как без учителя обнаруживать аномалии, разреженные и гладкие в пространстве и времени, с помощью тензоров?",
+  "summary_ru": "Предложен неконтролируемый тензорный метод обнаружения аномалий в пространственно-временных данных (видео, медицина, городской трафик). Задача формулируется как регуляризованное робастное разложение тензора на низкоранговую и разреженную части с полной вариацией на графах, затем применяется статистическая оценка аномальности.",
+  "answer_ru": "Задача формулируется как регуляризованное робастное разложение тензора на низкоранговую и разреженную составляющие с полной вариацией по пространственному и временному графам для учёта гладкости, после чего применяется статистическая оценка аномальности с учётом локальных пространственно-временных зависимостей."
+ },
+ {
+  "chunk_id": "2510.10503",
+  "question": "How can an instruction-tuned language model be turned into an interpretable motion planner that follows human driving logic and traffic rules?",
+  "answer": "By deriving structured driving instructions from human reasoning patterns and traffic rules, guiding step-by-step reasoning to produce both a rationale and a trajectory, and fine-tuning LLaMA-2-7B with LoRA on one million nuPlan scenarios, achieving closed-loop scores of 70.31 non-reactive and 66.96 reactive.",
+  "question_ru": "Как инструктивно дообученную языковую модель превратить в интерпретируемый планировщик движения, следующий человеческой логике вождения и правилам дорожного движения?",
+  "summary_ru": "Предложен фреймворк планирования движения, превращающий LLM в интерпретируемый планировщик, согласованный с поведением людей. Структурированные инструкции из паттернов рассуждения и правил, пошаговое рассуждение с обоснованием и траекторией; LLaMA-2-7B дообучена LoRA на миллионе сценариев nuPlan и показывает хорошие результаты в замкнутом тесте.",
+  "answer_ru": "Выводятся структурированные инструкции из паттернов человеческого рассуждения и правил, пошаговое рассуждение даёт обоснование и траекторию, а LLaMA-2-7B дообучается LoRA на миллионе сценариев nuPlan, достигая в замкнутом цикле 70,31 (нереактивный) и 66,96 (реактивный) баллов."
+ },
+ {
+  "chunk_id": "2510.14049",
+  "question": "Which benchmark with known ground-truth causal factors lets researchers evaluate causal representation learning on simulated images and videos including driving scenes?",
+  "answer": "A benchmark of high-fidelity simulated visual data, with about 200 thousand images and 3 million video frames across 24 sub-scenes in four domains including traffic situation analysis, provides access to and configuration of ground-truth causal structures.",
+  "question_ru": "Какой бенчмарк с известными истинными причинными факторами позволяет оценивать обучение причинных представлений на смоделированных изображениях и видео, включая дорожные сцены?",
+  "summary_ru": "Представлен бенчмарк для обучения причинных представлений на высокоточных смоделированных визуальных данных с доступом к истинным причинным процессам: около 200 тыс. изображений и 3 млн кадров видео в 24 подсценах четырёх областей, включая анализ дорожных ситуаций. Оценены репрезентативные методы CRL.",
+  "answer_ru": "Бенчмарк из высокоточных смоделированных визуальных данных (около 200 тыс. изображений и 3 млн кадров видео в 24 подсценах четырёх областей, включая анализ дорожных ситуаций) даёт доступ к истинным причинным структурам и возможность их настройки."
+ },
+ {
+  "chunk_id": "2510.24085",
+  "question": "Does a random forest predict how electric cars follow a leading vehicle more accurately than classical car-following models?",
+  "answer": "Yes. The Random Forest achieved RMSEs of 0.0046, 0.0016 and 0.0025 for medium, long and extra long gaps, while among physics-based models the simplified CACC performed best with an RMSE of 2.67 for long gaps.",
+  "question_ru": "Предсказывает ли случайный лес движение электромобилей за ведущим автомобилем точнее, чем классические модели следования?",
+  "summary_ru": "Сравнены классические модели следования (IDM, OVM, OVRV, упрощённая CACC) и модель Random Forest на реальных данных электромобиля, следующего за автомобилем с ДВС. Случайный лес превзошёл классические по точности во всех сценариях, лучшей из физических моделей оказалась CACC.",
+  "answer_ru": "Да. Random Forest показал RMSE 0,0046, 0,0016 и 0,0025 для средней, большой и очень большой дистанции, тогда как среди физических моделей лучшей была упрощённая CACC с RMSE 2,67 на большой дистанции."
+ },
+ {
+  "chunk_id": "2511.11676",
+  "question": "How can a model learn new tasks sequentially from the same input stream without forgetting earlier ones and without storing past samples?",
+  "answer": "By preserving the geometric structure of the shared representation space with a dynamically weighted distance preservation loss that regularizes pairwise distances between latent representations, avoiding a replay buffer and outperforming state-of-the-art baselines.",
+  "question_ru": "Как модель может последовательно осваивать новые задачи на одном входном потоке, не забывая прежние и не храня прошлые примеры?",
+  "summary_ru": "Вводится постановка Continual Multitask Learning, где модель последовательно учит новые задачи на одном распределении данных. Метод сохраняет геометрию общего пространства представлений через взвешенную потерю сохранения расстояний, не требует буфера воспроизведения и превосходит современные базовые методы на временных рядах и изображениях.",
+  "answer_ru": "Сохраняя геометрическую структуру общего пространства представлений с помощью динамически взвешенной потери сохранения расстояний, регуляризующей попарные расстояния между латентными представлениями, без буфера воспроизведения и с превосходством над современными базовыми методами."
+ },
+ {
+  "chunk_id": "2512.05721",
+  "question": "How can a cellular network load forecast be steered toward over- or under-prediction using plain-language operator instructions?",
+  "answer": "A BERT-based framework combines a balancing loss function with prompt-based conditioning so one fine-tuned model shifts its forecasting bias toward underprediction or overprediction without retraining, spanning about 1.4 kW of power and a 9x variation in SLA violations.",
+  "question_ru": "Как прогноз нагрузки сотовой сети можно смещать в сторону занижения или завышения с помощью инструкций оператора на естественном языке?",
+  "summary_ru": "Предложена модель на основе BERT для прогнозирования трафика и оптимизации энергопотребления в сотовых сетях. Балансирующая функция потерь и условие по текстовому запросу оператора позволяют одной дообученной модели смещать прогноз в сторону недо- или переоценки без переобучения.",
+  "answer_ru": "Фреймворк на BERT сочетает балансирующую функцию потерь с подсказками, так что одна дообученная модель смещает прогноз в сторону занижения или завышения без переобучения, охватывая диапазон около 1,4 кВт мощности и 9-кратное изменение нарушений SLA."
+ },
+ {
+  "chunk_id": "2512.06183",
+  "question": "How can unobserved highway speed fields be reconstructed from very sparse detector and probe vehicle data using diffusion and physics?",
+  "answer": "A diffusion prior is trained directly on sparse speed fields with mask-aware strategies, and a physics-guided posterior sampler alternates diffusion updates, observation projection and anisotropic smoothing; on I-24 MOTION it beat baselines even with only 5% visibility.",
+  "question_ru": "Как восстановить ненаблюдаемые поля скоростей на шоссе по очень разреженным данным детекторов и пробных автомобилей с помощью диффузии и физики?",
+  "summary_ru": "Предложена диффузионная модель, учитывающая маски и физику, для восстановления полей скоростей на шоссе из разреженных зашумлённых наблюдений. Диффузионный приор обучается на разреженных данных, а при выводе чередуются обновления, проекция наблюдений и физически направляемое сглаживание; на I-24 MOTION метод превосходит базовые даже при видимости 5%.",
+  "answer_ru": "Диффузионный приор обучается прямо на разреженных полях скоростей с учётом масок, а физически направляемый апостериорный сэмплер чередует обновления диффузии, проекцию наблюдений и анизотропное сглаживание; на I-24 MOTION метод превзошёл базовые даже при видимости всего 5%."
+ },
+ {
+  "chunk_id": "2512.15116",
+  "question": "How does injecting frequency-domain bias into a diffusion model help fill in missing values of multivariate time series with structured gaps?",
+  "answer": "A Fourier bias projection module injects learnable frequency-aware bias into hidden states during denoising, capturing periodicity and non-stationary oscillations; combined with self-attention and gated convolution it improves accuracy, uncertainty estimation and sampling efficiency, especially at high or structured missing rates.",
+  "question_ru": "Как внедрение частотного смещения в диффузионную модель помогает заполнять пропущенные значения многомерных временных рядов со структурированными пропусками?",
+  "summary_ru": "Предложена диффузионная модель импутации многомерных рядов, использующая модуль проекции на базисы Фурье (DFT, STFT, FSST), вносящий обучаемое частотное смещение в скрытые состояния, вместе с самовниманием и управляемой свёрткой. Метод улучшает точность, оценку неопределённости и эффективность сэмплирования, особенно при высокой доле пропусков.",
+  "answer_ru": "Модуль проекции на базисы Фурье вносит обучаемое частотно-осведомлённое смещение в скрытые состояния при удалении шума, улавливая периодичность и нестационарные колебания; в сочетании с самовниманием и управляемой свёрткой он повышает точность, оценку неопределённости и эффективность сэмплирования, особенно при высокой доле и структурированности пропусков."
+ },
+ {
+  "chunk_id": "2512.17073",
+  "question": "How can memory bandwidth be saved when offloading sparse expert layers by restoring precision of only a few top experts per token with low-rank factors?",
+  "answer": "Precomputed low-rank compensators are transferred with the top-n of k experts per token to restore precision while the others stay low-bit, giving a better bandwidth-accuracy trade-off and higher throughput with GPU and GPU-NDP offloading.",
+  "question_ru": "Как сэкономить пропускную способность памяти при выгрузке разреженных слоёв экспертов, восстанавливая точность только нескольких лучших экспертов на токен с помощью низкоранговых факторов?",
+  "summary_ru": "Предложен метод для моделей Mixture-of-Experts с выгрузкой экспертов, при котором роутер направляет восстановление точности: вместе с top-n из k экспертов на токен передаются предвычисленные низкоранговые компенсаторы, а остальные остаются низкобитными. Это улучшает баланс пропускной способности и точности и повышает производительность.",
+  "answer_ru": "Предвычисленные низкоранговые компенсаторы передаются вместе с top-n из k экспертов на токен для восстановления точности, остальные остаются низкобитными; это даёт лучший компромисс между пропускной способностью и точностью и больший throughput при выгрузке на GPU и GPU-NDP."
+ },
+ {
+  "chunk_id": "PMC10029963",
+  "question": "Which extrahepatic conditions besides liver complications are associated with fatty liver disease, and why should clinicians manage them?",
+  "answer": "Fatty liver disease is associated with cardiovascular disease (the most common cause of death), chronic kidney disease and sleep apnea; treating these and metabolic comorbidities may improve liver outcomes and overall health, so clinicians should manage them.",
+  "question_ru": "Какие внепечёночные состояния, помимо осложнений со стороны печени, связаны с жировой болезнью печени и почему врачам стоит ими заниматься?",
+  "summary_ru": "Обзор неалкогольной жировой болезни печени (НАЖБП) и сопутствующих внепечёночных заболеваний: сердечно-сосудистых, хронической болезни почек и апноэ сна. Подчёркивается, что лечение коморбидных состояний может улучшить исходы печени и общее здоровье.",
+  "answer_ru": "Жировая болезнь печени связана с сердечно-сосудистыми заболеваниями (наиболее частая причина смерти), хронической болезнью почек и апноэ сна; лечение этих и метаболических коморбидностей может улучшить исходы по печени и общее здоровье, поэтому врачам следует их учитывать."
+ },
+ {
+  "chunk_id": "PMC10086656",
+  "question": "Which algorithm gave the best accuracy for detecting heart artery disease from cohort risk factor data, and which variables were most correlated?",
+  "answer": "Support vector machine had the highest accuracy at 89.73%; age, sex, sleep satisfaction, and histories of stroke, palpitations and heart disease were most correlated with the target class.",
+  "question_ru": "Какой алгоритм дал наилучшую точность при выявлении болезни коронарных артерий по данным когорты о факторах риска и какие переменные коррелировали сильнее всего?",
+  "summary_ru": "Для выявления ишемической болезни сердца на данных когорты Исфахана (11495 записей, 19 признаков) использованы SVM, нейронная сеть и случайный лес. Результаты близки, лучшую точность показал SVM (89,73%); с целевым классом наиболее связаны возраст, пол, удовлетворённость сном и анамнез.",
+  "answer_ru": "Метод опорных векторов показал наибольшую точность 89,73%; с целевым классом сильнее всего коррелировали возраст, пол, удовлетворённость сном, а также инсульт, сердцебиения и болезни сердца в анамнезе."
+ },
+ {
+  "chunk_id": "PMC10104402",
+  "question": "How are sleep problems, screen time and reading with parents related to emotional and conduct difficulties in preschool-age children?",
+  "answer": "Poor sleep quality was linked more with internalizing than externalizing behavior, high media use with less internalizing behavior, and more book reading with less externalizing and internalizing but more prosocial behavior, with no interaction between reading and media use.",
+  "question_ru": "Как проблемы со сном, экранное время и чтение книг связаны с эмоциональными проблемами и проблемами поведения у детей дошкольного возраста?",
+  "summary_ru": "В исследовании Ulm SPATZ (дети 4-6 лет, три волны) оценена связь качества сна, использования медиа и чтения книг с внутренним, внешним и просоциальным поведением. Плохой сон чаще связан с внутренними проблемами, чтение улучшает поведение, а взаимодействия между чтением и медиа нет.",
+  "answer_ru": "Плохое качество сна связано сильнее с интернализирующим, чем с экстернализирующим поведением, высокое использование медиа связано с меньшим интернализирующим поведением, а чтение книг с меньшим экстернализирующим и интернализирующим и большим просоциальным поведением; чтение и медиа не взаимодействуют."
+ },
+ {
+  "chunk_id": "PMC10108651",
+  "question": "How well does CPAP therapy work in Indigenous Australian adults with sleep apnea during an in-lab implementation study?",
+  "answer": "CPAP significantly improved arousal index, apnea-hypopnea index (48 to 9 per hour) and oxygen nadir (77% to 85%), and 54% reported sleeping better than normal after one night versus 12% at diagnosis.",
+  "question_ru": "Насколько эффективна CPAP-терапия у взрослых коренных австралийцев с апноэ сна при внедрении в лаборатории?",
+  "summary_ru": "Проанализированы данные 149 взрослых аборигенов Австралии с обструктивным апноэ сна, прошедших диагностическую и CPAP-полисомнографию. На CPAP значимо улучшились индекс апноэ-гипопноэ (с 48 до 9 в час), индекс пробуждений и минимальная сатурация, а субъективное качество сна повысилось.",
+  "answer_ru": "CPAP значимо улучшил индекс пробуждений, индекс апноэ-гипопноэ (с 48 до 9 в час) и минимальную сатурацию (с 77% до 85%), а 54% пациентов после одной ночи сообщили, что спали лучше обычного, против 12% при диагностике."
+ },
+ {
+  "chunk_id": "PMC10155047",
+  "question": "How does long-term breathing support at home affect quality of life in chronic respiratory failure across COPD, neuromuscular disease and obesity?",
+  "answer": "Home mechanical ventilation can improve health-related quality of life domains such as symptoms, physical and mental wellbeing, anxiety, depression, self-efficacy and sleep quality, but the trajectory of change is not uniform between restrictive and obstructive disease groups.",
+  "question_ru": "Как длительная дыхательная поддержка на дому влияет на качество жизни при хронической дыхательной недостаточности у пациентов с ХОБЛ, нервно-мышечными заболеваниями и ожирением?",
+  "summary_ru": "Обзор влияния домашней искусственной вентиляции лёгких на качество жизни при хронической дыхательной недостаточности (ХОБЛ, нервно-мышечные болезни, дыхательная недостаточность при ожирении). Рассматриваются симптомы, физическое и психическое благополучие, тревога, депрессия, самоэффективность и сон; динамика различается между группами.",
+  "answer_ru": "Домашняя вентиляция может улучшать показатели качества жизни (симптомы, физическое и психическое благополучие, тревогу, депрессию, самоэффективность и сон), но траектория изменений неодинакова у рестриктивных и обструктивных групп."
+ },
+ {
+  "chunk_id": "PMC10235460",
+  "question": "Why do teenagers and young adults develop a persistently late sleep schedule, and which treatments should be studied beyond circadian approaches?",
+  "answer": "Delayed sleep-wake phase disorder arises from physiological, genetic, psychological, behavioral and social factors and is often comorbid with mood and neurodevelopmental disorders; about 40% have no measurable circadian misalignment, so cognitive-behavioral approaches should be studied alongside chronobiological ones.",
+  "question_ru": "Почему у подростков и молодых взрослых развивается устойчиво поздний режим сна и какие методы лечения, помимо циркадных, нужно изучать?",
+  "summary_ru": "Обзор расстройства отсроченной фазы сна-бодрствования у молодёжи: распространённость около 3%, связь с физиологическими, генетическими, психологическими и социальными факторами, коморбидность с психическими расстройствами и усиление сдвига фазы в период COVID-19. У около 40% нет циркадного сдвига, поэтому нужны когнитивно-поведенческие подходы.",
+  "answer_ru": "Расстройство возникает из-за физиологических, генетических, психологических, поведенческих и социальных факторов и часто сочетается с аффективными и нейроразвитийными расстройствами; у около 40% нет объективного циркадного сдвига, поэтому наряду с хронобиологическими следует изучать когнитивно-поведенческие подходы."
+ },
+ {
+  "chunk_id": "PMC10307017",
+  "question": "Do fatigue-type depressive symptoms still predict death among dialysis patients once physical frailty is taken into account?",
+  "answer": "No. Somatic depression scores lost their association with mortality when frailty was added to the model (HR 1.06, 95% CI 0.977 to 1.14), and neither somatic nor cognitive scores predicted hospitalisation, possibly due to overlap with frailty symptoms.",
+  "question_ru": "Предсказывают ли соматические симптомы депрессии, такие как усталость, смерть у пациентов на диализе после учёта физической слабости?",
+  "summary_ru": "Проспективное когортное исследование пациентов на гемодиализе изучало связь соматического и когнитивного компонентов депрессии (PHQ-9) с хрупкостью, смертностью, госпитализацией и качеством жизни. Оба компонента связаны с хрупкостью и худшим качеством жизни, но после поправки на хрупкость связь со смертностью исчезает.",
+  "answer_ru": "Нет. Связь соматических баллов депрессии со смертностью исчезла после добавления хрупкости в модель (HR 1,06; 95% ДИ 0,977-1,14), а ни соматические, ни когнитивные баллы не предсказывали госпитализацию, возможно из-за пересечения с симптомами хрупкости."
+ },
+ {
+  "chunk_id": "PMC10371150",
+  "question": "Can blood metabolite signatures linked to breathing disruptions during sleep predict later high blood pressure and diabetes in a Hispanic cohort?",
+  "answer": "Yes. Seven metabolite associations with sleep-disordered breathing components were discovered and replicated, and metabolite risk scores based on them were associated with 6-year incident hypertension and diabetes, suggesting use as biomarkers.",
+  "question_ru": "Могут ли сигнатуры метаболитов крови, связанные с нарушениями дыхания во сне, предсказывать последующие гипертонию и диабет в когорте латиноамериканцев?",
+  "summary_ru": "В когорте HCHS/SOL изучены связи компонент, описывающих нарушения дыхания во сне, с уровнями 617 метаболитов сыворотки (одиночный анализ и LASSO). Найдено и воспроизведено семь ассоциаций, а метаболические индексы риска связаны с 6-летней заболеваемостью гипертонией и диабетом.",
+  "answer_ru": "Да. Семь связей метаболитов с компонентами нарушений дыхания во сне были обнаружены и воспроизведены, а основанные на них метаболические индексы риска связаны с развитием гипертонии и диабета в течение 6 лет, что указывает на возможность использования в качестве биомаркеров."
+ },
+ {
+  "chunk_id": "PMC10441327",
+  "question": "Does giving morphine to newborn mouse pups cause lasting behavioral changes in adulthood, and what happens to gene expression in the reward region?",
+  "answer": "Neonatal morphine and spontaneous withdrawal downregulated myelin-related transcripts in the nucleus accumbens and caused weight deficits, thermal hyperalgesia and altered vocalizations, but did not significantly affect adult memory, fear learning or reward sensitivity.",
+  "question_ru": "Приводит ли введение морфина новорождённым мышатам к стойким изменениям поведения во взрослом возрасте и что происходит с экспрессией генов в зоне вознаграждения?",
+  "summary_ru": "На модели, соответствующей третьему триместру, новорождённым мышатам CFW вводили морфин с 1 по 14 день; оценивали поведение и транскриптом прилежащего ядра. Выявлено снижение экспрессии миелин-ассоциированных генов и неонатальные поведенческие эффекты, но отсутствие значимых долгосрочных последствий во взрослом возрасте.",
+  "answer_ru": "Морфин у новорождённых и спонтанная отмена снижали экспрессию миелин-связанных транскриптов в прилежащем ядре и вызывали дефицит веса, тепловую гипералгезию и изменения вокализаций, но не оказали значимого влияния на память, обучение страху и чувствительность к вознаграждению во взрослом возрасте."
+ },
+ {
+  "chunk_id": "PMC10486543",
+  "question": "Is sleeping nine hours or more per night, or experiencing high stress, linked to higher stomach cancer risk in pooled case-control data?",
+  "answer": "Yes. Sleeping at least 9 hours was associated with gastric cancer (OR 1.57, 95% CI 1.23-2.00) compared with 8 hours, and stress increased risk (OR 1.33 continuous), selectively for noncardia cancer.",
+  "question_ru": "Связаны ли сон девять часов и более за ночь или высокий стресс с повышенным риском рака желудка в объединённых данных исследований случай-контроль?",
+  "summary_ru": "Объединённый анализ пяти исследований случай-контроль проекта StoP (1293 случая и 4439 контролей) оценил связь длительности сна и уровня стресса с раком желудка. Сон 9 часов и более и стресс повышали риск, причём стресс избирательно связан с некардиальным раком.",
+  "answer_ru": "Да. Сон 9 часов и более был связан с раком желудка (OR 1,57; 95% ДИ 1,23-2,00) по сравнению с 8 часами, а стресс повышал риск (OR 1,33 как непрерывная переменная), избирательно для некардиального рака."
+ },
+ {
+  "chunk_id": "PMC10508951",
+  "question": "How are body weight and thyroid hormone levels related to severity of breathing pauses during sleep in a retrospective sample of 782 patients?",
+  "answer": "Severe sleep apnea was more frequent among obese patients (35.2%) than normal-weight (11.6%) and overweight (18.3%); obese patients had higher inflammatory markers and lower saturation, hemoglobin and free triiodothyronine, indicating obesity as a predisposing factor.",
+  "question_ru": "Как масса тела и уровни гормонов щитовидной железы связаны с тяжестью остановок дыхания во сне в ретроспективной выборке из 782 пациентов?",
+  "summary_ru": "Ретроспективно оценены ожирение и функция щитовидной железы у 782 пациентов с обструктивным апноэ сна. Тяжёлое апноэ чаще встречается при ожирении, у таких пациентов выше индекс десатурации, лейкоциты и СРБ, ниже сатурация, гемоглобин и свободный трийодтиронин.",
+  "answer_ru": "Тяжёлое апноэ сна чаще встречалось у пациентов с ожирением (35,2%), чем с нормальным весом (11,6%) и избыточным (18,3%); у страдающих ожирением выше маркеры воспаления и ниже сатурация, гемоглобин и свободный трийодтиронин, что указывает на ожирение как предрасполагающий фактор."
+ },
+ {
+  "chunk_id": "PMC10522725",
+  "question": "How consistent are the EQ-5D-5L and PROMIS-29 health questionnaires in what they measure, and which one covers sleep and fatigue?",
+  "answer": "Similar dimensions were highly correlated (above 0.50), but PROMIS-29 assesses additional concepts, namely sleep and fatigue, not explicitly covered by EQ-5D; PROPr detected differing health levels more precisely.",
+  "question_ru": "Насколько согласованы по измеряемому опросники здоровья EQ-5D-5L и PROMIS-29 и какой из них охватывает сон и усталость?",
+  "summary_ru": "На основе онлайн-опроса 794 австралийцев сравнивались EQ-5D-5L, PROMIS-29 и PROPr на уровне пунктов, доменов и оценочных наборов. Сходные измерения сильно коррелируют, но PROMIS-29 дополнительно оценивает сон и усталость; PROPr точнее различает уровни здоровья.",
+  "answer_ru": "Сходные измерения сильно коррелировали (более 0,50), но PROMIS-29 оценивает дополнительные понятия, а именно сон и усталость, явно не охваченные EQ-5D; PROPr точнее выявлял разные уровни здоровья."
+ },
+ {
+  "chunk_id": "PMC10599985",
+  "question": "Which brain-wave features recorded during sleep might serve as signatures of chronic pain in people who also have insomnia?",
+  "answer": "Sleep EEG spectral bands, particularly beta, gamma, alpha and delta power, may be candidate neurophysiological signatures of pain, and macro-architecture parameters such as total sleep time, arousals and continuity may help phenotype and stratify patients.",
+  "question_ru": "Какие особенности мозговых волн во сне могут служить признаками хронической боли у людей, которые также страдают бессонницей?",
+  "summary_ru": "Клинический обзор достижений в оценке ЭЭГ сна при хронической боли с сопутствующей бессонницей и рекомендации для исследований. Спектральные диапазоны (бета, гамма, альфа, дельта) и макроархитектура сна могут стать кандидатами в нейрофизиологические сигнатуры боли и помочь стратификации лечения.",
+  "answer_ru": "Спектральные диапазоны ЭЭГ сна, особенно мощность бета, гамма, альфа и дельта, могут быть кандидатами в нейрофизиологические сигнатуры боли, а параметры макроархитектуры (общее время сна, пробуждения, непрерывность) могут помочь фенотипированию и стратификации пациентов."
+ },
+ {
+  "chunk_id": "PMC10620633",
+  "question": "Who uses free web-based self-help programs for insomnia, anger and depression offered by the veterans department, according to web analytics?",
+  "answer": "Over 29,000 unique users were recorded in 2021; women and younger age groups were overrepresented compared with the US veteran population, most devices were desktop or laptop (about 34% mobile), and 93.41% of users were in the United States.",
+  "question_ru": "Кто пользуется бесплатными онлайн-программами самопомощи при бессоннице, гневе и депрессии от ведомства по делам ветеранов по данным веб-аналитики?",
+  "summary_ru": "С помощью Google Analytics проанализированы пользователи трёх открытых онлайн-программ Министерства по делам ветеранов США (сон, гнев, депрессия) в 2021 году: 29306 уникальных пользователей. Распределения по возрасту и полу отличались между программами и от популяции ветеранов; женщины и более молодые чаще представлены.",
+  "answer_ru": "В 2021 году зарегистрировано более 29 тысяч уникальных пользователей; женщины и молодые возрастные группы были представлены больше, чем среди ветеранов США, большинство устройств были настольными или ноутбуками (около 34% мобильных), а 93,41% пользователей находились в США."
+ },
+ {
+  "chunk_id": "PMC10632916",
+  "question": "How accurate are radar and under-mattress sleep trackers compared with polysomnography in older adults with mildly disturbed sleep?",
+  "answer": "All three contactless devices overestimated total sleep time by over 90 minutes and underestimated wake after sleep onset; the bedside radar discriminated sleep from wake best (MCC 0.63) and sleep stage prediction was unsatisfactory overall.",
+  "question_ru": "Насколько точны радарные и подматрасные трекеры сна по сравнению с полисомнографией у пожилых людей с умеренно нарушенным сном?",
+  "summary_ru": "В лабораторном исследовании 35 пожилых людей три бесконтактные технологии (радар Somnofy и подматрасные Withings и Emfit) сравнивались с полисомнографией и актиграфией. Все завышали общее время сна и занижали бодрствование после засыпания; радар лучше различал сон и бодрствование, а определение стадий было неудовлетворительным.",
+  "answer_ru": "Все три бесконтактных устройства завышали общее время сна более чем на 90 минут и занижали бодрствование после засыпания; прикроватный радар лучше всех различал сон и бодрствование (MCC 0,63), а предсказание стадий сна в целом было неудовлетворительным."
+ },
+ {
+  "chunk_id": "PMC10655383",
+  "question": "Does poor sleep quality before hip fracture surgery predict postoperative confusion in patients over 60?",
+  "answer": "Yes. Preoperative sleep disorders were independently associated with postoperative delirium (OR 1.477), and preoperative PSQI score predicted delirium with an AUC of 0.808; 30.1% of 143 patients developed delirium.",
+  "question_ru": "Предсказывает ли плохое качество сна перед операцией при переломе бедра послеоперационную спутанность сознания у пациентов старше 60 лет?",
+  "summary_ru": "Проспективное наблюдательное исследование 143 пациентов старше 60 лет с переломом проксимального отдела бедра: качество сна до операции оценивалось по PSQI, делирий по CAM. Делирий развился у 30,1%; нарушения сна независимо связаны с ним, а PSQI имел AUC 0,808.",
+  "answer_ru": "Да. Дооперационные нарушения сна были независимо связаны с послеоперационным делирием (OR 1,477), а балл PSQI предсказывал делирий с AUC 0,808; делирий развился у 30,1% из 143 пациентов."
+ },
+ {
+  "chunk_id": "PMC10686278",
+  "question": "How well do nurses and doctors in newborn intensive care know about infant sleep and take it into account in daily care?",
+  "answer": "In a survey of 427 Dutch professionals, sleep was rated important but knowledge of sleep physiology scored low, 91.8% timed elective care around sleep, assessments were not science-based, and sleep was rarely discussed at rounds and handovers.",
+  "question_ru": "Насколько медработники отделений интенсивной терапии новорождённых знают о сне младенцев и учитывают его в ежедневном уходе?",
+  "summary_ru": "Опрос 427 нидерландских специалистов из 34 больниц о знаниях и практике, связанных со сном новорождённых в отделении интенсивной терапии. Сон считают важным, но знания физиологии сна низкие, оценка сна не основана на науке, а обсуждается он редко.",
+  "answer_ru": "В опросе 427 нидерландских специалистов сон считали важным, но знания физиологии сна оказались низкими, 91,8% согласовывали время плановых процедур со сном, оценка сна не опиралась на научные знания, а на обходах и передаче смены сон обсуждали редко."
+ },
+ {
+  "chunk_id": "PMC10733894",
+  "question": "How does nicotine influence alertness and sleep compared with other stimulants, and how does its effect vary by form of consumption?",
+  "answer": "Nicotine increases alertness, wakefulness, attention and focus; its half-life varies with the form and route of administration, and users may develop tolerance, heightened sensitivity and addiction.",
+  "question_ru": "Как никотин влияет на бодрствование и сон по сравнению с другими стимуляторами и как эффект зависит от формы употребления?",
+  "summary_ru": "Нарративный обзор влияния никотина на центральную нервную систему и сон. Отмечается усиление бодрствования, внимания и сосредоточенности; период полувыведения зависит от формы и способа введения, возможны толерантность, повышенная чувствительность и зависимость.",
+  "answer_ru": "Никотин повышает бодрствование, внимание и сосредоточенность; период его полувыведения зависит от формы и способа введения, а у потребителей возможны толерантность, повышенная чувствительность и зависимость."
+ },
+ {
+  "chunk_id": "PMC10769009",
+  "question": "Which household or neighborhood factor explains why sleep duration differs between racial groups of American teenagers?",
+  "answer": "Only household socioeconomic status mediated the disparities, explaining 11.6% for African American, 9.9% for American Indian and 42.4% for Latinx differences versus White adolescents; neighborhood factors did not, and higher status was unexpectedly associated with short sleep.",
+  "question_ru": "Какой фактор домохозяйства или района объясняет различия в продолжительности сна между расовыми группами американских подростков?",
+  "summary_ru": "На данных Add Health (n=13019) с помощью структурного моделирования проверено, объясняют ли факторы района и семьи расовые различия в продолжительности сна подростков. Опосредовал различия только социально-экономический статус домохозяйства, причём более высокий статус неожиданно был связан с короткой продолжительностью сна.",
+  "answer_ru": "Различия опосредовал только социально-экономический статус домохозяйства, объясняя 11,6% различий для афроамериканцев, 9,9% для коренных американцев и 42,4% для латиноамериканцев по сравнению с белыми подростками; факторы района не опосредовали, а более высокий статус неожиданно был связан с короткой продолжительностью сна."
+ },
+ {
+  "chunk_id": "PMC10789060",
+  "question": "What share of expectant mothers in Ethiopia suffer from disturbed sleep and which factors raise the odds?",
+  "answer": "The pooled prevalence was 50.43%; third trimester, multigravidity, unplanned pregnancy, depression, stress, anxiety and poor sleep hygiene were significantly associated with sleep disturbance.",
+  "question_ru": "Какая доля беременных женщин в Эфиопии страдает нарушениями сна и какие факторы повышают шансы?",
+  "summary_ru": "Систематический обзор и метаанализ шести наблюдательных исследований эфиопских беременных женщин. Объединённая распространённость нарушений сна составила 50,43%; с ними связаны третий триместр, многоплодная беременность в анамнезе, незапланированная беременность, депрессия, стресс, тревога и плохая гигиена сна.",
+  "answer_ru": "Объединённая распространённость составила 50,43%; третий триместр, повторная беременность, незапланированная беременность, депрессия, стресс, тревога и плохая гигиена сна были значимо связаны с нарушением сна."
+ },
+ {
+  "chunk_id": "PMC10847663",
+  "question": "Can nurse-led psychological empowerment improve resilience and sleep in intensive care patients with post-traumatic stress?",
+  "answer": "Yes. Compared with routine psychological intervention, empowerment intervention led by specialist nurses yielded higher resilience scores and lower PSQI scores, reduced PTSD symptoms, anxiety and depression, and promoted post-traumatic growth.",
+  "question_ru": "Может ли психологическое расширение возможностей под руководством медсестёр улучшить устойчивость и сон у пациентов реанимации с посттравматическим стрессом?",
+  "summary_ru": "Ретроспективное исследование 86 пациентов ОИТ с ПТСР, разделённых на группу рутинной психологической помощи и группу вмешательства под руководством специализированных медсестёр. Во второй группе выше психологическая устойчивость и лучше сон (PSQI), снижены тревога и депрессия, больше посттравматического роста.",
+  "answer_ru": "Да. По сравнению с рутинным вмешательством, подход под руководством специализированных медсестёр дал более высокие показатели устойчивости и более низкие баллы PSQI, снизил симптомы ПТСР, тревогу и депрессию и способствовал посттравматическому росту."
+ },
+ {
+  "chunk_id": "PMC10861357",
+  "question": "Does a diabetes drug protect blood sugar control and muscle energy-producing function in obese people with moderate to severe sleep apnea on positive airway pressure?",
+  "answer": "In a small double-blind trial, metformin for three months prevented increases in insulin release and the decline in whole-body glucose homeostasis and improved skeletal muscle mitochondrial respiratory capacity relative to placebo, though insulin sensitivity did not change.",
+  "question_ru": "Защищает ли препарат от диабета контроль сахара в крови и энергетическую функцию мышц у людей с ожирением и умеренным или тяжёлым апноэ сна на терапии положительным давлением?",
+  "summary_ru": "Пилотное двойное слепое рандомизированное исследование 16 взрослых с ожирением и апноэ сна на PAP-терапии: 3 месяца метформина или плацебо. Метформин предотвратил рост высвобождения инсулина и ухудшение гомеостаза глюкозы и улучшил дыхательную способность митохондрий скелетных мышц.",
+  "answer_ru": "В небольшом двойном слепом исследовании трёхмесячный приём метформина предотвратил рост секреции инсулина и ухудшение гомеостаза глюкозы и улучшил митохондриальную дыхательную способность скелетных мышц по сравнению с плацебо, хотя инсулиночувствительность не изменилась."
+ },
+ {
+  "chunk_id": "PMC10863828",
+  "question": "Are short or long nightly sleep durations linked to white matter damage on brain MRI in middle-aged adults without stroke or dementia?",
+  "answer": "Yes. Short sleep was associated with greater white matter hyperintensity presence and volume and worse fractional anisotropy, and long sleep with larger hyperintensity volume and worse fractional anisotropy, compared with 7 to under 9 hours.",
+  "question_ru": "Связана ли короткая или длинная ночная продолжительность сна с повреждением белого вещества по МРТ головного мозга у людей среднего возраста без инсульта и деменции?",
+  "summary_ru": "Проспективное МРТ-исследование 39771 человека среднего возраста из UK Biobank. По сравнению с оптимальным сном (7-9 часов), короткий сон связан с большим риском и объёмом гиперинтенсивностей белого вещества и худшей фракционной анизотропией, а длинный сон с большим объёмом и худшей анизотропией.",
+  "answer_ru": "Да. Короткий сон был связан с большей частотой и объёмом гиперинтенсивностей белого вещества и худшей фракционной анизотропией, а длинный сон с большим объёмом гиперинтенсивностей и худшей фракционной анизотропией по сравнению со сном 7-9 часов."
+ },
+ {
+  "chunk_id": "PMC10960979",
+  "question": "Do pain and sleep problems mediate the link between physical exercise and depression or anxiety in elderly Americans?",
+  "answer": "Exercise was negatively associated with depressive/anxiety symptoms and bothersome pain but not with sleep problems; about 10% of the total effect on depressive/anxiety symptoms was mediated through pain.",
+  "question_ru": "Опосредуют ли боль и проблемы со сном связь между физической активностью и депрессией или тревогой у пожилых американцев?",
+  "summary_ru": "На данных национального исследования старения (N=5593, возраст 65+) с помощью модели путей изучена связь умеренных и интенсивных физических упражнений с депрессией, тревогой, болью и проблемами сна. Упражнения снижали депрессию, тревогу и боль, но не связаны со сном; около 10% эффекта опосредовано болью.",
+  "answer_ru": "Физическая активность была отрицательно связана с симптомами депрессии и тревоги и мешающей болью, но не связана с проблемами сна; около 10% общего эффекта на симптомы депрессии и тревоги опосредовано болью."
+ },
+ {
+  "chunk_id": "PMC11000644",
+  "question": "Which hospital or university employees faced the biggest rise in metabolic syndrome risk after the coronavirus pandemic began in Japan?",
+  "answer": "The pandemic increased the probability of new-onset metabolic syndrome by 4.4% overall, with the intensive care department showing the highest increase of 15.4% among departments.",
+  "question_ru": "У каких сотрудников больницы или университета риск метаболического синдрома вырос больше всего после начала пандемии коронавируса в Японии?",
+  "summary_ru": "На данных медосмотров сотрудников кампуса Окаяма (3572 человека) с помощью X-learner оценён гетерогенный эффект пандемии COVID-19 на новый метаболический синдром. Вероятность выросла в среднем на 4,4%, а наибольший рост (15,4%) отмечен у работников отделения интенсивной терапии.",
+  "answer_ru": "Пандемия повысила вероятность нового метаболического синдрома в среднем на 4,4%, причём наибольший рост на 15,4% показало отделение интенсивной терапии."
+ },
+ {
+  "chunk_id": "PMC11009489",
+  "question": "What does the evidence say about whether sounds, smells or touch during sleep change what people dream about?",
+  "answer": "A review of 51 publications found stimulus-dependent dream changes reported in 0 to about 80% of cases, with heterogeneous methods, and a lack of understanding of the underlying mechanisms and neurophysiological correlates.",
+  "question_ru": "Что говорят данные о том, меняют ли звуки, запахи или прикосновения во время сна содержание сновидений?",
+  "summary_ru": "Систематический обзор по PRISMA 51 публикации о влиянии сенсорной стимуляции (слуховой, соматосенсорной, обонятельной и др.) на ментацию во сне. Частота изменений снов варьируется от 0 до около 80% из-за разнородности методов; механизмы и нейрофизиологические корреляты остаются неясными.",
+  "answer_ru": "Обзор 51 публикации показал, что изменения снов, зависящие от стимула, фиксировались в диапазоне от 0 до около 80% случаев при разнородных методах, при этом механизмы и нейрофизиологические корреляты плохо изучены."
+ },
+ {
+  "chunk_id": "PMC11032716",
+  "question": "Which nerve block additive gives better pain relief and less sleep disturbance after bunion surgery, a steroid or an alpha-2 agonist?",
+  "answer": "Motor block duration and 48-hour pain scores did not differ significantly, but patients given dexamethasone reported less interference with sleep, daily activities and mood and more satisfactory pain management than those given dexmedetomidine.",
+  "question_ru": "Какая добавка к блокаде нерва лучше облегчает боль и меньше нарушает сон после операции по поводу вальгусной деформации стопы: стероид или агонист альфа-2?",
+  "summary_ru": "Ретроспективное сравнение 62 пациентов с операцией по поводу hallux valgus при блокаде подколенного седалищного нерва: дексаметазон или дексмедетомидин в качестве адъювантов. Длительность блока и боль через 48 часов не различались, но дексаметазон меньше нарушал сон и повседневную активность.",
+  "answer_ru": "Длительность моторного блока и боль через 48 часов значимо не различались, но пациенты с дексаметазоном сообщали о меньшем влиянии на сон, повседневную активность и настроение и о более удовлетворительном обезболивании, чем с дексмедетомидином."
+ },
+ {
+  "chunk_id": "PMC11082440",
+  "question": "Which mental health side effects were reported after approved coronavirus vaccination in South Korea, according to systematic review?",
+  "answer": "All seven included studies reported sleep disturbances, such as insomnia and narcolepsy, as the most prevalent adverse events, two reported anxiety-related events, and depression was not reported.",
+  "question_ru": "Какие психические нежелательные явления сообщались после вакцинации против коронавируса в Южной Корее согласно систематическому обзору?",
+  "summary_ru": "Систематический обзор (7 из 301 статьи) о психиатрических нежелательных явлениях после COVID-19 вакцин, одобренных в Республике Корея. Все исследования сообщали о нарушениях сна, два о тревоге; депрессия не отмечена. Подчёркнута необходимость дальнейшего наблюдения.",
+  "answer_ru": "Во всех семи включённых исследованиях сообщалось о нарушениях сна, таких как бессонница и нарколепсия, как наиболее распространённых нежелательных явлениях, в двух о явлениях, связанных с тревогой, депрессия не отмечалась."
+ },
+ {
+  "chunk_id": "PMC11126725",
+  "question": "What proportion of Portuguese primary school children meet recommendations for physical activity, screen time and sleep together?",
+  "answer": "Only 3.7% met all three 24-hour movement guidelines while 11.9% met none; boys complied more with physical activity and girls with screen time recommendations, with no sex difference for all three together.",
+  "question_ru": "Какая доля португальских младших школьников одновременно соблюдает рекомендации по физической активности, экранному времени и сну?",
+  "summary_ru": "Поперечное исследование 1351 португальского ребёнка (7-8 лет): по родительским анкетам оценено соблюдение рекомендаций по активности, экранному времени и сну. Все три рекомендации выполняют лишь 3,7%, ни одной 11,9%; значимых половых различий по соблюдению всех трёх нет.",
+  "answer_ru": "Все три рекомендации по суточной активности выполнили только 3,7% детей, а ни одной 11,9%; мальчики лучше соблюдали рекомендации по физической активности, а девочки по экранному времени, без половых различий по всем трём вместе."
+ },
+ {
+  "chunk_id": "PMC11196075",
+  "question": "Does adding a constipation drug to the split-dose bowel prep solution improve colon cleanliness before colonoscopy in chronically constipated patients?",
+  "answer": "Yes. Adequate bowel preparation was higher with 4L PEG plus one day of linaclotide (80.0%) and 3L PEG plus three days of linaclotide (84.4%) than with 4L PEG alone (60.3%), with fewer mild adverse events in the first group.",
+  "question_ru": "Улучшает ли добавление препарата от запора к разделённому приёму раствора для подготовки кишечника его чистоту перед колоноскопией у пациентов с хроническим запором?",
+  "summary_ru": "Многоцентровое рандомизированное исследование 502 пациентов с хроническим запором: сравнены четыре схемы PEG с линаклотидом и без. Комбинации 4 л PEG с 1 днём линаклотида и 3 л PEG с 3 днями линаклотида дали более высокую долю адекватной подготовки и баллы BBPS, чем 4 л PEG.",
+  "answer_ru": "Да. Доля адекватной подготовки была выше при 4 л PEG с одним днём линаклотида (80,0%) и 3 л PEG с тремя днями линаклотида (84,4%), чем при одном 4 л PEG (60,3%), а лёгких нежелательных явлений в первой группе было меньше."
+ },
+ {
+  "chunk_id": "PMC11197883",
+  "question": "Can disrupted body clock or sleep timing during the teenage years have effects that last into adulthood?",
+  "answer": "The review argues that because the adolescent brain is undergoing major restructuring, circadian disruption in this period may have adverse consequences persisting across the lifespan, though few longitudinal studies exist.",
+  "question_ru": "Могут ли нарушения биологических часов или времени сна в подростковом возрасте иметь последствия, сохраняющиеся во взрослой жизни?",
+  "summary_ru": "Обзор литературы о долгосрочных последствиях нарушений циркадного ритма в подростковом возрасте, когда мозг активно перестраивается. Лонгитюдных работ мало; подчёркивается важность понимания последствий из-за конфликта школьного расписания и внутренних ритмов.",
+  "answer_ru": "В обзоре утверждается, что из-за серьёзной перестройки мозга подростка нарушения циркадного ритма в этот период могут иметь неблагоприятные последствия, сохраняющиеся всю жизнь, хотя лонгитюдных исследований мало."
+ },
+ {
+  "chunk_id": "PMC11219113",
+  "question": "How is perceived social support related to fatigue, pain, depression and sleep quality in kidney failure patients on dialysis?",
+  "answer": "Higher perceived social support correlated with less fatigue, pain, depressive symptoms and anxiety and with better sleep quality (r=-0.32) and mental quality of life, with stronger associations in men and non-Hispanic patients.",
+  "question_ru": "Как воспринимаемая социальная поддержка связана с усталостью, болью, депрессией и качеством сна у пациентов с почечной недостаточностью на диализе?",
+  "summary_ru": "Вторичный поперечный анализ 160 пациентов на гемодиализе: связь воспринимаемой социальной поддержки (MSPSS) с болью, депрессией, усталостью, тревогой, сном и качеством жизни. Более высокая поддержка связана с лучшими показателями, особенно у мужчин и не латиноамериканцев.",
+  "answer_ru": "Более высокая воспринимаемая социальная поддержка коррелировала с меньшей усталостью, болью, депрессией и тревогой и с лучшим качеством сна (r=-0,32) и психическим качеством жизни, причём связи были сильнее у мужчин и пациентов не латиноамериканского происхождения."
+ },
+ {
+  "chunk_id": "PMC11411122",
+  "question": "Do anxiety and sleep duration affect each other in both directions among Chinese schoolchildren before and during the pandemic lockdown?",
+  "answer": "Yes. Higher anxiety before lockdown predicted shorter sleep during lockdown, and shorter sleep before lockdown predicted higher anxiety during it, in a cohort of 7681 children.",
+  "question_ru": "Влияют ли тревожность и продолжительность сна друг на друга в обоих направлениях у китайских школьников до и во время карантина пандемии?",
+  "summary_ru": "Школьное лонгитюдное исследование 7681 ребёнка в Китае: оценены изменения сна и тревоги до и после карантина COVID-19 (GEE и кросс-лагированный анализ). Во время карантина снизились упражнения, тревога и сон; выявлена двунаправленная связь между тревогой и продолжительностью сна.",
+  "answer_ru": "Да. Более высокая тревожность до карантина предсказывала более короткий сон во время карантина, а более короткий сон до карантина предсказывал более высокую тревожность во время него, в когорте из 7681 ребёнка."
+ },
+ {
+  "chunk_id": "PMC11417868",
+  "question": "What health and fitness benefits does regular pool swimming training have for young teenagers according to systematic review?",
+  "answer": "Swimming appears to improve cardiorespiratory fitness, cardiac output, haemodynamics, heart growth, motor performance and body composition, while evidence on bone health, posture, motor skills and sleep quality is missing.",
+  "question_ru": "Какую пользу для здоровья и физической формы приносят регулярные занятия плаванием в бассейне для ранних подростков согласно систематическому обзору?",
+  "summary_ru": "Систематический обзор 20 нерандомизированных исследований влияния плавания на физическую подготовку и здоровье подростков раннего пубертата. Плавание улучшает кардиореспираторную форму, сердечный выброс, гемодинамику, рост сердца, моторику и состав тела, но данных по костям, осанке и сну не хватает.",
+  "answer_ru": "Плавание, по-видимому, улучшает кардиореспираторную выносливость, сердечный выброс, гемодинамику, рост сердца, двигательные показатели и состав тела, тогда как данных о здоровье костей, осанке, моторных навыках и качестве сна не хватает."
+ },
+ {
+  "chunk_id": "PMC11446952",
+  "question": "How consistently do studies report methods when analyzing sleep, sedentary time and physical activity as parts of a whole day using log-ratio techniques?",
+  "answer": "Among 102 studies, reporting practices varied considerably: methodological justification was usually high but other domains were inconsistent, and some items such as the definition of a day were seldom reported.",
+  "question_ru": "Насколько последовательно исследования описывают методы при анализе сна, малоподвижности и физической активности как частей целых суток с помощью логарифмических преобразований отношений?",
+  "summary_ru": "Систематический обзор 102 наблюдательных исследований, использующих композиционный анализ данных для связи 24-часового поведения (сон, сидячее время, активность) со здоровьем. Практики отчётности сильно различаются: обоснование методов обычно хорошее, остальные разделы непоследовательны.",
+  "answer_ru": "Среди 102 исследований практики отчётности существенно различались: методологическое обоснование обычно было высоким, но другие разделы были непоследовательными, а некоторые пункты, например определение суток, указывались редко."
+ },
+ {
+  "chunk_id": "PMC11448012",
+  "question": "What is the plan for testing a press-needle acupuncture device for altitude sickness symptoms against sham treatment?",
+  "answer": "A single-center randomized, single-blinded, placebo-controlled trial of at least 114 participants will compare electro-thumbtack needle stimulation of seven acupoints for 48 hours with sham acupuncture, with Lake Louise score improvement as the primary outcome.",
+  "question_ru": "Каков план испытания иглотерапевтического устройства с прижимной иглой при симптомах высотной болезни по сравнению с имитацией лечения?",
+  "summary_ru": "Протокол одноцентрового рандомизированного одинарного слепого плацебо-контролируемого исследования эффективности и безопасности электрической иглы-кнопки при острой горной болезни у не менее 114 участников. Стимулируются семь точек в течение 48 часов; основной исход улучшение по шкале Lake Louise.",
+  "answer_ru": "В одноцентровом рандомизированном одинарном слепом плацебо-контролируемом исследовании минимум 114 участников стимуляция семи акупунктурных точек электрической иглой-кнопкой в течение 48 часов будет сравнена с имитацией иглоукалывания; основной исход улучшение по шкале Lake Louise."
+ },
+ {
+  "chunk_id": "PMC11456523",
+  "question": "Does insomnia before magnetic brain stimulation affect treatment response in depression, and does taking sleep medication matter?",
+  "answer": "Baseline insomnia was not associated with treatment effectiveness, and sleep quality improved after stimulation; but among patients with significant insomnia, those not using sleep medications had worse post-treatment depression scores than those using them.",
+  "question_ru": "Влияет ли бессонница перед магнитной стимуляцией мозга на ответ на лечение депрессии и имеет ли значение приём снотворных?",
+  "summary_ru": "Наблюдательный анализ 975 пациентов с депрессией, получавших курс рТМС в двух клиниках США. Исходная бессонница не связана с эффективностью, сон улучшается после лечения; среди пациентов со значимой бессонницей те, кто не принимал снотворные, имели худшие итоговые баллы депрессии.",
+  "answer_ru": "Исходная бессонница не была связана с эффективностью лечения, а качество сна улучшалось после стимуляции; но среди пациентов со значимой бессонницей не принимавшие снотворные имели худшие итоговые показатели депрессии, чем принимавшие."
+ },
+ {
+  "chunk_id": "PMC11458856",
+  "question": "How does the sleep hormone relieve nerve injury pain through receptors in the anterior cingulate cortex of mice?",
+  "answer": "Melatonin relieved neuropathic pain selectively via MT2 receptors on neurons and microglia in the anterior cingulate cortex, reducing pyramidal cell excitability through the Gαi pathway and shifting microglia from M1 to M2 polarization to reduce inflammation.",
+  "question_ru": "Как гормон сна снимает боль при повреждении нерва через рецепторы в передней поясной коре мышей?",
+  "summary_ru": "На модели невропатической боли у мышей (повреждение нерва) показано, что мелатонин дозозависимо облегчает боль через рецептор MT2 на нейронах и микроглии передней поясной коры. Он снижает возбудимость пирамидных клеток через Gαi и сдвигает поляризацию микроглии от M1 к M2, снижая воспаление.",
+  "answer_ru": "Мелатонин облегчал невропатическую боль избирательно через рецепторы MT2 на нейронах и микроглии передней поясной коры, снижая возбудимость пирамидных клеток через путь Gαi и смещая поляризацию микроглии от M1 к M2 для уменьшения воспаления."
+ },
+ {
+  "chunk_id": "PMC11543482",
+  "question": "How do work schedules, alarm clocks and sunset time shape bedtime and wake-up time in Spain, where official time differs from solar time?",
+  "answer": "In 9,947 participants, wake-up was 2 hours earlier and bedtime 1 hour earlier on workdays than free days, and social factors (work start time, alarm use), biological factors (age, gender) and environmental factors (sunset time) significantly predicted sleep schedules.",
+  "question_ru": "Как рабочие графики, будильники и время заката влияют на время отхода ко сну и пробуждения в Испании, где официальное время отличается от солнечного?",
+  "summary_ru": "Анкетное исследование 9947 жителей Испании с введением индекса Three Times Score для анализа связи режима сна, социального и природного времени. Выявлены различия между рабочими и свободными днями, возрастные и гендерные особенности, а время начала работы, будильник, возраст, пол и закат значимо предсказывают расписание сна.",
+  "answer_ru": "У 9947 участников пробуждение в рабочие дни было на 2 часа, а отход ко сну на 1 час раньше, чем в свободные; социальные (время начала работы, будильник), биологические (возраст, пол) и средовые (время заката) факторы значимо предсказывали режим сна."
+ },
+ {
+  "chunk_id": "PMC11565087",
+  "question": "Can speech recorded on mobile phones detect depression, anxiety, insomnia and fatigue while accounting for uncertainty and demographic fairness?",
+  "answer": "Yes. Using a pretrained Whisper model with pooling and oversampling, detection AUCs were 0.68 to 0.78 across symptoms, the system could abstain when uncertain, and fairness was consistent for sex but worse for education and age groups.",
+  "question_ru": "Можно ли по речи, записанной на мобильном телефоне, выявлять депрессию, тревогу, бессонницу и усталость с учётом неопределённости и справедливости по демографическим группам?",
+  "summary_ru": "На 865 здоровых взрослых разработан конвейер анализа речи с предобученными моделями (лучшая Whisper M). Достигнута хорошая детекция депрессии, тревоги, бессонницы и усталости (AUC 0,68-0,78), оценка тяжести и оценка неопределённости; справедливость хороша по полу, хуже по образованию и возрасту.",
+  "answer_ru": "Да. С предобученной моделью Whisper с пулингом и передискретизацией AUC обнаружения составили 0,68-0,78 по разным симптомам, система могла воздерживаться при неопределённости, а справедливость была согласованной по полу, но хуже по образованию и возрасту."
+ },
+ {
+  "chunk_id": "PMC11618965",
+  "question": "Which breathing exercise improves sleep better in elderly lung disease patients, belly breathing or breathing through pursed lips?",
+  "answer": "Both diaphragmatic and pursed-lip breathing significantly improved sleep quality in elderly COPD patients with no significant difference between them, although the diaphragmatic-then-pursed-lip sequence produced greater average improvement.",
+  "question_ru": "Какое дыхательное упражнение лучше улучшает сон у пожилых пациентов с лёгочным заболеванием: диафрагмальное дыхание или дыхание сжатыми губами?",
+  "summary_ru": "Перекрёстное клиническое испытание 60 пожилых пациентов с ХОБЛ: диафрагмальное дыхание и дыхание сжатыми губами по 4 недели в двух последовательностях, качество сна по PSQI. Оба упражнения значимо улучшили сон без различий между ними, но последовательность диафрагмальное затем сжатые губы дала больший эффект.",
+  "answer_ru": "Оба упражнения (диафрагмальное дыхание и дыхание сжатыми губами) значимо улучшили качество сна у пожилых пациентов с ХОБЛ без значимой разницы между ними, хотя последовательность диафрагмальное затем сжатые губы дала большее среднее улучшение."
+ },
+ {
+  "chunk_id": "PMC11624751",
+  "question": "What is the design of a trial testing restricted daily eating hours for weight change in South African women with HIV on dolutegravir?",
+  "answer": "A randomized trial of 152 women aged 20-45 with overweight or obesity in Khayelitsha will compare an 8-10 hour eating window plus nutrition sessions against standard care for 12 months, with body weight as the primary outcome.",
+  "question_ru": "Каков дизайн испытания ограничения времени приёма пищи в течение дня для изменения веса у южноафриканских женщин с ВИЧ, принимающих долутегравир?",
+  "summary_ru": "Протокол рандомизированного исследования TESSA: 152 женщины 20-45 лет с избыточным весом или ожирением и ВИЧ из Кейптауна, получающие терапию на основе долутегравира, делятся на группу с питанием в окне 8-10 часов и контрольную на 12 месяцев. Основной исход масса тела, вторичные кардиометаболические показатели.",
+  "answer_ru": "Рандомизированное исследование 152 женщин 20-45 лет с избыточным весом или ожирением в Кхайелитше сравнит 8-10-часовое окно приёма пищи с обучающими сессиями по питанию и стандартную помощь в течение 12 месяцев; основной исход масса тела."
+ },
+ {
+  "chunk_id": "PMC11667456",
+  "question": "How does a five-day Mediterranean-style diet compared with a Western diet affect mood and cognition in adults with mild anxiety and depression?",
+  "answer": "This is a protocol for a cross-over randomized trial of 25 UK adults, each following a 5-day Mediterranean-style and a 5-day Western diet with all meals provided; co-primary outcomes are mood and anxiety, with cognition, brain perfusion, sleep and gut microbiota as secondary outcomes.",
+  "question_ru": "Как пятидневная средиземноморская диета по сравнению с западной влияет на настроение и познание у взрослых с лёгкой тревогой и депрессией?",
+  "summary_ru": "Протокол перекрёстного рандомизированного исследования 25 взрослых британцев с лёгкой или умеренной тревогой и депрессией: каждый соблюдает по 5 дней средиземноморскую и западную диету. Основные исходы настроение и тревога; вторичные когнитивные функции, перфузия мозга, сон, биомаркеры и микробиота.",
+  "answer_ru": "Это протокол перекрёстного рандомизированного исследования 25 взрослых британцев, каждый из которых соблюдает 5-дневную средиземноморскую и 5-дневную западную диету с предоставлением всех приёмов пищи; основные исходы настроение и тревога, вторичные познание, перфузия мозга, сон и микробиота."
+ },
+ {
+  "chunk_id": "PMC11675938",
+  "question": "Do truck drivers and office workers in transport differ in prevalence of back, knee and neck pain, and which factors predict them?",
+  "answer": "Both groups had similar levels of low back, knee and neck pain; low back pain affected 56% of drivers and 47.5% of office workers, age was the most significant predictor of low back pain, and neck pain decreased with more sleep.",
+  "question_ru": "Различается ли распространённость боли в спине, коленях и шее у водителей грузовиков и офисных работников транспортной сферы и какие факторы их предсказывают?",
+  "summary_ru": "Поперечное исследование 48 водителей тяжёлых машин и 40 офисных работников транспорта по модифицированному Нордическому опроснику с анализом байесовской сетью и логистической регрессией. Боли в пояснице, коленях и шее одинаково распространены в обеих группах; возраст главный фактор боли в пояснице, а шейная боль снижается с ростом сна.",
+  "answer_ru": "В обеих группах были схожие уровни боли в пояснице, коленях и шее; боль в пояснице отмечали 56% водителей и 47,5% офисных работников, возраст был главным предиктором боли в пояснице, а боль в шее уменьшалась при увеличении сна."
+ },
+ {
+  "chunk_id": "PMC11676239",
+  "question": "Can the pressure setting for sleep apnea airway therapy be chosen objectively in the daytime from regularity of breathing movements?",
+  "answer": "Yes. A respiratory regularity index from chest movements, lowest at the appropriate pressure, gave a mean pressure of 7.8 cmH2O; after two months the apnea-hypopnea index fell from 43.1 to 3.0 per hour and sleepiness scores decreased.",
+  "question_ru": "Можно ли объективно подобрать давление для терапии апноэ сна днём по регулярности дыхательных движений?",
+  "summary_ru": "У 10 пациентов с обструктивным апноэ сна проведён дневной подбор давления CPAP по индексу регулярности дыхания (RRI) на основе индуктивной плетизмографии; выбирался уровень с наименьшим RRI. После 2 месяцев терапии индекс апноэ-гипопноэ значимо снизился, улучшились сонливость и сатурация.",
+  "answer_ru": "Да. Индекс регулярности дыхания по движениям грудной клетки, минимальный при подходящем давлении, дал среднее давление 7,8 смH2O; через два месяца индекс апноэ-гипопноэ снизился с 43,1 до 3,0 в час, а показатели сонливости уменьшились."
+ },
+ {
+  "chunk_id": "PMC11694574",
+  "question": "Is excessive smartphone use among nursing and midwifery students linked to poor sleep and lower confidence in clinical practice?",
+  "answer": "Yes. Students with cellphone overuse had worse sleep quality, and those with poor sleep had lower clinical self-efficacy; 28% overused cellphones and 63% had poor sleep.",
+  "question_ru": "Связано ли чрезмерное использование смартфона у студентов-медсестёр и акушерок с плохим сном и меньшей уверенностью в клинической практике?",
+  "summary_ru": "Описательно-корреляционное исследование 211 студентов сестринского дела и акушерства в Исфахане. Чрезмерное использование телефона отмечено у 28%, плохой сон у 63%; чрезмерное использование связано с худшим сном, а плохой сон с более низкой самоэффективностью в клинической практике.",
+  "answer_ru": "Да. У студентов с чрезмерным использованием телефона качество сна было хуже, а у студентов с плохим сном самоэффективность в клинической практике была ниже; 28% чрезмерно пользовались телефоном и 63% имели плохой сон."
+ },
+ {
+  "chunk_id": "PMC11721588",
+  "question": "How do teenagers with an inherited swelling disorder describe daily life impacts and satisfaction with preventive medication?",
+  "answer": "Twelve adolescents described painful attacks affecting physical, social, emotional and cognitive functioning, sleep and school, with social withdrawal; since starting prophylaxis attacks were less frequent and severe, and they preferred effective, convenient, self-administered treatments with few side effects.",
+  "question_ru": "Как подростки с наследственным заболеванием, вызывающим отёки, описывают влияние на повседневную жизнь и удовлетворённость профилактическим лечением?",
+  "summary_ru": "Качественное интервью-исследование 12 подростков с наследственным ангиоотёком, получающих профилактику. Приступы болезненны, влияют на физическое, социальное, эмоциональное и когнитивное функционирование, сон и учёбу; после начала профилактики приступы реже и легче, а подростки предпочитают эффективное, удобное самостоятельное лечение.",
+  "answer_ru": "Двенадцать подростков описали болезненные приступы, влияющие на физическое, социальное, эмоциональное и когнитивное функционирование, сон и школу, с социальной изоляцией; после начала профилактики приступы стали реже и легче, а предпочтение отдано эффективному, удобному самостоятельному лечению с минимумом побочных эффектов."
+ },
+ {
+  "chunk_id": "PMC11741586",
+  "question": "How does stopping an opioid painkiller after repeated dosing disturb sleep stages and EEG patterns in rats?",
+  "answer": "During spontaneous oxycodone withdrawal, diurnal structure of sleep, body temperature and activity was profoundly lost (peaking days 2-3) before gradually returning, bout durations decreased, and the aperiodic 1/f slope of the EEG changed, with acute flattening in NREM early in withdrawal.",
+  "question_ru": "Как прекращение приёма опиоидного обезболивающего после повторных доз нарушает стадии сна и паттерны ЭЭГ у крыс?",
+  "summary_ru": "У самцов крыс после 14-дневного курса оксикодона непрерывно записывали ЭЭГ и ЭМГ в течение 8 дней спонтанной отмены. Наблюдалась потеря суточной структуры сна, температуры и активности (пик на днях 2-3), укорочение эпизодов и изменение наклона апериодической 1/f-компоненты ЭЭГ в фазе NREM.",
+  "answer_ru": "При спонтанной отмене оксикодона суточная структура сна, температуры тела и активности резко нарушалась (пик на 2-3 дни) и постепенно восстанавливалась, длительность эпизодов уменьшалась, а наклон апериодической 1/f-компоненты ЭЭГ менялся с острым уплощением в NREM в начале отмены."
+ },
+ {
+  "chunk_id": "PMC11762505",
+  "question": "Can treating sleep disorders reduce anxiety and fear related to long-lasting muscle and bone pain?",
+  "answer": "In a randomized pilot, a sleep and circadian intervention lowered the proportion at abnormal anxiety risk (73.3% to 46.7%) and depression risk (53.3% to 33.3%) more than the control group, improved pain-related anxiety, and controlled sleep disorders, especially insomnia.",
+  "question_ru": "Может ли лечение нарушений сна снизить тревогу и страх, связанные с длительной болью в мышцах и костях?",
+  "summary_ru": "Пилотное рандомизированное исследование 49 пациентов с хронической скелетно-мышечной болью: программа вмешательства по сну и циркадному ритму (с полисомнографией и лечением выявленных нарушений) против контроля. В группе вмешательства сильнее снизились тревога и депрессия по HADS и тревога, связанная с болью.",
+  "answer_ru": "В рандомизированном пилотном исследовании вмешательство по сну и циркадному ритму сильнее снизило долю с патологической тревогой (с 73,3% до 46,7%) и депрессией (с 53,3% до 33,3%), чем контроль, улучшило тревогу, связанную с болью, и позволило контролировать нарушения сна, особенно бессонницу."
+ },
+ {
+  "chunk_id": "PMC11800054",
+  "question": "Does moderate daytime activity predict better nighttime sleep among South African rural herders and farmers wearing wrist actigraphs?",
+  "answer": "Yes. Longer durations of moderate-to-vigorous and low-intensity activity decreased total sleep time and improved sleep quality (higher efficiency, less fragmentation), while prior-night sleep did not affect daytime activity; sleep quality was affected more than duration.",
+  "question_ru": "Предсказывает ли умеренная дневная активность лучший ночной сон у сельских скотоводов и земледельцев Южной Африки, носящих актиграфы на запястье?",
+  "summary_ru": "Анализ актиграфии 113 жителей сельских деревень Восточной Капской провинции (7111 человеко-дней): двунаправленная связь активности и сна. Активность умеренной и низкой интенсивности сокращала общее время сна, но повышала эффективность и снижала фрагментацию, а сон предыдущей ночи не влиял на дневную активность.",
+  "answer_ru": "Да. Большая длительность активности умеренной и высокой, а также низкой интенсивности сокращала общее время сна и улучшала его качество (выше эффективность, меньше фрагментация), а сон предыдущей ночи не влиял на дневную активность; качество сна зависело от активности сильнее, чем длительность."
+ }
+]

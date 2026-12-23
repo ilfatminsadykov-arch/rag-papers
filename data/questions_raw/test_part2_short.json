@@ -1,0 +1,502 @@
+[
+ {
+  "chunk_id": "2407.06629",
+  "question_short": "how can autonomous factory vehicles avoid deadlocks",
+  "question_short_ru": "как автономные заводские машины могут избегать взаимных блокировок"
+ },
+ {
+  "chunk_id": "2408.10064",
+  "question_short": "do cyclists notice driverless cars",
+  "question_short_ru": "замечают ли велосипедисты беспилотные автомобили"
+ },
+ {
+  "chunk_id": "2409.00607",
+  "question_short": "predicting airline flight delays with machine learning",
+  "question_short_ru": "прогнозирование задержек авиарейсов с помощью машинного обучения"
+ },
+ {
+  "chunk_id": "2409.14196",
+  "question_short": "simulating adversarial road users for testing self-driving cars",
+  "question_short_ru": "моделирование враждебных участников движения для тестирования беспилотных автомобилей"
+ },
+ {
+  "chunk_id": "2409.15224",
+  "question_short": "improving pedestrian path prediction using crowd information",
+  "question_short_ru": "улучшение прогноза пути пешехода с помощью информации о толпе"
+ },
+ {
+  "chunk_id": "2410.11008",
+  "question_short": "aligning lidar sensors between cars and roadside units",
+  "question_short_ru": "согласование лидаров между автомобилями и придорожными устройствами"
+ },
+ {
+  "chunk_id": "2410.12672",
+  "question_short": "adding context to time series forecasting models",
+  "question_short_ru": "добавление контекста в модели прогнозирования временных рядов"
+ },
+ {
+  "chunk_id": "2410.12799",
+  "question_short": "personalizing ad load on social media",
+  "question_short_ru": "персонализация объёма рекламы в социальных сетях"
+ },
+ {
+  "chunk_id": "2410.14281",
+  "question_short": "filling gaps in sparse GPS tracks",
+  "question_short_ru": "заполнение пропусков в разреженных GPS-треках"
+ },
+ {
+  "chunk_id": "2410.20687",
+  "question_short": "federated learning for vehicle communication channel selection",
+  "question_short_ru": "федеративное обучение для выбора каналов связи автомобилей"
+ },
+ {
+  "chunk_id": "2411.00662",
+  "question_short": "speeding up training of large expert-based language models",
+  "question_short_ru": "ускорение обучения больших языковых моделей с экспертами"
+ },
+ {
+  "chunk_id": "2411.01608",
+  "question_short": "cooperative decision making for connected cars in mixed traffic",
+  "question_short_ru": "кооперативное принятие решений подключёнными автомобилями в смешанном потоке"
+ },
+ {
+  "chunk_id": "2411.12014",
+  "question_short": "real-time route replanning around moving obstacles",
+  "question_short_ru": "перепланирование маршрута в реальном времени вокруг движущихся препятствий"
+ },
+ {
+  "chunk_id": "2412.03925",
+  "question_short": "camera-based traffic light control with reinforcement learning",
+  "question_short_ru": "управление светофорами по камерам с обучением с подкреплением"
+ },
+ {
+  "chunk_id": "2412.07872",
+  "question_short": "privacy-preserving crop disease detection from leaf images",
+  "question_short_ru": "защищённое по приватности выявление болезней растений по изображениям листьев"
+ },
+ {
+  "chunk_id": "2412.09719",
+  "question_short": "traffic signal control that generalizes to new cities",
+  "question_short_ru": "управление светофорами, обобщающееся на новые города"
+ },
+ {
+  "chunk_id": "2501.08941",
+  "question_short": "reducing noise from urban air taxis",
+  "question_short_ru": "снижение шума городских воздушных такси"
+ },
+ {
+  "chunk_id": "2501.15850",
+  "question_short": "using language models to create dangerous driving scenarios",
+  "question_short_ru": "использование языковых моделей для создания опасных сценариев вождения"
+ },
+ {
+  "chunk_id": "2502.12175",
+  "question_short": "do graph networks help electricity load forecasting",
+  "question_short_ru": "помогают ли графовые сети прогнозировать нагрузку электросети"
+ },
+ {
+  "chunk_id": "2502.12178",
+  "question_short": "generating realistic traffic scenarios with diffusion models",
+  "question_short_ru": "генерация реалистичных дорожных сценариев с помощью диффузионных моделей"
+ },
+ {
+  "chunk_id": "2502.20789",
+  "question_short": "what causes crashes of self-driving cars",
+  "question_short_ru": "что вызывает аварии беспилотных автомобилей"
+ },
+ {
+  "chunk_id": "2503.05997",
+  "question_short": "learning to drive from other vehicles' behavior",
+  "question_short_ru": "обучение вождению по поведению других автомобилей"
+ },
+ {
+  "chunk_id": "2504.01996",
+  "question_short": "efficient object detection for small drones",
+  "question_short_ru": "эффективное обнаружение объектов для небольших дронов"
+ },
+ {
+  "chunk_id": "2504.02450",
+  "question_short": "human-like diverse behavior for autonomous driving agents",
+  "question_short_ru": "человекоподобное разнообразное поведение агентов автономного вождения"
+ },
+ {
+  "chunk_id": "2504.10828",
+  "question_short": "robot navigation in crowds by following people",
+  "question_short_ru": "навигация робота в толпе путём следования за людьми"
+ },
+ {
+  "chunk_id": "2504.14248",
+  "question_short": "why separate flow generation from transition in traffic forecasting",
+  "question_short_ru": "зачем разделять генерацию и переходы потока при прогнозировании трафика"
+ },
+ {
+  "chunk_id": "2504.16374",
+  "question_short": "predicting where pedestrians may suddenly enter the road",
+  "question_short_ru": "предсказание мест, где пешеходы могут внезапно выйти на дорогу"
+ },
+ {
+  "chunk_id": "2505.05738",
+  "question_short": "faster forecasting of many related time series using clustering",
+  "question_short_ru": "более быстрое прогнозирование множества связанных рядов с помощью кластеризации"
+ },
+ {
+  "chunk_id": "2505.06737",
+  "question_short": "better reward design for reinforcement learning driving",
+  "question_short_ru": "лучший дизайн вознаграждения для обучения вождению с подкреплением"
+ },
+ {
+  "chunk_id": "2505.13693",
+  "question_short": "making machine learning systems energy efficient and adaptive",
+  "question_short_ru": "энергоэффективные и адаптивные системы машинного обучения"
+ },
+ {
+  "chunk_id": "2505.18334",
+  "question_short": "can self-driving cars talk to each other in plain language",
+  "question_short_ru": "могут ли беспилотные автомобили общаться на обычном языке"
+ },
+ {
+  "chunk_id": "2506.05378",
+  "question_short": "computer vision for drone tracking and surveillance",
+  "question_short_ru": "компьютерное зрение для слежения и наблюдения с дронов"
+ },
+ {
+  "chunk_id": "2506.07980",
+  "question_short": "generating city traffic patterns without sharing data",
+  "question_short_ru": "генерация городских транспортных потоков без обмена данными"
+ },
+ {
+  "chunk_id": "2506.23995",
+  "question_short": "finding deadlocks in autonomous driving software",
+  "question_short_ru": "поиск взаимных блокировок в программном обеспечении автономного вождения"
+ },
+ {
+  "chunk_id": "2507.08871",
+  "question_short": "generative model of household travel behavior",
+  "question_short_ru": "генеративная модель транспортного поведения домохозяйств"
+ },
+ {
+  "chunk_id": "2507.11991",
+  "question_short": "making self-driving planners robust at crossings",
+  "question_short_ru": "повышение устойчивости планировщиков беспилотных автомобилей на перекрёстках"
+ },
+ {
+  "chunk_id": "2507.15174",
+  "question_short": "transferring traffic light policies from simulation to real roads",
+  "question_short_ru": "перенос политик светофоров из симуляции на реальные дороги"
+ },
+ {
+  "chunk_id": "2508.14804",
+  "question_short": "machine learning for predicting traffic route choice",
+  "question_short_ru": "машинное обучение для прогноза выбора маршрута"
+ },
+ {
+  "chunk_id": "2509.06687",
+  "question_short": "safe control of autonomous boats in canals",
+  "question_short_ru": "безопасное управление автономными судами в каналах"
+ },
+ {
+  "chunk_id": "2509.16894",
+  "question_short": "learning-based racing for small autonomous cars",
+  "question_short_ru": "обучаемые гонки для небольших автономных автомобилей"
+ },
+ {
+  "chunk_id": "2509.20218",
+  "question_short": "lessons from real-world lane change predictors",
+  "question_short_ru": "уроки реальных предсказателей перестроения"
+ },
+ {
+  "chunk_id": "2510.00460",
+  "question_short": "detecting anomalies in spatial and temporal data",
+  "question_short_ru": "обнаружение аномалий в пространственно-временных данных"
+ },
+ {
+  "chunk_id": "2510.10503",
+  "question_short": "language models as driving planners",
+  "question_short_ru": "языковые модели как планировщики вождения"
+ },
+ {
+  "chunk_id": "2510.14049",
+  "question_short": "benchmark for evaluating causal learning from images",
+  "question_short_ru": "бенчмарк для оценки причинного обучения на изображениях"
+ },
+ {
+  "chunk_id": "2510.24085",
+  "question_short": "electric vehicle following behavior modeling",
+  "question_short_ru": "моделирование поведения электромобилей при следовании"
+ },
+ {
+  "chunk_id": "2511.11676",
+  "question_short": "learning new tasks without forgetting old ones",
+  "question_short_ru": "изучение новых задач без забывания старых"
+ },
+ {
+  "chunk_id": "2512.05721",
+  "question_short": "forecasting mobile network load with operator preferences",
+  "question_short_ru": "прогнозирование нагрузки мобильной сети с учётом предпочтений оператора"
+ },
+ {
+  "chunk_id": "2512.06183",
+  "question_short": "estimating highway speeds from sparse sensors",
+  "question_short_ru": "оценка скоростей на шоссе по разреженным датчикам"
+ },
+ {
+  "chunk_id": "2512.15116",
+  "question_short": "filling missing values in time series with frequency information",
+  "question_short_ru": "заполнение пропусков во временных рядах с помощью частотной информации"
+ },
+ {
+  "chunk_id": "2512.17073",
+  "question_short": "reducing memory traffic in expert-based language models",
+  "question_short_ru": "снижение обмена с памятью в языковых моделях с экспертами"
+ },
+ {
+  "chunk_id": "PMC10029963",
+  "question_short": "other health problems linked to fatty liver",
+  "question_short_ru": "другие проблемы со здоровьем, связанные с жировой болезнью печени"
+ },
+ {
+  "chunk_id": "PMC10086656",
+  "question_short": "machine learning to diagnose heart artery disease",
+  "question_short_ru": "машинное обучение для диагностики болезни артерий сердца"
+ },
+ {
+  "chunk_id": "PMC10104402",
+  "question_short": "sleep, screen time and behavior in young children",
+  "question_short_ru": "сон, экранное время и поведение у маленьких детей"
+ },
+ {
+  "chunk_id": "PMC10108651",
+  "question_short": "does CPAP work for indigenous populations",
+  "question_short_ru": "работает ли CPAP у коренных народов"
+ },
+ {
+  "chunk_id": "PMC10155047",
+  "question_short": "quality of life with home ventilators",
+  "question_short_ru": "качество жизни при домашней вентиляции лёгких"
+ },
+ {
+  "chunk_id": "PMC10235460",
+  "question_short": "why teenagers sleep and wake late",
+  "question_short_ru": "почему подростки поздно ложатся и поздно встают"
+ },
+ {
+  "chunk_id": "PMC10307017",
+  "question_short": "depressive symptoms and death in dialysis patients",
+  "question_short_ru": "симптомы депрессии и смертность у диализных пациентов"
+ },
+ {
+  "chunk_id": "PMC10371150",
+  "question_short": "blood markers of sleep breathing disorders",
+  "question_short_ru": "кровяные маркеры нарушений дыхания во сне"
+ },
+ {
+  "chunk_id": "PMC10441327",
+  "question_short": "opioid exposure in newborn mice and later behavior",
+  "question_short_ru": "воздействие опиоидов на новорождённых мышей и последующее поведение"
+ },
+ {
+  "chunk_id": "PMC10486543",
+  "question_short": "long sleep, stress and stomach cancer",
+  "question_short_ru": "долгий сон, стресс и рак желудка"
+ },
+ {
+  "chunk_id": "PMC10508951",
+  "question_short": "obesity and thyroid in sleep apnea patients",
+  "question_short_ru": "ожирение и щитовидная железа у пациентов с апноэ сна"
+ },
+ {
+  "chunk_id": "PMC10522725",
+  "question_short": "comparing health questionnaires for quality of life",
+  "question_short_ru": "сравнение опросников здоровья для качества жизни"
+ },
+ {
+  "chunk_id": "PMC10599985",
+  "question_short": "brain wave markers of chronic pain",
+  "question_short_ru": "маркеры хронической боли по мозговым волнам"
+ },
+ {
+  "chunk_id": "PMC10620633",
+  "question_short": "who uses online self-help programs for veterans",
+  "question_short_ru": "кто пользуется онлайн-программами самопомощи для ветеранов"
+ },
+ {
+  "chunk_id": "PMC10632916",
+  "question_short": "accuracy of contactless sleep trackers in older people",
+  "question_short_ru": "точность бесконтактных трекеров сна у пожилых людей"
+ },
+ {
+  "chunk_id": "PMC10655383",
+  "question_short": "poor sleep and confusion after hip surgery",
+  "question_short_ru": "плохой сон и спутанность сознания после операции на бедре"
+ },
+ {
+  "chunk_id": "PMC10686278",
+  "question_short": "do neonatal nurses know about infant sleep",
+  "question_short_ru": "знают ли медсёстры о сне новорождённых"
+ },
+ {
+  "chunk_id": "PMC10733894",
+  "question_short": "nicotine effects on sleep",
+  "question_short_ru": "влияние никотина на сон"
+ },
+ {
+  "chunk_id": "PMC10769009",
+  "question_short": "why sleep differs by race in teenagers",
+  "question_short_ru": "почему сон различается по расе у подростков"
+ },
+ {
+  "chunk_id": "PMC10789060",
+  "question_short": "poor sleep during pregnancy in Africa",
+  "question_short_ru": "плохой сон при беременности в Африке"
+ },
+ {
+  "chunk_id": "PMC10847663",
+  "question_short": "nurse-led therapy for stress after intensive care",
+  "question_short_ru": "терапия под руководством медсестёр при стрессе после реанимации"
+ },
+ {
+  "chunk_id": "PMC10861357",
+  "question_short": "diabetes drug for sleep apnea patients",
+  "question_short_ru": "противодиабетический препарат для пациентов с апноэ сна"
+ },
+ {
+  "chunk_id": "PMC10863828",
+  "question_short": "too little or too much sleep and brain damage",
+  "question_short_ru": "слишком мало или много сна и повреждение мозга"
+ },
+ {
+  "chunk_id": "PMC10960979",
+  "question_short": "exercise, pain and depression in older adults",
+  "question_short_ru": "упражнения, боль и депрессия у пожилых людей"
+ },
+ {
+  "chunk_id": "PMC11000644",
+  "question_short": "pandemic effect on metabolic syndrome in workers",
+  "question_short_ru": "влияние пандемии на метаболический синдром у работников"
+ },
+ {
+  "chunk_id": "PMC11009489",
+  "question_short": "can sounds or smells change dreams",
+  "question_short_ru": "могут ли звуки или запахи изменить сновидения"
+ },
+ {
+  "chunk_id": "PMC11032716",
+  "question_short": "nerve block drug additives and sleep after foot surgery",
+  "question_short_ru": "добавки к блокаде нерва и сон после операции на стопе"
+ },
+ {
+  "chunk_id": "PMC11082440",
+  "question_short": "mental side effects of covid vaccines",
+  "question_short_ru": "психические побочные эффекты вакцин от ковида"
+ },
+ {
+  "chunk_id": "PMC11126725",
+  "question_short": "do children meet activity and sleep guidelines",
+  "question_short_ru": "соблюдают ли дети рекомендации по активности и сну"
+ },
+ {
+  "chunk_id": "PMC11196075",
+  "question_short": "better bowel prep for constipated patients",
+  "question_short_ru": "лучшая подготовка кишечника для пациентов с запором"
+ },
+ {
+  "chunk_id": "PMC11197883",
+  "question_short": "long-term effects of body clock disruption in teens",
+  "question_short_ru": "долгосрочные последствия сбоя биоритмов у подростков"
+ },
+ {
+  "chunk_id": "PMC11219113",
+  "question_short": "social support and sleep in dialysis patients",
+  "question_short_ru": "социальная поддержка и сон у диализных пациентов"
+ },
+ {
+  "chunk_id": "PMC11411122",
+  "question_short": "anxiety and sleep in children during lockdown",
+  "question_short_ru": "тревога и сон у детей во время карантина"
+ },
+ {
+  "chunk_id": "PMC11417868",
+  "question_short": "benefits of swimming for young teens",
+  "question_short_ru": "польза плавания для подростков"
+ },
+ {
+  "chunk_id": "PMC11446952",
+  "question_short": "how studies report 24-hour activity and sleep data",
+  "question_short_ru": "как исследования описывают данные о суточной активности и сне"
+ },
+ {
+  "chunk_id": "PMC11448012",
+  "question_short": "acupuncture for altitude sickness",
+  "question_short_ru": "иглоукалывание при высотной болезни"
+ },
+ {
+  "chunk_id": "PMC11456523",
+  "question_short": "does insomnia affect magnetic stimulation for depression",
+  "question_short_ru": "влияет ли бессонница на магнитную стимуляцию при депрессии"
+ },
+ {
+  "chunk_id": "PMC11458856",
+  "question_short": "melatonin and nerve pain in mice",
+  "question_short_ru": "мелатонин и невропатическая боль у мышей"
+ },
+ {
+  "chunk_id": "PMC11543482",
+  "question_short": "how work schedules shape sleep timing",
+  "question_short_ru": "как рабочие графики влияют на время сна"
+ },
+ {
+  "chunk_id": "PMC11565087",
+  "question_short": "detecting depression and insomnia from voice",
+  "question_short_ru": "выявление депрессии и бессонницы по голосу"
+ },
+ {
+  "chunk_id": "PMC11618965",
+  "question_short": "breathing exercises for sleep in lung disease",
+  "question_short_ru": "дыхательные упражнения для сна при болезни лёгких"
+ },
+ {
+  "chunk_id": "PMC11624751",
+  "question_short": "eating window and weight loss in women with HIV",
+  "question_short_ru": "окно приёма пищи и снижение веса у женщин с ВИЧ"
+ },
+ {
+  "chunk_id": "PMC11667456",
+  "question_short": "mediterranean diet and mood in anxious adults",
+  "question_short_ru": "средиземноморская диета и настроение у тревожных взрослых"
+ },
+ {
+  "chunk_id": "PMC11675938",
+  "question_short": "pain in truck drivers versus office staff",
+  "question_short_ru": "боль у водителей грузовиков и офисных сотрудников"
+ },
+ {
+  "chunk_id": "PMC11676239",
+  "question_short": "choosing CPAP pressure objectively in the daytime",
+  "question_short_ru": "объективный подбор давления CPAP днём"
+ },
+ {
+  "chunk_id": "PMC11694574",
+  "question_short": "phone overuse and sleep in students",
+  "question_short_ru": "чрезмерное использование телефона и сон у студентов"
+ },
+ {
+  "chunk_id": "PMC11721588",
+  "question_short": "teenagers living with hereditary swelling disorder",
+  "question_short_ru": "подростки с наследственным заболеванием отёков"
+ },
+ {
+  "chunk_id": "PMC11741586",
+  "question_short": "opioid withdrawal and sleep in rats",
+  "question_short_ru": "отмена опиоидов и сон у крыс"
+ },
+ {
+  "chunk_id": "PMC11762505",
+  "question_short": "sleep treatment for chronic pain anxiety",
+  "question_short_ru": "лечение сна при тревоге из-за хронической боли"
+ },
+ {
+  "chunk_id": "PMC11800054",
+  "question_short": "does daily activity improve sleep in rural communities",
+  "question_short_ru": "улучшает ли дневная активность сон в сельских общинах"
+ }
+]

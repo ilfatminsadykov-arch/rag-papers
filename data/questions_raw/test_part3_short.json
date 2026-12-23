@@ -1,0 +1,502 @@
+[
+ {
+  "chunk_id": "PMC11837683",
+  "question_short": "does dietary toxin exposure shorten sleep in adults",
+  "question_short_ru": "влияет ли воздействие пищевого токсина на сокращение сна у взрослых"
+ },
+ {
+  "chunk_id": "PMC11854149",
+  "question_short": "early childhood sleep problems and sensory sensitivity",
+  "question_short_ru": "проблемы сна в раннем детстве и сенсорная чувствительность"
+ },
+ {
+  "chunk_id": "PMC11870627",
+  "question_short": "brain clock neurons that promote wakefulness",
+  "question_short_ru": "нейроны биологических часов мозга, способствующие бодрствованию"
+ },
+ {
+  "chunk_id": "PMC11931099",
+  "question_short": "blood immune protein as marker of head injury recovery",
+  "question_short_ru": "иммунный белок крови как маркер восстановления после травмы головы"
+ },
+ {
+  "chunk_id": "PMC11950099",
+  "question_short": "how fast does narcolepsy medication start working",
+  "question_short_ru": "как быстро начинает действовать лекарство от нарколепсии"
+ },
+ {
+  "chunk_id": "PMC12025018",
+  "question_short": "explainable deep learning for sleep apnea detection",
+  "question_short_ru": "объяснимое глубокое обучение для выявления апноэ сна"
+ },
+ {
+  "chunk_id": "PMC12025138",
+  "question_short": "supplement for pain relief in fibromyalgia patients",
+  "question_short_ru": "добавка для облегчения боли у пациентов с фибромиалгией"
+ },
+ {
+  "chunk_id": "PMC12049515",
+  "question_short": "depression and anxiety in college students",
+  "question_short_ru": "депрессия и тревога у студентов колледжа"
+ },
+ {
+  "chunk_id": "PMC12066467",
+  "question_short": "does poor sleep explain attention problems in chronic pain",
+  "question_short_ru": "объясняет ли плохой сон проблемы с вниманием при хронической боли"
+ },
+ {
+  "chunk_id": "PMC12109302",
+  "question_short": "neural network for automatic sleep stage scoring",
+  "question_short_ru": "нейронная сеть для автоматической оценки стадий сна"
+ },
+ {
+  "chunk_id": "PMC12109414",
+  "question_short": "sleep apnea in heart valve surgery patients",
+  "question_short_ru": "апноэ сна у пациентов с операцией на клапане сердца"
+ },
+ {
+  "chunk_id": "PMC12141898",
+  "question_short": "exercise in pregnancy and heart disease risk",
+  "question_short_ru": "упражнения при беременности и риск болезней сердца"
+ },
+ {
+  "chunk_id": "PMC12153023",
+  "question_short": "self-tracking apps to reduce stress in family caregivers",
+  "question_short_ru": "приложения для самоотслеживания для снижения стресса у семейных опекунов"
+ },
+ {
+  "chunk_id": "PMC12156089",
+  "question_short": "mental health of breastfeeding mothers in poor communities",
+  "question_short_ru": "психическое здоровье кормящих матерей в бедных сообществах"
+ },
+ {
+  "chunk_id": "PMC12236747",
+  "question_short": "how gut bacteria products affect sleep",
+  "question_short_ru": "как продукты кишечных бактерий влияют на сон"
+ },
+ {
+  "chunk_id": "PMC12251346",
+  "question_short": "what affects growth of breastfed babies",
+  "question_short_ru": "что влияет на рост детей на грудном вскармливании"
+ },
+ {
+  "chunk_id": "PMC12267335",
+  "question_short": "seizure activity during dream sleep in epilepsy",
+  "question_short_ru": "эпилептическая активность во время REM-сна при эпилепсии"
+ },
+ {
+  "chunk_id": "PMC12281675",
+  "question_short": "diabetes medication side effects on mood and sleep",
+  "question_short_ru": "побочные эффекты препаратов от диабета на настроение и сон"
+ },
+ {
+  "chunk_id": "PMC12302761",
+  "question_short": "can massage help poor sleepers nap better",
+  "question_short_ru": "может ли массаж помочь плохо спящим лучше дремать"
+ },
+ {
+  "chunk_id": "PMC12310073",
+  "question_short": "wearable sensor data and mental health over time",
+  "question_short_ru": "данные носимых датчиков и психическое здоровье во времени"
+ },
+ {
+  "chunk_id": "PMC12352242",
+  "question_short": "bedside sleep testing for newborns in hospital",
+  "question_short_ru": "исследование сна у постели новорождённых в больнице"
+ },
+ {
+  "chunk_id": "PMC12387220",
+  "question_short": "dizziness caused by migraine in women",
+  "question_short_ru": "головокружение, вызванное мигренью, у женщин"
+ },
+ {
+  "chunk_id": "PMC12402042",
+  "question_short": "memory problems when lung disease and sleep apnea coexist",
+  "question_short_ru": "проблемы с памятью при сочетании лёгочной болезни и апноэ сна"
+ },
+ {
+  "chunk_id": "PMC12417176",
+  "question_short": "positive airway pressure and stroke recovery in sleep apnea",
+  "question_short_ru": "терапия положительным давлением и восстановление после инсульта при апноэ сна"
+ },
+ {
+  "chunk_id": "PMC12517038",
+  "question_short": "why do lung disease patients feel so tired",
+  "question_short_ru": "почему пациенты с болезнью лёгких так устают"
+ },
+ {
+  "chunk_id": "PMC12550039",
+  "question_short": "activity tracking over the day in children with attention disorder",
+  "question_short_ru": "отслеживание активности в течение дня у детей с нарушением внимания"
+ },
+ {
+  "chunk_id": "PMC12563213",
+  "question_short": "sleep complaints after viral infection lingering symptoms",
+  "question_short_ru": "жалобы на сон при затяжных симптомах после вирусной инфекции"
+ },
+ {
+  "chunk_id": "PMC12571010",
+  "question_short": "balance and walking problems in fibromyalgia",
+  "question_short_ru": "проблемы с равновесием и ходьбой при фибромиалгии"
+ },
+ {
+  "chunk_id": "PMC12583057",
+  "question_short": "anesthetic drug for pain and insomnia after keyhole surgery",
+  "question_short_ru": "анестетик при боли и бессоннице после малоинвазивной операции"
+ },
+ {
+  "chunk_id": "PMC12633831",
+  "question_short": "traffic pollution and kids sleep quality",
+  "question_short_ru": "загрязнение от транспорта и качество сна у детей"
+ },
+ {
+  "chunk_id": "PMC12648271",
+  "question_short": "what do lung scarring disease treatment guidelines cover",
+  "question_short_ru": "что охватывают руководства по лечению рубцевания лёгких"
+ },
+ {
+  "chunk_id": "PMC12666347",
+  "question_short": "movement and sleep habits of hyperactive kids",
+  "question_short_ru": "движение и привычки сна гиперактивных детей"
+ },
+ {
+  "chunk_id": "PMC12723812",
+  "question_short": "scoring shallow breathing events in heart failure",
+  "question_short_ru": "подсчёт эпизодов поверхностного дыхания при сердечной недостаточности"
+ },
+ {
+  "chunk_id": "PMC12797748",
+  "question_short": "does teeth grinding affect snoring",
+  "question_short_ru": "влияет ли скрежет зубами на храп"
+ },
+ {
+  "chunk_id": "PMC12798309",
+  "question_short": "mental health of refugee children",
+  "question_short_ru": "психическое здоровье детей-беженцев"
+ },
+ {
+  "chunk_id": "PMC12980799",
+  "question_short": "how sleep changes as teens become adults",
+  "question_short_ru": "как меняется сон при переходе от подростка ко взрослому"
+ },
+ {
+  "chunk_id": "PMC12999263",
+  "question_short": "environmental causes of Crohn's disease",
+  "question_short_ru": "факторы окружающей среды при болезни Крона"
+ },
+ {
+  "chunk_id": "PMC7052550",
+  "question_short": "throat surgery for children with sleep apnea",
+  "question_short_ru": "операция на горле у детей с апноэ сна"
+ },
+ {
+  "chunk_id": "PMC7145832",
+  "question_short": "brain waves in snorers versus apnea patients",
+  "question_short_ru": "мозговые волны у храпящих и пациентов с апноэ"
+ },
+ {
+  "chunk_id": "PMC7189682",
+  "question_short": "imaging slow brain waves in anesthetized mice",
+  "question_short_ru": "визуализация медленных мозговых волн у наркотизированных мышей"
+ },
+ {
+  "chunk_id": "PMC7358209",
+  "question_short": "sleep problems in soldiers in harsh climates",
+  "question_short_ru": "проблемы со сном у солдат в суровом климате"
+ },
+ {
+  "chunk_id": "PMC7384535",
+  "question_short": "what habits cause poor sleep in undergraduates",
+  "question_short_ru": "какие привычки вызывают плохой сон у студентов"
+ },
+ {
+  "chunk_id": "PMC7387309",
+  "question_short": "psychiatric care for patients hospitalized with coronavirus",
+  "question_short_ru": "психиатрическая помощь пациентам, госпитализированным с коронавирусом"
+ },
+ {
+  "chunk_id": "PMC7445848",
+  "question_short": "does bad sleep in hospital lead to readmission",
+  "question_short_ru": "ведёт ли плохой сон в больнице к повторной госпитализации"
+ },
+ {
+  "chunk_id": "PMC7468850",
+  "question_short": "does diet affect teenagers sleep timing",
+  "question_short_ru": "влияет ли питание на время сна подростков"
+ },
+ {
+  "chunk_id": "PMC7475652",
+  "question_short": "electrical stimulation therapy for restless legs brain changes",
+  "question_short_ru": "электростимуляция при синдроме беспокойных ног и изменения мозга"
+ },
+ {
+  "chunk_id": "PMC7487845",
+  "question_short": "patient satisfaction with migraine prevention injections",
+  "question_short_ru": "удовлетворённость пациентов инъекциями для профилактики мигрени"
+ },
+ {
+  "chunk_id": "PMC7502839",
+  "question_short": "how much sleep do young adults need for brain health",
+  "question_short_ru": "сколько сна нужно молодым взрослым для здоровья мозга"
+ },
+ {
+  "chunk_id": "PMC7512220",
+  "question_short": "energy production defects in chronic fatigue syndrome",
+  "question_short_ru": "нарушения выработки энергии при синдроме хронической усталости"
+ },
+ {
+  "chunk_id": "PMC7708305",
+  "question_short": "night shift work and gum disease",
+  "question_short_ru": "ночная сменная работа и болезни дёсен"
+ },
+ {
+  "chunk_id": "PMC7754116",
+  "question_short": "long-term results of skull surgery in rare craniofacial syndrome",
+  "question_short_ru": "отдалённые результаты операции на черепе при редком черепно-лицевом синдроме"
+ },
+ {
+  "chunk_id": "PMC7754482",
+  "question_short": "does anesthesia type worsen sleep apnea after surgery",
+  "question_short_ru": "ухудшает ли вид анестезии апноэ сна после операции"
+ },
+ {
+  "chunk_id": "PMC7822764",
+  "question_short": "spa therapy for shoulder tendon pain",
+  "question_short_ru": "курортная терапия при боли в сухожилии плеча"
+ },
+ {
+  "chunk_id": "PMC7956377",
+  "question_short": "plant extract effects on rat behavior and sleep",
+  "question_short_ru": "влияние растительного экстракта на поведение и сон крыс"
+ },
+ {
+  "chunk_id": "PMC8069491",
+  "question_short": "sleep and mood in cancer survivors of the mouth",
+  "question_short_ru": "сон и настроение у переживших рак полости рта"
+ },
+ {
+  "chunk_id": "PMC8262326",
+  "question_short": "gut microbiome transplant for stress from night light",
+  "question_short_ru": "пересадка кишечной микробиоты при стрессе от ночного света"
+ },
+ {
+  "chunk_id": "PMC8341641",
+  "question_short": "prenatal alcohol effects on fruit fly brain",
+  "question_short_ru": "влияние пренатального алкоголя на мозг плодовой мушки"
+ },
+ {
+  "chunk_id": "PMC8379469",
+  "question_short": "why do brain cells die in Huntington disease mice",
+  "question_short_ru": "почему гибнут нервные клетки у мышей с болезнью Гентингтона"
+ },
+ {
+  "chunk_id": "PMC8391650",
+  "question_short": "movement and sleep habits of Arab schoolchildren",
+  "question_short_ru": "движение и привычки сна арабских школьников"
+ },
+ {
+  "chunk_id": "PMC8419528",
+  "question_short": "antidepressant for chronic nerve pain",
+  "question_short_ru": "антидепрессант при хронической нервной боли"
+ },
+ {
+  "chunk_id": "PMC8502348",
+  "question_short": "why are ship crews so fatigued",
+  "question_short_ru": "почему экипажи судов так сильно устают"
+ },
+ {
+  "chunk_id": "PMC8555797",
+  "question_short": "free software to analyze activity watch data",
+  "question_short_ru": "бесплатная программа для анализа данных часов-трекеров активности"
+ },
+ {
+  "chunk_id": "PMC8571439",
+  "question_short": "anesthesia effects on brain signals during Parkinson's surgery",
+  "question_short_ru": "влияние анестезии на сигналы мозга при операции при болезни Паркинсона"
+ },
+ {
+  "chunk_id": "PMC8590646",
+  "question_short": "tongue stimulation device for snoring",
+  "question_short_ru": "устройство для стимуляции языка при храпе"
+ },
+ {
+  "chunk_id": "PMC8671746",
+  "question_short": "nearsightedness and anxiety in students during lockdown",
+  "question_short_ru": "близорукость и тревога у студентов во время карантина"
+ },
+ {
+  "chunk_id": "PMC8769857",
+  "question_short": "can turmeric compound help Alzheimer's patients",
+  "question_short_ru": "может ли компонент куркумы помочь пациентам с болезнью Альцгеймера"
+ },
+ {
+  "chunk_id": "PMC8775933",
+  "question_short": "screen use at bedtime and teen weight",
+  "question_short_ru": "использование экранов перед сном и вес подростков"
+ },
+ {
+  "chunk_id": "PMC8786795",
+  "question_short": "daytime sleepiness in a rare movement disorder",
+  "question_short_ru": "дневная сонливость при редком двигательном расстройстве"
+ },
+ {
+  "chunk_id": "PMC8822304",
+  "question_short": "what increases delirium risk in intensive care",
+  "question_short_ru": "что повышает риск делирия в реанимации"
+ },
+ {
+  "chunk_id": "PMC8865846",
+  "question_short": "computer model of memory replay in the brain",
+  "question_short_ru": "компьютерная модель воспроизведения памяти в мозге"
+ },
+ {
+  "chunk_id": "PMC8959969",
+  "question_short": "online platform to improve pregnant women's mood and sleep",
+  "question_short_ru": "онлайн-платформа для улучшения настроения и сна беременных"
+ },
+ {
+  "chunk_id": "PMC9012114",
+  "question_short": "brain network changes in people who act out dreams",
+  "question_short_ru": "изменения мозговых сетей у людей, разыгрывающих сны"
+ },
+ {
+  "chunk_id": "PMC9021408",
+  "question_short": "autoimmune encephalitis in children",
+  "question_short_ru": "аутоиммунный энцефалит у детей"
+ },
+ {
+  "chunk_id": "PMC9076297",
+  "question_short": "how low oxygen at night changes drug breakdown",
+  "question_short_ru": "как низкий уровень кислорода ночью меняет расщепление лекарств"
+ },
+ {
+  "chunk_id": "PMC9202518",
+  "question_short": "do hypnotic drugs help in an autism-related mouse model",
+  "question_short_ru": "помогают ли снотворные на мышиной модели, связанной с аутизмом"
+ },
+ {
+  "chunk_id": "PMC9290304",
+  "question_short": "hospital lighting and nurses sleep",
+  "question_short_ru": "больничное освещение и сон медсестёр"
+ },
+ {
+  "chunk_id": "PMC9291940",
+  "question_short": "how surgery disrupts body clock and sleep",
+  "question_short_ru": "как операция нарушает биологические часы и сон"
+ },
+ {
+  "chunk_id": "PMC9344896",
+  "question_short": "daily time use and happiness in elderly people",
+  "question_short_ru": "распределение времени и счастье у пожилых людей"
+ },
+ {
+  "chunk_id": "PMC9353919",
+  "question_short": "which anesthetic gives better sleep after day surgery",
+  "question_short_ru": "какой анестетик даёт лучший сон после операции в день обращения"
+ },
+ {
+  "chunk_id": "PMC9357714",
+  "question_short": "herbal medicine for sleep apnea",
+  "question_short_ru": "лекарственные травы при апноэ сна"
+ },
+ {
+  "chunk_id": "PMC9359118",
+  "question_short": "mental health care use during the pandemic lockdown",
+  "question_short_ru": "использование психиатрической помощи во время пандемийного карантина"
+ },
+ {
+  "chunk_id": "PMC9364121",
+  "question_short": "nasal sedation before children's throat surgery",
+  "question_short_ru": "назальная седация перед операцией на горле у детей"
+ },
+ {
+  "chunk_id": "PMC9368592",
+  "question_short": "bedtime story app for kids sleep",
+  "question_short_ru": "приложение с историями на ночь для сна детей"
+ },
+ {
+  "chunk_id": "PMC9368707",
+  "question_short": "do sleep problems and depression raise cancer risk",
+  "question_short_ru": "повышают ли проблемы со сном и депрессия риск рака"
+ },
+ {
+  "chunk_id": "PMC9374363",
+  "question_short": "sleeping pills and brain plasticity in insomnia",
+  "question_short_ru": "снотворные и пластичность мозга при бессоннице"
+ },
+ {
+  "chunk_id": "PMC9407786",
+  "question_short": "do compression socks help swollen legs overnight",
+  "question_short_ru": "помогают ли компрессионные носки при отёке ног ночью"
+ },
+ {
+  "chunk_id": "PMC9459661",
+  "question_short": "loss of smell after coronavirus infection",
+  "question_short_ru": "потеря обоняния после коронавирусной инфекции"
+ },
+ {
+  "chunk_id": "PMC9464283",
+  "question_short": "antibody drug for eczema in kids and adults",
+  "question_short_ru": "антитело для лечения экземы у детей и взрослых"
+ },
+ {
+  "chunk_id": "PMC9532923",
+  "question_short": "who should be tested for hormone-related high blood pressure",
+  "question_short_ru": "кого проверять на гормональную гипертонию"
+ },
+ {
+  "chunk_id": "PMC9539084",
+  "question_short": "stimulant-driven body clock separate from the master clock",
+  "question_short_ru": "управляемые стимулятором биологические часы, независимые от главных часов"
+ },
+ {
+  "chunk_id": "PMC9557986",
+  "question_short": "sleep hormone for nerve pain trial",
+  "question_short_ru": "испытание гормона сна при нервной боли"
+ },
+ {
+  "chunk_id": "PMC9583651",
+  "question_short": "fatigue in pilots and truck drivers",
+  "question_short_ru": "усталость у пилотов и водителей грузовиков"
+ },
+ {
+  "chunk_id": "PMC9590674",
+  "question_short": "insomnia and anxiety in depressed patients during lockdown",
+  "question_short_ru": "бессонница и тревога у пациентов с депрессией во время карантина"
+ },
+ {
+  "chunk_id": "PMC9597146",
+  "question_short": "testing a social media addiction questionnaire in teens",
+  "question_short_ru": "проверка опросника по зависимости от соцсетей у подростков"
+ },
+ {
+  "chunk_id": "PMC9606586",
+  "question_short": "brain connectivity differences in people with insomnia",
+  "question_short_ru": "различия связности мозга у людей с бессонницей"
+ },
+ {
+  "chunk_id": "PMC9714918",
+  "question_short": "are parents more worried about hot homes",
+  "question_short_ru": "больше ли родители беспокоятся о жаре в доме"
+ },
+ {
+  "chunk_id": "PMC9818907",
+  "question_short": "chronic fatigue syndrome versus long covid",
+  "question_short_ru": "синдром хронической усталости и затяжной ковид"
+ },
+ {
+  "chunk_id": "PMC9862347",
+  "question_short": "online tools for cancer patients in clinical trials",
+  "question_short_ru": "онлайн-инструменты для онкологических пациентов в клинических испытаниях"
+ },
+ {
+  "chunk_id": "PMC9880202",
+  "question_short": "childhood abuse sleep and internet addiction",
+  "question_short_ru": "жестокое обращение в детстве, сон и интернет-зависимость"
+ },
+ {
+  "chunk_id": "PMC9951040",
+  "question_short": "moral stress in military doctors at war",
+  "question_short_ru": "моральный стресс у военных врачей на войне"
+ }
+]

@@ -1,0 +1,21 @@
+# Установка: py -m pip install -r requirements.txt
+truststore          # сертификаты из Windows (обход SSL-ошибок без отключения проверки)
+requests
+arxiv
+pandas
+numpy
+rank-bm25
+sentence-transformers
+chromadb
+matplotlib
+transformers        # реранкер (cross-encoder), обучение
+torch               # ставится вместе с sentence-transformers; для обучения реранкера
+onnx                # экспорт реранкера в ONNX
+onnxscript          # нужен новому экспортёру torch.onnx (torch >= 2.9)
+onnxruntime         # запуск ONNX-модели на CPU
+fastapi             # веб-приложение: backend (API)
+uvicorn             # сервер для FastAPI
+streamlit>=1.50           # веб-приложение: интерфейс
+pytest              # автотесты
+prometheus-client   # метрики сервиса (/metrics)
+httpx               # нужен TestClient в тестах

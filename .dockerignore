@@ -1,0 +1,19 @@
+# в образ попадает только то, что нужно сервису
+*
+!requirements-app.txt
+!requirements-web.txt
+!.streamlit
+!web
+!src
+!data
+!index
+!models
+data/questions_raw
+data/check_questions.csv
+data/*.jsonl
+# веса PyTorch и промежуточные ONNX не нужны: сервис работает на reranker-int8.onnx
+models/*.onnx
+!models/reranker-int8.onnx
+models/reranker-ft/*.safetensors
+models/reranker-ft/*.bin
+**/__pycache__

@@ -1,0 +1,6 @@
+{
+  "w_dense": 0.5,
+  "rrf_k": 10,
+  "val_ndcg@10": 0.8423,
+  "chosen_on": "data/questions_val_short.json"
+}

@@ -1,0 +1,802 @@
+[
+ {
+  "chunk_id": "2002.06723",
+  "question": "How can reward design steer selfish for-hire drivers toward a better equilibrium when repositioning vacant vehicles with multi-agent reinforcement learning?",
+  "answer": "A bilevel optimization with reward design at the upper level and a mean field multi-agent system at the lower level, solved with Bayesian optimization, yields a more desirable equilibrium. It raised an e-hailing platform's objective by 8.4% and an optimal NYC toll of $5.1 improved city planners' objective by 7.9%.",
+  "question_ru": "Как схема вознаграждений может направить эгоистичных водителей такси к лучшему равновесию при перемещении свободных машин с помощью мультиагентного обучения с подкреплением?",
+  "summary_ru": "Многоводительная задача перемещения свободных автомобилей моделируется через mean field мультиагентное обучение с подкреплением. Предложена схема проектирования вознаграждения как двухуровневая оптимизация, решаемая байесовской оптимизацией. В двух кейсах (сбор платформы e-hailing и плата за въезд в Нью-Йорке) целевые показатели выросли на 8,4% и 7,9%.",
+  "answer_ru": "Двухуровневая оптимизация с проектированием вознаграждения на верхнем уровне и mean field мультиагентной системой на нижнем, решаемая байесовской оптимизацией, даёт более желательное равновесие. Цель платформы e-hailing выросла на 8,4%, а оптимальная плата $5,1 в Нью-Йорке улучшила цель городских планировщиков на 7,9%."
+ },
+ {
+  "chunk_id": "2003.02437",
+  "question": "How can thermal and visible aerial images be combined to detect vehicles from a drone at night or in poor lighting?",
+  "answer": "A large RGB-infrared drone dataset was built and a detection framework was designed that weights each modality by its uncertainty, computed from cross-modal IoU and RGB illumination. This improves detection in low light conditions.",
+  "question_ru": "Как объединить тепловые и видимые аэроснимки для обнаружения транспортных средств с дрона ночью или при плохом освещении?",
+  "summary_ru": "Создан крупный набор данных пар RGB и инфракрасных изображений с дрона и предложена система обнаружения, оценивающая неопределённость каждой модальности по кросс-модальному IoU и освещённости RGB. Также разработано подавление немаксимумов с учётом освещения. Метод заметно улучшает детекцию при слабом освещении.",
+  "answer_ru": "Построен большой набор данных RGB-инфракрасных снимков с дрона и система детекции, взвешивающая каждую модальность по неопределённости, вычисляемой из кросс-модального IoU и освещённости RGB. Это улучшает обнаружение при слабом освещении."
+ },
+ {
+  "chunk_id": "2003.07969",
+  "question": "Which public dataset offers multi-vehicle lidar and camera logs recorded across seasons on a Michigan route including freeways and an airport?",
+  "answer": "A multi-agent seasonal dataset collected by a fleet of Ford autonomous vehicles in 2017-18 along an average 66 km route in Michigan, with lidar, cameras, GNSS, pose trajectories and 3D maps in Rosbag format.",
+  "question_ru": "Какой открытый набор данных содержит лидарные и камерные записи нескольких автомобилей в разные сезоны на маршруте в Мичигане, включая автострады и аэропорт?",
+  "summary_ru": "Представлен многоагентный сезонный набор данных, собранный флотом автономных автомобилей Ford в 2017-18 годах на маршруте около 66 км в Мичигане. Данные включают лидары, камеры, GNSS, эталонные позы и 3D-карты в формате Rosbag. Набор отражает изменения погоды, освещения и дорожной обстановки.",
+  "answer_ru": "Многоагентный сезонный набор данных флота автономных автомобилей Ford, собранный в 2017-18 годах на маршруте в среднем 66 км в Мичигане, с лидарами, камерами, GNSS, траекториями и 3D-картами в формате Rosbag."
+ },
+ {
+  "chunk_id": "2004.12094",
+  "question": "What types of urban anomalies and data sources are covered in reviews of machine learning methods for detecting and predicting city anomalies?",
+  "answer": "The survey covers four anomaly types: traffic anomalies, unexpected crowds, environment anomalies and individual anomalies. Data sources include trajectories, trip records, CDRs, urban sensors, event records, environment data, social media and surveillance cameras.",
+  "question_ru": "Какие типы городских аномалий и источники данных рассматриваются в обзорах методов машинного обучения для обнаружения и прогнозирования аномалий в городе?",
+  "summary_ru": "Это обзор исследований по анализу городских аномалий на основе больших данных и машинного обучения. Рассмотрены четыре типа аномалий, различные источники данных и методы обнаружения и прогнозирования. В конце обсуждаются проблемы и открытые вопросы.",
+  "answer_ru": "Обзор охватывает четыре типа аномалий: транспортные, неожиданные скопления людей, экологические и индивидуальные. Источники данных: траектории, записи поездок, CDR, городские датчики, записи событий, экологические данные, соцсети и камеры наблюдения."
+ },
+ {
+  "chunk_id": "2005.04788",
+  "question": "How can LSTM models be tailored per detector and shared among similar detectors for fast speed forecasting on a large freeway sensor network?",
+  "answer": "A distributed scheme customizes an LSTM with suitable hyperparameters per detector on a computing cluster and reuses a trained model for detectors with similar traffic patterns. Experiments on California I5-N freeway data show time-efficient customization and accurate fine-grained speed prediction.",
+  "question_ru": "Как можно настраивать LSTM-модели для каждого детектора и делиться ими между похожими детекторами для быстрого прогноза скорости в большой сети датчиков на автомагистрали?",
+  "summary_ru": "Предложена распределённая схема прогнозирования скорости потока, настраивающая LSTM с подходящими гиперпараметрами для каждого детектора на кластере. Если два детектора наблюдают похожий трафик, обученная модель используется совместно. Эксперименты на данных трассы I5-N в Калифорнии показали эффективность и точность.",
+  "answer_ru": "Распределённая схема настраивает LSTM с подходящими гиперпараметрами для каждого детектора на кластере и повторно использует обученную модель для детекторов со схожими паттернами. Эксперименты на данных трассы I5-N в Калифорнии показали быструю настройку и точный детальный прогноз скорости."
+ },
+ {
+  "chunk_id": "2005.05128",
+  "question": "Can bidirectional LSTM with attention and weather and event features improve urban traffic volume prediction on taxi and bike data?",
+  "answer": "Yes, combining fully bidirectional LSTM, an elaborate attention mechanism and external weather and event features improved precision by about 3-7 percent on the NYC-Taxi and NYC-Bike datasets over the latest method.",
+  "question_ru": "Может ли двунаправленная LSTM с вниманием и признаками погоды и событий улучшить прогноз городского трафика на данных такси и велосипедов?",
+  "summary_ru": "Предложена динамическая модель прогноза городского трафика, сочетающая полностью двунаправленную LSTM, усложнённый механизм внимания для краткосрочной и долгосрочной периодичности и внешние признаки (погода, события). Эксперименты на наборах NYC-Taxi и NYC-Bike показали рост точности на 3-7%.",
+  "answer_ru": "Да, сочетание полностью двунаправленной LSTM, механизма внимания и внешних признаков погоды и событий повысило точность примерно на 3-7% на наборах NYC-Taxi и NYC-Bike по сравнению с новейшим методом."
+ },
+ {
+  "chunk_id": "2005.11031",
+  "question": "How can the most informative EEG and EMG features for classifying grasping gestures be selected while keeping them physiologically interpretable?",
+  "answer": "An algorithm using consensus clustering for feature selection, evaluated with nested cross-validation, robustly extracts the most relevant features for classifying grasping tasks while retaining their natural meaning. This also allows simplifying the recording setup and reducing data traffic.",
+  "question_ru": "Как отобрать наиболее информативные признаки ЭЭГ и ЭМГ для классификации жестов захвата, сохранив их физиологическую интерпретируемость?",
+  "summary_ru": "Предложен алгоритм отбора признаков для распознавания жестов захвата по ЭЭГ и ЭМГ в IoT для здравоохранения. Он надёжно выбирает релевантные признаки и сохраняет их физиологический смысл, что позволяет упростить регистрацию и снизить сетевой трафик. Надёжность обеспечена консенсусной кластеризацией и вложенной кросс-валидацией.",
+  "answer_ru": "Алгоритм с консенсусной кластеризацией для отбора признаков и вложенной кросс-валидацией надёжно выделяет наиболее релевантные признаки для классификации захватов, сохраняя их естественный смысл. Это позволяет упростить схему записи и снизить объём передаваемых данных."
+ },
+ {
+  "chunk_id": "2006.02636",
+  "question": "How can road geometry and traffic rule priors be used as a loss to make motion forecasts for self-driving cars more precise and safer?",
+  "answer": "Structured road priors are incorporated as a loss using REINFORCE to handle non-differentiable priors over sampled trajectories, optimizing the whole distribution. This gives better precision and map understanding and safer motion plans for the self-driving vehicle.",
+  "question_ru": "Как использовать геометрию дорог и правила дорожного движения как функцию потерь, чтобы сделать прогнозы движения для беспилотных автомобилей точнее и безопаснее?",
+  "summary_ru": "Структурные априорные знания о дорогах включаются в функцию потерь вместо жёстких ограничений, что допускает нарушающие правила манёвры. Используется REINFORCE для недифференцируемых приоров над выборками траекторий. На реальных данных прогнозы стали точнее, а планы движения безопаснее.",
+  "answer_ru": "Структурные приоры о дороге включаются в функцию потерь с помощью REINFORCE для недифференцируемых приоров над сэмплированными траекториями, оптимизируя всё распределение. Это даёт лучшую точность, понимание карты и более безопасные планы движения."
+ },
+ {
+  "chunk_id": "2006.03351",
+  "question": "How can temporal demand profiles for public transit be extracted from ridership traces using a Gaussian mixture model?",
+  "answer": "A Gaussian mixture model decomposes empirical ridership data into temporal demand profiles, and a weighted mixture of these profiles reproduces station traffic well. Applied to about 4.6 million daily transit traces in Greater London, it reveals distinct profiles and spatially concentric clusters.",
+  "question_ru": "Как с помощью гауссовой смеси выделить временные профили спроса на общественный транспорт из данных о поездках пассажиров?",
+  "summary_ru": "Предложен простой метод оценки пространственно-временного спроса на общественный транспорт: гауссова смесь раскладывает данные о пассажиропотоке на временные профили. На примере около 4,6 млн ежедневных следов поездок в Большом Лондоне выявлены различные профили и концентрические кластеры. Метод применим к другим городам.",
+  "answer_ru": "Гауссова смесь разлагает данные о пассажиропотоке на временные профили спроса, а взвешенная смесь профилей хорошо воспроизводит трафик станций. На примере около 4,6 млн ежедневных следов в Большом Лондоне выявлены различные профили и пространственно концентрические кластеры."
+ },
+ {
+  "chunk_id": "2006.07113",
+  "question": "How can explicit user feedback be combined with models trained on feedback and on human annotations to estimate satisfaction with a voice assistant?",
+  "answer": "A hybrid approach with a waterfall policy fuses explicit user feedback with predictions from two machine-learned models, one trained on user feedback and one on human annotations. Experiments on Amazon Alexa's large-scale datasets show significant improvements in inferring satisfaction.",
+  "question_ru": "Как объединить явную обратную связь пользователей с моделями, обученными на обратной связи и на разметке людей, для оценки удовлетворённости голосовым ассистентом?",
+  "summary_ru": "Рассматривается оценка удовлетворённости пользователей диалоговыми агентами. Предложен гибридный подход с политикой «водопад», объединяющий явную обратную связь и предсказания двух моделей: обученной на обратной связи и на человеческой разметке. Эксперименты на данных Amazon Alexa показали значительное улучшение.",
+  "answer_ru": "Гибридный подход с политикой «водопад» объединяет явную обратную связь и предсказания двух моделей, обученных на обратной связи и на человеческой разметке. Эксперименты на крупных данных Amazon Alexa показали значительное улучшение определения удовлетворённости."
+ },
+ {
+  "chunk_id": "2006.12715",
+  "question": "Can upcoming traffic volume from a navigation service improve graph convolution travel time forecasts, especially during non-recurring congestion?",
+  "answer": "Yes, a graph convolutional model that converts upcoming traffic volume obtained from an online navigation engine into equivalent travel time and combines it with the usual travel-time signal remarkably outperforms state-of-the-art methods, especially for non-recurring congestion.",
+  "question_ru": "Могут ли данные о предстоящем объёме трафика от навигационного сервиса улучшить прогноз времени в пути на графовой свёрточной сети, особенно при нетипичных заторах?",
+  "summary_ru": "Предложена гибридная пространственно-временная графовая свёрточная сеть, использующая данные о предстоящем объёме трафика из онлайн-навигации. Объём преобразуется в эквивалент времени в пути и объединяется с обычным сигналом. Метод заметно превосходит современные подходы, особенно при нерегулярных заторах.",
+  "answer_ru": "Да, графовая свёрточная модель, преобразующая предстоящий объём трафика из навигационного сервиса в эквивалентное время в пути и объединяющая его с обычным сигналом, заметно превосходит современные методы, особенно при нерегулярных заторах."
+ },
+ {
+  "chunk_id": "2007.00330",
+  "question": "How can traffic rules for dual carriageways be written in linear temporal logic so autonomous vehicles can interpret and verify them?",
+  "answer": "A methodology for legal study and formalization uses Linear Temporal Logic as a formal specification language to capture temporal behaviors in traffic rules. A formalized rule set for dual carriageways was contributed and evaluated on a public dataset.",
+  "question_ru": "Как записать правила дорожного движения для дорог с разделённой проезжей частью в линейной темпоральной логике, чтобы беспилотные автомобили могли их интерпретировать и проверять?",
+  "summary_ru": "Правила дорожного движения нечётки и непонятны машинам, а согласованного машиночитаемого набора правил не существовало. Предложена методика правового анализа и формализации правил на языке линейной темпоральной логики. Представлен набор формализованных правил для дорог с разделёнными проезжими частями, проверенный на публичном наборе данных.",
+  "answer_ru": "Методика правового анализа и формализации использует линейную темпоральную логику как язык спецификации для описания временного поведения в правилах. Предложен формализованный набор правил для дорог с разделёнными проезжими частями, проверенный на публичном наборе данных."
+ },
+ {
+  "chunk_id": "2009.04450",
+  "question": "How can lane centerlines from maps be used to generate goal paths for long-term multimodal vehicle trajectory prediction?",
+  "answer": "Lane centerlines are used at run time to generate goal paths that serve as spatial anchors, and goal-based trajectories plus a categorical distribution over goals are predicted. The model beats state-of-the-art on nuScenes over 6 seconds and generalizes better to a new city.",
+  "question_ru": "Как использовать осевые линии полос из карт для генерации целевых путей при долгосрочном мультимодальном прогнозировании траекторий автомобилей?",
+  "summary_ru": "Предложен метод прогнозирования траекторий, генерирующий в реальном времени целевые пути по осевым линиям полос из карт и использующий их как пространственные якоря. Предсказываются траектории и распределение по целям. На nuScenes и внутреннем наборе метод превосходит аналоги на горизонте 6 секунд и лучше обобщается на новый город.",
+  "answer_ru": "Осевые линии полос используются во время работы для генерации целевых путей как пространственных якорей, после чего предсказываются целевые траектории и категориальное распределение по целям. Модель превосходит аналоги на nuScenes на горизонте 6 секунд и лучше обобщается на новый город."
+ },
+ {
+  "chunk_id": "2009.12222",
+  "question": "How can adversarial trajectories of other vehicles be generated online with feedback control to safely stress-test a self-driving vehicle?",
+  "answer": "A model-driven online feedback control policy plans adversarial trajectories for multiple principal other vehicles within an admissible state-action space respecting traffic rules, using an anchor-template hierarchy with a theoretical capturing guarantee. Simulations with self-driving policies or human drivers show its effectiveness.",
+  "question_ru": "Как с помощью управления с обратной связью в реальном времени генерировать состязательные траектории других автомобилей для безопасного стресс-тестирования беспилотного транспортного средства?",
+  "summary_ru": "Сценарные тесты безопасности часто статистические, детерминированные и упрощённые. Предложена онлайн-политика управления с обратной связью для нескольких внешних машин, генерирующая эффективные состязательные траектории с учётом правил дорожного движения. Подход иерархичен и даёт теоретическую гарантию захвата; проверен в симуляциях.",
+  "answer_ru": "Модельная онлайн-политика управления с обратной связью планирует состязательные траектории нескольких внешних машин в допустимом пространстве состояний и действий с учётом правил, используя иерархию якорь-шаблон с теоретической гарантией захвата. Симуляции с политиками вождения и людьми подтвердили эффективность."
+ },
+ {
+  "chunk_id": "2009.13711",
+  "question": "Does a pressure-based reward that accounts for the remaining capacity of outgoing lanes improve deep reinforcement learning signal control at intersections?",
+  "answer": "Yes, a reward that considers both vehicles on the incoming lane and the remaining capacity of the outgoing lane yields lower average travel time than PressLight and Colight, under fixed and dynamic green light durations, on synthetic and real-world data.",
+  "question_ru": "Улучшает ли награда на основе давления, учитывающая оставшуюся ёмкость исходящих полос, управление светофорами на перекрёстках с помощью глубокого обучения с подкреплением?",
+  "summary_ru": "Предложен алгоритм управления светофорами на основе глубокого обучения с подкреплением с новой наградой, учитывающей не только число машин на входящей полосе, но и оставшуюся ёмкость исходящей. Симуляции на синтетических и реальных данных показали меньшее среднее время поездки, чем у PressLight и Colight.",
+  "answer_ru": "Да, награда, учитывающая и число машин на входящей полосе, и оставшуюся ёмкость исходящей, даёт меньшее среднее время поездки, чем PressLight и Colight, при фиксированной и динамической длительности зелёного на синтетических и реальных данных."
+ },
+ {
+  "chunk_id": "2011.05073",
+  "question": "How can clustering historical congestion maps and picking a representative consensus day help predict freeway congestion propagation and travel times?",
+  "answer": "Historical days are clustered after principal component analysis, a consensus day is identified per cluster, and the first measurements of a new day select the closest consensus day whose past data predict congestion and travel times. Tested on ten months of French freeway data, results were very encouraging.",
+  "question_ru": "Как кластеризация исторических карт заторов и выбор репрезентативного консенсусного дня помогают прогнозировать распространение заторов и время в пути на автомагистрали?",
+  "summary_ru": "Предложен метод оценки дорожной ситуации и времени в пути на автомагистралях: дни кластеризуются (гауссова смесь или k-means) после метода главных компонент, в каждом кластере выбирается консенсусный день. По первым измерениям нового дня выбирается ближайший консенсусный день, чьи данные используются для прогноза. Тест на десяти месяцах данных французской трассы дал обнадёживающие результаты.",
+  "answer_ru": "Исторические дни кластеризуются после метода главных компонент, в каждом кластере определяется консенсусный день, а по первым измерениям нового дня выбирается ближайший консенсусный день, данные которого прогнозируют заторы и время в пути. Тест на десяти месяцах данных французской трассы показал очень обнадёживающие результаты."
+ },
+ {
+  "chunk_id": "2012.13681",
+  "question": "Can procedurally generated road networks in a driving simulator improve how well end-to-end driving agents generalize to unseen scenarios?",
+  "answer": "Yes, training on an increasing number of procedurally generated scenes, built by sampling elementary road blocks with interactive traffic flows, significantly improves generalization across different traffic densities and road networks.",
+  "question_ru": "Могут ли процедурно генерируемые дорожные сети в симуляторе вождения улучшить обобщение сквозных агентов вождения на невиданные сценарии?",
+  "summary_ru": "Существующие симуляторы содержат фиксированный набор сцен, что ведёт к переобучению. Представлен открытый настраиваемый симулятор с процедурной генерацией дорожных сетей из элементарных блоков и трафиком вокруг. Обучение на растущем числе сгенерированных сцен значительно улучшает обобщение на разные плотности трафика и сети.",
+  "answer_ru": "Да, обучение на растущем числе процедурно сгенерированных сцен, построенных из элементарных дорожных блоков с интерактивным потоком машин, значительно улучшает обобщение на разные плотности трафика и дорожные сети."
+ },
+ {
+  "chunk_id": "2101.07578",
+  "question": "How can a distributed controller let VTOL drones pass through a virtual airway tube without collisions or leaving the tube?",
+  "answer": "The problem is formulated as virtual tube passing, and Lyapunov-like functions with invariant set analysis show that all UAVs pass without getting trapped, avoid inter-agent collisions and stay within the tube. Simulations and experiments confirm effectiveness versus other methods.",
+  "question_ru": "Как распределённый контроллер может провести VTOL-дроны через виртуальную трубу воздушного коридора без столкновений и выхода за её пределы?",
+  "summary_ru": "Рассматривается распределённая координация вертикально взлетающих БПЛА при прохождении воздушного коридора, сформулированная как задача прохождения виртуальной трубы. С помощью функций типа Ляпунова и теоремы об инвариантном множестве доказано, что все аппараты проходят трубу, избегают столкновений и остаются внутри. Эффективность подтверждена симуляциями и экспериментами.",
+  "answer_ru": "Задача сформулирована как прохождение виртуальной трубы; функции типа Ляпунова и анализ инвариантного множества показывают, что все БПЛА проходят без застревания, избегают столкновений и остаются в трубе. Симуляции и эксперименты подтверждают эффективность по сравнению с другими методами."
+ },
+ {
+  "chunk_id": "2104.09224",
+  "question": "Does transformer-based fusion of camera and lidar features reduce collisions in end-to-end urban driving compared with geometry-based sensor fusion?",
+  "answer": "Yes, a transformer that integrates image and LiDAR representations using attention achieves state-of-the-art driving performance in the CARLA simulator while reducing collisions by 76% compared to geometry-based fusion.",
+  "question_ru": "Снижает ли трансформерное слияние признаков камеры и лидара число столкновений при сквозном городском вождении по сравнению с геометрическим слиянием сенсоров?",
+  "summary_ru": "Показано, что политики имитационного обучения на основе геометрического слияния сенсоров плохо работают при высокой плотности динамических агентов и сложных сценариях. Предложен мультимодальный трансформер слияния, интегрирующий изображения и LiDAR через внимание. В симуляторе CARLA он достигает лучшего качества вождения и снижает столкновения на 76%.",
+  "answer_ru": "Да, трансформер, объединяющий представления изображений и LiDAR через внимание, достигает наилучшего качества вождения в симуляторе CARLA и снижает число столкновений на 76% по сравнению с геометрическим слиянием."
+ },
+ {
+  "chunk_id": "2105.00315",
+  "question": "How can asymmetric loss functions be used to predict customer delivery promise dates in online fashion retail?",
+  "answer": "A machine learning approach penalizes incorrect predictions differently, using non-conventional loss functions, under uncertainties such as traffic disruptions, weather and supply chain. It outperformed the pre-existing rule-based models and is deployed in fashion e-commerce.",
+  "question_ru": "Как использовать асимметричные функции потерь для прогнозирования обещанной даты доставки клиентам в онлайн-торговле модой?",
+  "summary_ru": "Точный прогноз даты доставки важен для клиентского опыта и цепочки поставок: слишком поздняя дата ведёт к потерянным продажам, слишком ранняя к оттоку клиентов. Предложен подход машинного обучения с нестандартными функциями потерь, по-разному штрафующими ошибки. Модель превзошла правила и внедрена в продакшн.",
+  "answer_ru": "Подход машинного обучения по-разному штрафует неверные прогнозы с помощью нестандартных функций потерь в условиях неопределённости (трафик, погода, цепочка поставок). Он превзошёл прежние модели на правилах и внедрён в онлайн-торговле модой."
+ },
+ {
+  "chunk_id": "2105.04991",
+  "question": "How does graph theory model commuter diffusion and station vulnerability in the London underground, including graph neural network forecasting?",
+  "answer": "The London underground is modelled as a graph where vertex centrality gives station importance and vulnerability, and commuter movement obeys Fick's law of diffusion via the graph Laplacian. Graph and hyper-graph neural networks forecast rush-hour passenger flows.",
+  "question_ru": "Как теория графов моделирует диффузию пассажиров и уязвимость станций лондонского метро, включая прогнозирование графовыми нейросетями?",
+  "summary_ru": "Предложена графовая модель метро Лондона с анализом важности и уязвимости станций через центральность вершин и k-рёберным дополнением для устойчивости. Движение пассажиров подчиняется закону диффузии Фика через лапласиан графа. Графовые и гиперграфовые нейросети применяются для прогноза пассажиропотоков в часы пик.",
+  "answer_ru": "Метро Лондона моделируется графом, где центральность вершин определяет важность и уязвимость станций, а движение пассажиров подчиняется закону диффузии Фика через лапласиан графа. Графовые и гиперграфовые нейросети прогнозируют потоки в часы пик."
+ },
+ {
+  "chunk_id": "2105.08526",
+  "question": "How can transformers predict train delays in real time across an entire railway network, accounting for delay propagation between trains?",
+  "answer": "A transformer architecture with pre-trained embeddings makes real-time massively parallel delay predictions for over 3000 trains at peak hours at an average horizon of 70 minutes, after empirically showing delay propagation across the network. It gave very positive results on real-world data.",
+  "question_ru": "Как трансформеры могут предсказывать задержки поездов в реальном времени по всей железнодорожной сети с учётом распространения задержек между поездами?",
+  "summary_ru": "Решается задача прогноза времени пробега поездов по участкам сети относительно плана движения. Сначала показано эмпирически распространение задержек по сети, затем предложен метод на трансформере с предобученными эмбеддингами для массово параллельных предсказаний более чем для 3000 поездов в часы пик на горизонте около 70 минут. Результаты на реальных данных очень хорошие.",
+  "answer_ru": "Архитектура трансформера с предобученными эмбеддингами делает массово параллельные предсказания задержек в реальном времени для более чем 3000 поездов в часы пик на среднем горизонте 70 минут, после эмпирического подтверждения распространения задержек по сети. Результаты на реальных данных очень положительные."
+ },
+ {
+  "chunk_id": "2105.14422",
+  "question": "How can a Gaussian process bandit with a periodic kernel exploit seasonality in sequential decision making such as ride-sharing demand?",
+  "answer": "A Gaussian process bandit with a temporal periodic kernel and an upper confidence bound is proposed, with a new theoretical regret bound. It significantly outperforms existing methods on synthetic data and on Madrid traffic pollution data.",
+  "question_ru": "Как гауссовский процессный бандит с периодическим ядром может использовать сезонность в последовательном принятии решений, например при спросе на райдшеринг?",
+  "summary_ru": "Рассматривается последовательная оптимизация решений в периодической среде с сезонностью, например суточным спросом водителей. Предложен бандит на гауссовых процессах с периодическим ядром и верхней доверительной границей, дана новая оценка сожаления. Метод превосходит существующие на синтетических данных и на данных о загрязнении воздуха от трафика в Мадриде.",
+  "answer_ru": "Предложен бандит на гауссовом процессе с временным периодическим ядром и верхней доверительной границей с новой теоретической оценкой сожаления. Он значительно превосходит существующие методы на синтетических данных и на данных о загрязнении от трафика в Мадриде."
+ },
+ {
+  "chunk_id": "2106.10796",
+  "question": "What problems of gradient compression arise in distributed SGD training when communication overhead is reduced?",
+  "answer": "Gradient compression adds extra computation cost that delays the next training iteration, and it usually decreases convergence accuracy.",
+  "question_ru": "Какие проблемы сжатия градиентов возникают в распределённом SGD при снижении коммуникационных издержек?",
+  "summary_ru": "Коммуникационные издержки являются главной проблемой распределённого обучения, а сжатие градиентов снижает объём передаваемых данных. Отмечены две проблемы такого сжатия: дополнительные вычисления и снижение точности сходимости. Приведённая аннотация обрывается на описании проблем.",
+  "answer_ru": "Сжатие градиентов добавляет вычислительные затраты, задерживающие следующую итерацию обучения, и обычно снижает точность сходимости."
+ },
+ {
+  "chunk_id": "2108.00505",
+  "question": "Which lightweight temporal convolutional network can predict vehicle trajectories on highways in real time on embedded IoT devices?",
+  "answer": "A deep learning algorithm encodes vehicle dynamics with Temporal Convolutional Networks and uses depthwise convolution to reduce model size and operations. It reaches accuracy comparable to state-of-the-art trajectory prediction models with lower computational complexity.",
+  "question_ru": "Какая лёгкая временная свёрточная сеть может предсказывать траектории автомобилей на автомагистралях в реальном времени на встраиваемых IoT-устройствах?",
+  "summary_ru": "Предложен алгоритм глубокого обучения для предсказания траекторий автомобилей в реальном времени на встраиваемых IoT-устройствах для управления трассами и инцидентами. Динамика кодируется временными свёрточными сетями, а глубинная свёртка уменьшает сложность. Точность сопоставима с лучшими моделями при меньшем размере и вычислениях.",
+  "answer_ru": "Алгоритм кодирует динамику автомобилей временными свёрточными сетями и использует глубинную свёртку для уменьшения размера модели и числа операций. Точность сопоставима с современными моделями при меньшей вычислительной сложности."
+ },
+ {
+  "chunk_id": "2108.04036",
+  "question": "How can federated learning let a fleet of battery electric vehicles jointly improve a model of their energy consumption?",
+  "answer": "A federated learning framework lets a group of battery electric vehicles learn from each other to jointly enhance their energy consumption model. Co-simulation results illustrate its efficacy for accurate energy modelling.",
+  "question_ru": "Как федеративное обучение позволяет парку электромобилей совместно улучшать модель их энергопотребления?",
+  "summary_ru": "Для эффективного управления энергией важно понимать, сколько энергии потребляют аккумуляторные электромобили в разных дорожных ситуациях. Предложена основанная на федеративном обучении система, в которой группа машин совместно улучшает модель потребления. Архитектура и реализация показаны в среде ко-симуляции, результаты подтверждают эффективность.",
+  "answer_ru": "Фреймворк федеративного обучения позволяет группе аккумуляторных электромобилей учиться друг у друга и совместно улучшать модель энергопотребления. Результаты ко-симуляции показывают эффективность для точного моделирования энергии."
+ },
+ {
+  "chunk_id": "2108.06491",
+  "question": "How can a deep Q-network with a custom reward be applied to city-scale traffic signal control in a competition setting?",
+  "answer": "A single DQN-based agent with a newly designed reward function and carefully tuned control scheme placed 8th in the KDD Cup 2021 City Brain Challenge, maximizing vehicles served on a real-world city-scale network while keeping delay acceptable.",
+  "question_ru": "Как глубокую Q-сеть с собственной функцией награды применить к управлению светофорами в масштабе города в условиях соревнования?",
+  "summary_ru": "Описано решение, занявшее 8-е место в соревновании City Brain Challenge KDD Cup 2021, где нужно координировать светофоры на реальной городской сети. Подход основан на адаптации DQN для управления в реальном времени с новой функцией награды. Один агент на единственной модели DQN вошёл в число 15 лучших команд.",
+  "answer_ru": "Агент на единственной модели DQN с новой функцией награды и тщательно настроенной схемой управления занял 8-е место в KDD Cup 2021 City Brain Challenge, максимизируя число обслуженных машин на реальной городской сети при приемлемой задержке."
+ },
+ {
+  "chunk_id": "2109.02173",
+  "question": "How can the behavior of nearby drivers be used as sensor measurements to infer occluded space ahead at an intersection?",
+  "answer": "A conditional variational autoencoder with a discrete latent space maps observed driver trajectories to an occupancy grid and captures multimodal uncertainty. Measurements from multiple drivers are fused with evidential theory, outperforming baselines at a real-world intersection in real time.",
+  "question_ru": "Как поведение соседних водителей можно использовать как показания датчиков для вывода о закрытом обзором пространстве впереди на перекрёстке?",
+  "summary_ru": "Предложен метод вывода окклюзий, рассматривающий наблюдаемое поведение водителей как измерения датчиков и объединяющий их со стандартными сенсорами. Условный вариационный автокодировщик с дискретным латентным пространством отображает траектории в сетку занятости и учитывает мультимодальность. Данные нескольких водителей объединяются по теории свидетельств; метод проверен на реальном перекрёстке.",
+  "answer_ru": "Условный вариационный автокодировщик с дискретным латентным пространством отображает наблюдаемые траектории водителей в сетку занятости и учитывает мультимодальную неопределённость. Измерения нескольких водителей объединяются с помощью теории свидетельств, метод превосходит базовые на реальном перекрёстке в реальном времени."
+ },
+ {
+  "chunk_id": "2110.00640",
+  "question": "How can distributional reinforcement learning optimizing the worst-case outcome handle occlusions and limited field of view in autonomous vehicle motion planning?",
+  "answer": "Policy optimization maximizing the lower bound of stochastic outcomes, built on distributional RL and applied to Soft Actor-Critic and DQN, gives much better motion planning than conventional RL in pedestrian-crossing and curved-road scenarios in SUMO, comparable to human driving.",
+  "question_ru": "Как дистрибутивное обучение с подкреплением, оптимизирующее наихудший исход, справляется с окклюзиями и ограниченным полем зрения при планировании движения беспилотного автомобиля?",
+  "summary_ru": "Рассматривается планирование движения при неопределённости восприятия из-за окклюзий и ограниченного обзора. Предложено RL-решение, оптимизирующее худший исход на основе дистрибутивного RL, применённое к Soft Actor-Critic и DQN. В симуляторе SUMO на сценариях с пешеходами и поворотами оно превосходит обычное RL и близко к стилю человека.",
+  "answer_ru": "Оптимизация политики, максимизирующая нижнюю границу стохастических исходов на основе дистрибутивного RL и применённая к Soft Actor-Critic и DQN, даёт намного лучшее планирование, чем обычное RL, в сценариях с пешеходами и изогнутыми дорогами в SUMO, сопоставимое с вождением человека."
+ },
+ {
+  "chunk_id": "2110.07067",
+  "question": "How can offline reinforcement learning be made less conservative and safer for autonomous driving using parameter noise and Lyapunov constraints?",
+  "answer": "An enhanced batch-constrained deep Q-learning adds a learnable parameter noise scheme to the perturbation model to diversify actions, and a Lyapunov-based strategy keeps exploration in a safe state region. It outperforms conventional RL and state-of-the-art offline RL in highway and parking scenarios.",
+  "question_ru": "Как сделать офлайн-обучение с подкреплением менее консервативным и более безопасным для автономного вождения с помощью шума параметров и ограничений Ляпунова?",
+  "summary_ru": "Классическое RL опасно при реальных испытаниях, а офлайн-RL обучается на статичных данных, но даёт консервативные политики. Предложена улучшенная версия BCQ с обучаемым шумом параметров и стратегией безопасности на основе функций Ляпунова. На сценариях трассы и парковки метод превосходит обычное RL и современные офлайн-алгоритмы.",
+  "answer_ru": "Улучшенный BCQ добавляет обучаемую схему шума параметров в модель возмущений для разнообразия действий, а стратегия на основе Ляпунова удерживает исследование в безопасной области состояний. Метод превосходит обычное RL и современные офлайн-алгоритмы на сценариях трассы и парковки."
+ },
+ {
+  "chunk_id": "2110.09453",
+  "question": "How can alpha shapes and Voronoi diagrams be used to compute accurate complex dynamic geofences for drones in cities?",
+  "answer": "A new algorithm based on alpha shapes and Voronoi diagrams is integrated into an on-drone framework using OpenStreetMap data. Its performance was demonstrated with Microsoft AirSim and a low-cost commercial UAV in a real urban environment.",
+  "question_ru": "Как альфа-формы и диаграммы Вороного можно использовать для точного расчёта сложных динамических геозон для дронов в городе?",
+  "summary_ru": "Существующие геометрические алгоритмы геозон неточны при расчёте сложных динамических ограничений в городе. Предложен алгоритм на основе альфа-форм и диаграмм Вороного, встроенный в бортовую систему с данными OpenStreetMap. Эффективность показана в AirSim и на недорогой коммерческой платформе в реальной городской среде.",
+  "answer_ru": "Новый алгоритм на основе альфа-форм и диаграмм Вороного встроен в бортовую систему с данными OpenStreetMap. Его эффективность продемонстрирована в Microsoft AirSim и на недорогом коммерческом БПЛА в реальной городской среде."
+ },
+ {
+  "chunk_id": "2110.13805",
+  "question": "How can an interval type-2 fuzzy inference system with multiple experts classify drivers as calm, moderate or aggressive?",
+  "answer": "An interval type-2 fuzzy inference system with multiple experts decision-making takes longitudinal and lateral kinematic parameters to classify drivers into calm, moderate and aggressive. It was compared with clustering algorithms and a type-1 fuzzy system, associating lower kinematic profiles with the styles, consistent with conservative aggregation of experts' opinions.",
+  "question_ru": "Как интервальная нечёткая система типа 2 с несколькими экспертами может классифицировать водителей на спокойных, умеренных и агрессивных?",
+  "summary_ru": "Предложено распознавание стиля вождения с помощью интервальной нечёткой системы вывода типа 2 и принятия решений несколькими экспертами. Входными признаками служат продольные и поперечные кинематические параметры. Подход сравнён с кластеризацией и системой типа 1; он связывает с классами более низкие кинематические профили, что согласуется с консервативной агрегацией мнений экспертов.",
+  "answer_ru": "Интервальная нечёткая система типа 2 с принятием решений несколькими экспертами использует продольные и поперечные кинематические параметры для классификации водителей на спокойных, умеренных и агрессивных. По сравнению с кластеризацией и системой типа 1 она связывает с классами более низкие кинематические профили, что согласуется с консервативной агрегацией мнений экспертов."
+ },
+ {
+  "chunk_id": "2111.00722",
+  "question": "Which explanation method works best for identifying important edges in graph neural networks when adapting CNN explainability techniques?",
+  "answer": "LIME, Gradient-Based Saliency Maps and Grad-CAM were extended to GNNs to predict important edges, and the LIME-based approach was the most efficient across multiple real-world tasks, outperforming even the state-of-the-art GNN explainability method.",
+  "question_ru": "Какой метод объяснения лучше всего определяет важные рёбра в графовых нейронных сетях при адаптации методов объяснимости для CNN?",
+  "summary_ru": "Графовые нейросети сложно анализировать с точки зрения влияния входов на выход. Методы объяснимости для CNN (LIME, карты значимости на градиентах, Grad-CAM) распространены на GNN для предсказания важных рёбер. Лучшим оказался подход на основе LIME, превзошедший современный метод объяснения GNN.",
+  "answer_ru": "LIME, карты значимости на градиентах и Grad-CAM были распространены на GNN для предсказания важных рёбер, и подход на основе LIME оказался самым эффективным в нескольких реальных задачах, превзойдя даже современный метод объяснимости GNN."
+ },
+ {
+  "chunk_id": "2111.15542",
+  "question": "How can multi-task learning help traffic forecasting models adapt to domain shifts across space and time?",
+  "answer": "A multi-task learning framework for temporal and spatio-temporal domain adaptation of traffic forecasting models achieves strong empirical performance, outperforms several baseline domain adaptation methods and remains highly efficient, in the NeurIPS 2021 Traffic4cast challenge.",
+  "question_ru": "Как многозадачное обучение помогает моделям прогноза трафика адаптироваться к сдвигам домена в пространстве и времени?",
+  "summary_ru": "Описано решение конкурса NeurIPS 2021 Traffic4cast, посвящённого устойчивости моделей прогноза трафика к сдвигам домена. Предложена многозадачная схема для временной и пространственно-временной адаптации доменов. Она превосходит ряд базовых методов адаптации и остаётся эффективной.",
+  "answer_ru": "Многозадачная схема для временной и пространственно-временной адаптации доменов моделей прогноза трафика показывает сильные результаты, превосходит ряд базовых методов адаптации и остаётся очень эффективной в конкурсе NeurIPS 2021 Traffic4cast."
+ },
+ {
+  "chunk_id": "2112.09366",
+  "question": "How can driving data and scenario sampling support a formal road approval procedure for automated vehicles in Singapore?",
+  "answer": "A framework combines functional safety design with scenarios extracted from driving data, decomposed into elementary events, parametrized and sampled to create test scenarios. These are used for virtual testing, proving ground and real-life tests, giving quantitative AV performance measures and supporting Singapore's Land Transport Authority.",
+  "question_ru": "Как данные вождения и выборка сценариев могут поддержать формальную процедуру допуска автоматизированных транспортных средств на дороги Сингапура?",
+  "summary_ru": "Предложена система оценки безопасности, сочетающая методологию функциональной безопасности и сценарный подход. Сценарии извлекаются из данных вождения, разбиваются на элементарные события, параметризуются и выбираются из оценённых распределений. Тесты проводятся в симуляции, на полигоне и в реальности, давая количественные оценки для процедуры допуска в Сингапуре.",
+  "answer_ru": "Система сочетает проектирование функциональной безопасности со сценариями из данных вождения, разложенными на элементарные события, параметризованными и выбранными для создания тестов. Они применяются для виртуальных, полигонных и реальных испытаний, давая количественные оценки АТС и поддерживая Управление наземного транспорта Сингапура."
+ },
+ {
+  "chunk_id": "2112.14602",
+  "question": "Can a two-stage deep reinforcement learning car-following agent benefit from real-world human driving experience in CARLA?",
+  "answer": "Yes, a two-stage DRL method modifies the policy using real-world human driving experience and outperforms a pure DRL agent, becoming more efficient and reasonable and better suited to human-robot interaction traffic.",
+  "question_ru": "Может ли двухэтапный агент следования за лидером на основе глубокого обучения с подкреплением выиграть от реального опыта вождения человека в CARLA?",
+  "summary_ru": "Знания человека в DRL обычно берутся из демонстраций в симуляторе, что ограничивает обобщение. Предложен двухэтапный DRL-метод обучения агента следования за автомобилем, корректирующий политику по реальному опыту водителей. Обучение выполняется в CARLA с ROS, агент превосходит чистый DRL и лучше подходит для трафика с участием человека.",
+  "answer_ru": "Да, двухэтапный DRL-метод корректирует политику с учётом реального опыта вождения человека и превосходит агента на чистом DRL, становясь эффективнее и разумнее и лучше подходя для трафика взаимодействия человека и робота."
+ },
+ {
+  "chunk_id": "2201.06276",
+  "question": "How can reinforcement learning and a dynamic simulator generate whole-line train rescheduling within minutes after a service disruption?",
+  "answer": "A system trains a reinforcement learning agent with a dynamic simulator of railway traffic and passenger flow on a whole line, so optimization happens in advance during training. In an interruption scenario it generated optimized whole-line schedules in a few minutes.",
+  "question_ru": "Как обучение с подкреплением и динамический симулятор могут за несколько минут формировать новое расписание всей линии после сбоя движения?",
+  "summary_ru": "Из-за природных катастроф и COVID-19 железным дорогам нужно часто менять расписание. Представлена система автоматического перепланирования на основе RL и динамического симулятора движения поездов и пассажиропотока по всей линии. Оптимизация выполняется заранее при обучении, поэтому в сценарии прерывания оптимальное расписание строится за несколько минут.",
+  "answer_ru": "Система обучает агента RL с помощью динамического симулятора движения поездов и пассажиропотока всей линии, поэтому оптимизация выполняется заранее при обучении. В сценарии прерывания она сформировала оптимизированные расписания всей линии за несколько минут."
+ },
+ {
+  "chunk_id": "2202.10339",
+  "question": "How can graph convolution on a shared-stop network capture bus passengers' mobility patterns to predict passenger flow?",
+  "answer": "A sharing-stop network built from bus record data models relationships between passengers, a GCN with deep clustering recognizes hidden mobility patterns, and a flow prediction module uses these patterns. Experiments on a real bus dataset showed potential efficacy for passenger flow prediction and route optimization.",
+  "question_ru": "Как графовая свёртка на сети общих остановок может выявлять паттерны мобильности пассажиров автобусов для прогноза пассажиропотока?",
+  "summary_ru": "Предложена графовая модель многопаттернового прогноза пассажиропотока автобусов. По данным о поездках строится сеть общих остановок, GCN извлекает топологические признаки, а глубокая кластеризация выявляет скрытые паттерны мобильности; затем прогнозируется поток для каждого паттерна. Эксперименты на реальных данных показали перспективность в прогнозе и оптимизации маршрутов.",
+  "answer_ru": "Сеть общих остановок из данных о поездках моделирует связи между пассажирами, GCN с глубокой кластеризацией распознаёт скрытые паттерны мобильности, а модуль прогноза использует эти паттерны. Эксперименты на реальных данных автобусов показали потенциальную эффективность для прогноза потока и оптимизации маршрутов."
+ },
+ {
+  "chunk_id": "2203.10749",
+  "question": "Can a causal graph attention network with adaptive node embeddings capture dynamic spatial dependencies without predefined adjacency for traffic flow forecasting?",
+  "answer": "Yes, a model that adaptively generates spatial adjacency subgraphs per time step by node embedding, plus a causal temporal component with local and global causal temporal convolutions, consistently outperforms all baselines on four large real traffic datasets.",
+  "question_ru": "Может ли каузальная графовая сеть внимания с адаптивными эмбеддингами узлов улавливать динамические пространственные зависимости без заранее заданной смежности при прогнозе транспортного потока?",
+  "summary_ru": "Существующие графовые методы используют предопределённые графы смежности и независимые пространственно-временные компоненты. Предложена пространственно-временная каузальная графовая сеть внимания, адаптивно генерирующая подграфы смежности на каждом шаге и совместно изучающая локальные и глобальные зависимости. На четырёх больших реальных наборах данных она превосходит все базовые модели.",
+  "answer_ru": "Да, модель, адаптивно генерирующая подграфы пространственной смежности на каждом шаге через эмбеддинги узлов, с каузальным временным компонентом с локальными и глобальными каузальными свёртками, стабильно превосходит все базовые модели на четырёх больших реальных наборах данных."
+ },
+ {
+  "chunk_id": "2203.12948",
+  "question": "How can a coordinator learn pseudo-gradients from noisy agent feedback and design personalized incentives to reach a Nash equilibrium in ride-hailing competition?",
+  "answer": "In a two-layer semi-decentralized scheme, a coordinator learns agents' pseudo-gradients from possibly noisy and sporadic feedback and designs personalized incentives; agents solve an extended game and return feedback. It returns a Nash equilibrium in the stationary case and up to an adjustable error in the time-varying case.",
+  "question_ru": "Как координатор может по зашумлённой обратной связи агентов оценивать псевдоградиенты и формировать персональные стимулы для достижения равновесия Нэша в конкуренции сервисов такси?",
+  "summary_ru": "Рассматриваются стационарные и изменяющиеся во времени немонотонные обобщённые игры Нэша с потенциалом, где выражение потенциала неизвестно. Предложен полудецентрализованный двухуровневый алгоритм: координатор по обратной связи агентов учит псевдоградиенты и назначает персональные стимулы. Подход проверен на примере райдхейлинга с несколькими компаниями.",
+  "answer_ru": "В двухуровневой полудецентрализованной схеме координатор учит псевдоградиенты агентов по возможно зашумлённой и редкой обратной связи и назначает персональные стимулы, а агенты решают расширенную игру и возвращают обратную связь. В стационарном случае алгоритм даёт равновесие Нэша, во временном варианте с регулируемой ошибкой."
+ },
+ {
+  "chunk_id": "2204.01024",
+  "question": "How does a soft actor-critic merging policy with a motion predictive safety controller reduce collisions at highway on-ramps in mixed traffic?",
+  "answer": "On-ramp merging is solved with SAC-Discrete, while a motion predictor estimates trajectories and potential collisions and an action substitution module replaces risky actions based on safety distance. In simulation with three traffic densities it significantly reduces collision rate while maintaining efficiency, beating baselines.",
+  "question_ru": "Как политика слияния на основе soft actor-critic с предиктивным контроллером безопасности снижает число столкновений на въездах на трассу в смешанном трафике?",
+  "summary_ru": "Слияние на въезде формулируется как марковский процесс принятия решений и решается алгоритмом SAC-Discrete. Предложен контроллер безопасности с предсказателем движения и модулем замены действий, работающий при обучении и тестировании. В симуляции с тремя режимами трафика метод значительно снижает долю столкновений при сохранении эффективности.",
+  "answer_ru": "Слияние решается с помощью SAC-Discrete, а предсказатель движения оценивает траектории и возможные столкновения, и модуль замены действий заменяет рискованные действия по безопасной дистанции. В симуляции с тремя плотностями трафика значительно снижается доля столкновений при сохранении эффективности, метод превосходит базовые."
+ },
+ {
+  "chunk_id": "2204.02351",
+  "question": "How can a neural network based importance sampling method estimate rare failure rates of autonomous vehicle components with far fewer samples?",
+  "answer": "A deep neural network provides efficient importance sampling that cuts the required sample size 43 times versus naive sampling for 10% relative error with a less conservative estimate, and gave over 600 times efficiency boost when estimating a traffic sign classifier's misclassification rate.",
+  "question_ru": "Как метод выборки по значимости на основе нейросети может оценивать редкие отказы компонентов беспилотных автомобилей с гораздо меньшим числом выборок?",
+  "summary_ru": "Оценка качества беспилотников затруднена, когда отказы редки: наивные методы требуют огромных выборок и занижают частоту отказов. Предложена схема выборки по значимости на основе глубокой сети. Она сокращает требуемый размер выборки в 43 раза для относительной ошибки 10%, а для классификатора дорожных знаков даёт выигрыш более чем в 600 раз.",
+  "answer_ru": "Глубокая нейросеть обеспечивает эффективную выборку по значимости, сокращающую размер выборки в 43 раза по сравнению с наивной при относительной ошибке 10% и менее консервативной оценке; для частоты ошибок классификатора дорожных знаков выигрыш превысил 600 раз."
+ },
+ {
+  "chunk_id": "2204.05983",
+  "question": "How do bag of visual words and VGG16 compare with a custom deep CNN for classifying a modified Belgian traffic sign dataset?",
+  "answer": "Results show the effect of hyperparameters on traditional machine learning and the accuracy advantage of deep CNNs over classical methods. The custom, computationally simpler DCNN achieved similar and sometimes better results than existing DCNN architectures.",
+  "question_ru": "Как мешок визуальных слов и VGG16 соотносятся с собственной глубокой CNN при классификации изменённого бельгийского набора дорожных знаков?",
+  "summary_ru": "Проведён сравнительный анализ традиционного машинного обучения и глубокого обучения для классификации 2D-объектов. Реализованы модель мешка визуальных слов, VGG16 и собственная глубокая CNN, протестированные на модифицированном наборе Belgium Traffic Sign. Глубокие сети точнее классических методов, а простая собственная архитектура сопоставима с существующими.",
+  "answer_ru": "Результаты показывают влияние гиперпараметров на традиционное машинное обучение и преимущество глубоких CNN по точности над классическими методами. Собственная, вычислительно более простая DCNN достигла схожих, а иногда лучших результатов, чем существующие архитектуры."
+ },
+ {
+  "chunk_id": "2204.06171",
+  "question": "How can roadside cameras predicting future video frames and sharing information with neighboring devices anticipate traffic before it enters their view?",
+  "answer": "A statically mounted camera device uses self-supervised video prediction to forecast traffic as future frames and learns to communicate with neighboring devices, enabling predictions of traffic before it appears in its field of view. It aims for inter-device communication, scalability and lifelong online learning.",
+  "question_ru": "Как придорожные камеры, предсказывающие будущие видеокадры и обменивающиеся информацией с соседями, могут предвидеть трафик до его появления в поле зрения?",
+  "summary_ru": "Предложено устройство инфраструктуры на границе сети (стационарная камера на перекрёстке), использующее самообучаемое предсказание видео и обмен с соседними устройствами. Цели: связь между устройствами, масштабируемость и непрерывное онлайн-обучение. Предсказанные кадры могут передаваться подключённым автономным автомобилям.",
+  "answer_ru": "Стационарная камера с самообучаемым предсказанием видео прогнозирует трафик в виде будущих кадров и учится обмениваться данными с соседними устройствами, что позволяет предсказывать трафик до его появления в поле зрения. Цели: связь между устройствами, масштабируемость и непрерывное онлайн-обучение."
+ },
+ {
+  "chunk_id": "2204.07773",
+  "question": "When should federated learning over a wireless network stop training to avoid wasting communication and computation cost for marginal gains?",
+  "answer": "A cost-aware causal algorithm abstracts communication-computation impacts as an iteration cost and uses an iteration-termination rule that trades off training performance against networking costs. Optimal cost-efficient stopping criteria avoid unnecessary costs for only marginal improvement, validated on MNIST.",
+  "question_ru": "Когда следует остановить федеративное обучение по беспроводной сети, чтобы не тратить коммуникацию и вычисления ради незначительного улучшения?",
+  "summary_ru": "Исследуется эффективное распределённое обучение федеративной модели по беспроводной сети, где итерации ухудшаются из-за фонового трафика, потерь пакетов и задержек. Затраты абстрагируются как стоимость итерации, предложен метод остановки, балансирующий качество и сетевые затраты, для протоколов ALOHA, CSMA/CA и OFDMA. Проверка на MNIST.",
+  "answer_ru": "Алгоритм, учитывающий стоимость, абстрагирует коммуникационно-вычислительные эффекты как стоимость итерации и использует правило остановки, балансирующее качество обучения и сетевые затраты. Оптимальные экономичные критерии остановки позволяют избежать лишних затрат ради незначительного улучшения; проверено на MNIST."
+ },
+ {
+  "chunk_id": "2204.10817",
+  "question": "How can documentation of deployed reinforcement learning systems track changing design choices and feedback effects after deployment?",
+  "answer": "A framework of living documents tracks updates to design choices and assumptions behind what an automated system is optimizing for and the dynamic phenomena arising from deployment, rather than only static properties of models or data. A concrete example is Meta's BlenderBot 3, with others in the appendix.",
+  "question_ru": "Как документация развёрнутых систем обучения с подкреплением может отслеживать меняющиеся проектные решения и эффекты обратной связи после развёртывания?",
+  "summary_ru": "Существующая документация ML опирается на статическую парадигму и не учитывает обратную связь после развёртывания. Предложена концепция «живых» документов, отслеживающих изменения проектных решений и допущений о том, что оптимизирует система, и динамические явления при развёртывании. Приведены примеры, включая чат-бот BlenderBot 3.",
+  "answer_ru": "Концепция «живых» документов отслеживает изменения проектных решений и допущений о цели оптимизации автоматизированной системы и динамические явления при развёртывании, а не только статические свойства моделей или данных. Конкретный пример: чат-бот Meta BlenderBot 3, другие примеры в приложении."
+ },
+ {
+  "chunk_id": "2204.11177",
+  "question": "How can connected automated vehicles use information from traffic behind them to mitigate congestion on highways and improve energy efficiency?",
+  "answer": "Vehicle-to-everything connectivity lets connected automated vehicles access the state of traffic behind them, so feedback can mitigate evolving congestion. Simulations show this benefits smoothness and energy efficiency, and stability charts guide the choice of stabilizing control gains.",
+  "question_ru": "Как подключённые автоматизированные автомобили могут использовать информацию о трафике позади них для смягчения заторов на трассах и повышения энергоэффективности?",
+  "summary_ru": "Работа вводит в управление трафиком подключёнными автоматизированными автомобилями, сравнивая влияние управления машиной и стратегии управления потоком. Связь V2X позволяет получать состояние трафика позади и использовать обратную связь против зарождающихся заторов. Моделирование показывает плавность и энергоэффективность, а анализ устойчивости даёт диаграммы выбора коэффициентов.",
+  "answer_ru": "Связь «транспорт-всё» позволяет подключённым автоматизированным автомобилям получать состояние трафика позади и использовать обратную связь для смягчения зарождающихся заторов. Моделирование показывает улучшение плавности и энергоэффективности, а диаграммы устойчивости помогают выбрать стабилизирующие коэффициенты."
+ },
+ {
+  "chunk_id": "2205.02911",
+  "question": "How can behavior trees and optimization-based maneuver planners be used to simulate interactive vehicles for scenario-based testing of automated driving systems?",
+  "answer": "A combined driver-vehicle model expresses high-level behaviors with behavior trees over lower-level maneuvers, allowing multiple driving styles and reuse, while optimization-based planners steer simulated vehicles to desired behavior. It was evaluated with NHTSA pre-crash scenarios, showed motion realism and scalability, and found crash scenarios in a real ADS.",
+  "question_ru": "Как деревья поведения и оптимизационные планировщики манёвров можно использовать для имитации взаимодействующих автомобилей при сценарном тестировании систем автоматизированного вождения?",
+  "summary_ru": "Существующим языкам сценариев не хватает точного управления микросимуляцией и повторного использования поведения. Предложена модель симулируемого водителя-автомобиля, где деревья поведения выражают высокоуровневое поведение через манёвры, а оптимизационные планировщики ведут машину к цели. Оценка на сценариях NHTSA показала реалистичность и масштабируемость, модель выявила аварийные сценарии реальной ADS.",
+  "answer_ru": "Объединённая модель водителя и автомобиля выражает высокоуровневое поведение деревьями поведения над манёврами, допуская разные стили вождения и повторное использование, а оптимизационные планировщики направляют машину к нужному поведению. Оценка на сценариях NHTSA показала реалистичность движения и масштабируемость, а на реальной ADS выявлены аварийные сценарии."
+ },
+ {
+  "chunk_id": "2206.00054",
+  "question": "How can hierarchical clustering of clients with staleness-weighted asynchronous aggregation reduce server load in federated learning?",
+  "answer": "The server assigns workers to clusters by network topology or clustering, with a special aggregator in each cluster to reduce server burden, while asynchronous aggregation weighted by a staleness parameter and regularized SGD give fast convergence. Effectiveness was shown on CIFAR-10.",
+  "question_ru": "Как иерархическая кластеризация клиентов и асинхронная агрегация с весами устаревания могут снизить нагрузку на сервер в федеративном обучении?",
+  "summary_ru": "Типичное федеративное обучение страдает от большого трафика сервера, долгой сходимости и ненадёжной точности. Предложено асинхронное иерархическое обучение: сервер разбивает клиентов на кластеры, в каждом выбирается агрегатор, а глобальная модель обновляется с весами по устареванию. Эффективность подтверждена на CIFAR-10.",
+  "answer_ru": "Сервер распределяет клиентов по кластерам по топологии сети или кластеризацией, в каждом кластере есть агрегатор, снижающий нагрузку на сервер, а асинхронная агрегация с весами устаревания и регуляризованный SGD обеспечивают быструю сходимость. Эффективность показана на CIFAR-10."
+ },
+ {
+  "chunk_id": "2206.09349",
+  "question": "How do physics-informed generative adversarial networks quantify uncertainty in traffic state estimation compared with LWR and ARZ models?",
+  "answer": "A GAN-based physics-informed deep learning framework informed by stochastic traffic flow models is more robust for uncertainty quantification on the NGSIM dataset than a pure GAN or pure traffic flow models, and the ARZ-based version performed better than the LWR-based one.",
+  "question_ru": "Как физически информированные генеративно-состязательные сети количественно оценивают неопределённость при оценке состояния трафика по сравнению с моделями LWR и ARZ?",
+  "summary_ru": "Исследуется количественная оценка неопределённости в оценке состояния трафика с помощью физически информированного глубокого обучения на основе GAN, где неопределённость связана с фундаментальной диаграммой. На реальных данных NGSIM метод устойчивее чистой GAN и чисто физических моделей. Версия с моделью ARZ показала лучшие результаты, чем с LWR.",
+  "answer_ru": "Физически информированная GAN-модель, использующая стохастические модели транспортного потока, устойчивее для количественной оценки неопределённости на данных NGSIM, чем чистая GAN или чисто физические модели, а версия на ARZ работает лучше версии на LWR."
+ },
+ {
+  "chunk_id": "2206.09744",
+  "question": "Which parameters are sufficient to model real-world lane-change scenarios so that scenarios for autonomous vehicle testing can be generated and risk-scored?",
+  "answer": "The work identifies meaningful scenario parameters for lane-change scenarios from real data, validated by RMSE against real trajectories, and shows that slightly perturbing a few parameters creates different scenarios whose risk is measured with the Responsibility-Sensitive Safety metric.",
+  "question_ru": "Какие параметры достаточны для моделирования реальных сценариев смены полосы, чтобы генерировать сценарии тестирования беспилотных автомобилей и оценивать их риск?",
+  "summary_ru": "Работа посвящена выделению набора значимых параметров, адекватно описывающих реальные сценарии смены полосы, чтобы строить пространство параметров для эффективной генерации сложных тестов. Подход проверен по RMSE относительно реальных траекторий. Небольшие возмущения параметров дают разные сценарии, риск которых оценивается по метрике RSS.",
+  "answer_ru": "Определены значимые параметры сценариев смены полосы по реальным данным, подтверждённые RMSE относительно реальных траекторий; небольшое возмущение нескольких параметров создаёт разные сценарии, риск которых измеряется метрикой Responsibility-Sensitive Safety."
+ },
+ {
+  "chunk_id": "2207.05064",
+  "question": "Can local multi-head self-attention directly over spatial-temporal graphs with an adaptive graph improve traffic flow forecasting on METR-LA and PeMS datasets?",
+  "answer": "Yes, a transformer that models cross-spatial-temporal correlations with local multi-head self-attention restricted to spatial neighbors plus an adaptive graph showed superior performance on METR-LA, PEMS-BAY, PeMSD4 and PeMSD7.",
+  "question_ru": "Может ли локальное многоголовое самовнимание напрямую по пространственно-временному графу с адаптивным графом улучшить прогноз транспортного потока на наборах METR-LA и PeMS?",
+  "summary_ru": "Существующие методы моделируют пространственные и временные зависимости раздельно. Предложена трансформерная сеть, напрямую моделирующая кросс-пространственно-временные корреляции локальным самовниманием по соседним узлам и адаптивным графом для скрытых зависимостей. На публичных наборах METR-LA, PEMS-BAY, PeMSD4 и PeMSD7 показано превосходство.",
+  "answer_ru": "Да, трансформер, моделирующий кросс-пространственно-временные корреляции локальным многоголовым самовниманием по пространственным соседям с адаптивным графом, показал превосходное качество на METR-LA, PEMS-BAY, PeMSD4 и PeMSD7."
+ },
+ {
+  "chunk_id": "2207.06553",
+  "question": "Which solution placed third in the 2022 Argoverse 2 motion forecasting challenge with attention to both accuracy and latency?",
+  "answer": "The report presents an effective and efficient motion forecasting solution that ranked 3rd in the Argoverse 2 Motion Forecasting Challenge 2022, where both accuracy and latency matter for onboard applications.",
+  "question_ru": "Какое решение заняло третье место в конкурсе Argoverse 2 по прогнозированию движения 2022 года с учётом точности и задержки?",
+  "summary_ru": "Отчёт описывает эффективное и быстрое решение для модуля прогнозирования движения в беспилотном вождении, где важны и точность, и задержка. Решение заняло 3-е место в конкурсе Argoverse 2 Motion Forecasting Challenge 2022.",
+  "answer_ru": "В отчёте представлено эффективное и быстрое решение для прогнозирования движения, занявшее 3-е место в Argoverse 2 Motion Forecasting Challenge 2022, где для бортовых приложений важны точность и задержка."
+ },
+ {
+  "chunk_id": "2207.11432",
+  "question": "What benchmark with randomized scenario generators tests how well reinforcement learning policies generalize across road layouts and traffic situations in autonomous driving?",
+  "answer": "A benchmark built on a configurable code base uses randomized scenario generators with varied road layouts, traffic, observation types, action spaces and vehicle models. It also helps study how action and observation space choices affect generalization, where current RL methods fail.",
+  "question_ru": "Какой бенчмарк со случайными генераторами сценариев проверяет, насколько хорошо политики обучения с подкреплением обобщаются на разные дорожные схемы и дорожные ситуации в автономном вождении?",
+  "summary_ru": "Предложен сложный бенчмарк обобщаемого RL для автономного вождения на гибкой кодовой базе. Он использует каталог генераторов сценариев с вариациями дорожной схемы и трафика, разные типы наблюдений, пространства действий и модели автомобилей. Позволяет изучать влияние выбора пространств действий и наблюдений на обобщение.",
+  "answer_ru": "Бенчмарк на настраиваемой кодовой базе использует случайные генераторы сценариев с разными дорожными схемами, трафиком, типами наблюдений, пространствами действий и моделями машин. Он также помогает изучать влияние выбора пространств действий и наблюдений на обобщение, в чём текущие RL-методы не справляются."
+ },
+ {
+  "chunk_id": "2208.02121",
+  "question": "How does a reactive controller for a personal mobility vehicle perform in navigating real pedestrian crowds of different densities?",
+  "answer": "In over 110 trials across sparse, flow and mixed crowds, the reactive obstacle-avoidance controller caused a 10% drop in relative time to goal at the highest density and no other efficiency decrease, and was comparable to shared control with lower jerk and significantly higher command fluency.",
+  "question_ru": "Как реактивный контроллер персонального мобильного транспортного средства справляется с навигацией в реальных толпах пешеходов разной плотности?",
+  "summary_ru": "Представлена система управления навигацией в толпе с непрерывным избеганием препятствий и управлением после контакта, проверенная на автономном персональном транспортном средстве. Предложены метрики эффективности, отклика контроллера и взаимодействия с толпой. В более чем 110 испытаниях автономная навигация сопоставима с совместным управлением, с меньшей резкостью и большей плавностью команд.",
+  "answer_ru": "В более чем 110 испытаниях в редких, поточных и смешанных толпах реактивный контроллер избегания препятствий вызвал снижение относительного времени до цели на 10% при высшей плотности и не ухудшил других показателей эффективности, оказавшись сопоставимым с совместным управлением при меньшей резкости и значительно большей плавности команд."
+ },
+ {
+  "chunk_id": "2208.04803",
+  "question": "Is there a trade-off between imitating human driving and staying safe when learning traffic agent policies for simulation at roundabouts and intersections?",
+  "answer": "Yes, comparing imitation learning and reinforcement learning algorithms shows a trade-off between human-likeness and safety, and a multi-objective learning algorithm improves both together. Policies were tested on interactive scenarios from the INTERACTION Dataset.",
+  "question_ru": "Существует ли компромисс между имитацией человеческого вождения и безопасностью при обучении политик агентов трафика для симуляции на круговых перекрёстках и пересечениях?",
+  "summary_ru": "Для оценки беспилотников нужны симуляторы, где агенты ведут себя как люди и при этом соблюдают минимальную безопасность. Сравнением алгоритмов имитационного обучения и RL показан компромисс между имитацией человека и безопасностью, а предложенный мультицелевой алгоритм улучшает обе цели. Тест проведён на сценариях INTERACTION Dataset.",
+  "answer_ru": "Да, сравнение алгоритмов имитационного обучения и RL показывает компромисс между человекоподобием и безопасностью, а мультицелевой алгоритм улучшает обе цели вместе. Политики протестированы на интерактивных сценариях из INTERACTION Dataset."
+ },
+ {
+  "chunk_id": "2208.05540",
+  "question": "How can a modular human driver behavior model with parameters extracted from driving data improve simulation of crash detection for connected and automated vehicles?",
+  "answer": "A simulation platform for mixed human-driven and automated traffic decomposes the human driving task into interconnected, human-interpretable modules tunable to different driver classes. Parameters were extracted from a large driving dataset and used to recreate dense traffic and analyze factors affecting network performance and safety.",
+  "question_ru": "Как модульная модель поведения водителя с параметрами из данных вождения может улучшить симуляцию обнаружения аварий для подключённых и автоматизированных транспортных средств?",
+  "summary_ru": "Тестирование систем безопасности подключённых автоматизированных автомобилей дорого и опасно, поэтому используют симуляцию, где ключевая сложность моделирование поведения водителя. Представлена платформа смешанной транспортной системы с модульной, интерпретируемой моделью водителя, настраиваемой для разных классов. Параметры извлечены из большого набора данных, воссоздана плотная ситуация и изучено влияние факторов на безопасность.",
+  "answer_ru": "Платформа симуляции смешанного трафика раскладывает задачу вождения на взаимосвязанные интерпретируемые модули, настраиваемые под разные классы водителей. Параметры извлечены из большого набора данных вождения и использованы для воссоздания плотного трафика и анализа факторов, влияющих на производительность сети и безопасность."
+ },
+ {
+  "chunk_id": "2208.07194",
+  "question": "How can blockchain and a dynamic scaling factor make asynchronous federated learning reliable and efficient for buses predicting traffic flow?",
+  "answer": "A blockchain-based asynchronous federated learning scheme uses a committee-based consensus algorithm to improve reliability at minimal time cost and a dynamic scaling factor to assign reasonable weights to stale local models. Experiments on heterogeneous devices showed better learning performance, efficiency and reliability.",
+  "question_ru": "Как блокчейн и динамический масштабирующий коэффициент могут сделать асинхронное федеративное обучение надёжным и эффективным для автобусов, прогнозирующих транспортный поток?",
+  "summary_ru": "Модели прогноза трафика в умном общественном транспорте нужно постоянно обновлять, а федеративное обучение уязвимо к отравлению и DDoS. Предложена схема асинхронного федеративного обучения на блокчейне с консенсусом на основе комитета и динамическим масштабирующим коэффициентом для устаревших моделей. Эксперименты на разнородных устройствах подтвердили преимущества.",
+  "answer_ru": "Схема асинхронного федеративного обучения на блокчейне использует консенсус на основе комитета для повышения надёжности при минимальных затратах времени и динамический масштабирующий коэффициент для назначения разумных весов устаревшим локальным моделям. Эксперименты на разнородных устройствах показали лучшее качество обучения, эффективность и надёжность."
+ },
+ {
+  "chunk_id": "2210.07246",
+  "question": "What optimization and deep learning methods improve IoT transmission frequency management, shared bike demand prediction and lane-change anomaly detection in smart transportation?",
+  "answer": "The thesis proposes a decentralized ADMM-based transmission frequency scheme with LSTM anomaly identification, an attention-based spatial temporal graph convolutional network for shared bike demand, and a GNN-based detector for probability-driven lane-changing anomalies on highways using simulator data.",
+  "question_ru": "Какие методы оптимизации и глубокого обучения улучшают управление частотой передачи IoT, прогноз спроса на общие велосипеды и обнаружение аномалий смены полосы в умном транспорте?",
+  "summary_ru": "Диссертация охватывает три темы применения математической оптимизации и глубокого обучения к IoT-сетям в умном транспорте. Это децентрализованное управление частотой передачи на ADMM с выявлением аномалий на LSTM, графовая сеть с вниманием для прогноза спроса на велосипеды и GNN-детектор аномалий смены полосы на трассах по данным симулятора.",
+  "answer_ru": "В диссертации предложены децентрализованная схема частоты передачи на ADMM с выявлением аномалий на LSTM, пространственно-временная графовая свёрточная сеть с вниманием для спроса на общие велосипеды и GNN-детектор вероятностных аномалий смены полосы на трассах по данным симулятора."
+ },
+ {
+  "chunk_id": "2211.00641",
+  "question": "How can a variational autoencoder for missing data and graph attention networks win a traffic state forecasting challenge with vehicle counter data?",
+  "answer": "A transposed variational auto-encoder reconstructs missing data and graph attention networks strengthen correlations between learned representations, with feature selection to learn patterns from diverse data. This ranked first in both the core and extended Traffic4cast 2022 challenges.",
+  "question_ru": "Как вариационный автокодировщик для пропущенных данных и графовые сети внимания могут выиграть соревнование по прогнозу состояния трафика на данных счётчиков машин?",
+  "summary_ru": "Описано решение основной и расширенной задач Traffic4cast 2022: прогноз состояния трафика на следующие 15 минут по данным счётчиков за предыдущий час с обобщением на разные источники и разреженные рёбра. Для восстановления пропусков использован транспонированный вариационный автокодировщик, а графовые сети внимания усиливают связи представлений. Решение заняло первое место в обеих задачах.",
+  "answer_ru": "Транспонированный вариационный автокодировщик восстанавливает пропущенные данные, графовые сети внимания усиливают связи между представлениями, а отбор признаков помогает изучать закономерности из разнородных данных. Решение заняло первое место и в основной, и в расширенной задачах Traffic4cast 2022."
+ },
+ {
+  "chunk_id": "2211.12733",
+  "question": "How can a surrogate model learned from an autonomous driving system's behavior give probabilistic safety guarantees across traffic scenario parameters?",
+  "answer": "A surrogate model quantitatively depicts the ADS behaviour in a specified traffic scenario, and safety properties proved on it apply to the original ADS with a probabilistic guarantee. The method also explores safe and unsafe regions of the scenario parameter space, and was shown on state-of-the-art ADS in simulated scenarios.",
+  "question_ru": "Как суррогатная модель, обученная на поведении системы автономного вождения, может давать вероятностные гарантии безопасности для параметров дорожных сценариев?",
+  "summary_ru": "Предложен практический метод верификации безопасности систем автономного вождения: строится суррогатная модель, количественно описывающая поведение системы в заданном сценарии. Доказанные на ней свойства безопасности переносятся на исходную систему с вероятностной гарантией. Также исследуются безопасные и опасные области пространства параметров сценария.",
+  "answer_ru": "Суррогатная модель количественно описывает поведение ADS в заданном дорожном сценарии, а доказанные на ней свойства безопасности применимы к исходной ADS с вероятностной гарантией. Метод также исследует безопасные и опасные области пространства параметров сценария и показан на современных ADS в симулированных сценариях."
+ },
+ {
+  "chunk_id": "2212.00594",
+  "question": "How can path planning for multiple warehouse robots handle time-varying and uncertain movement speeds with conflict detection and replanning?",
+  "answer": "A path-planning module combines A* with a traffic cost based on conflict probability, while a conflict detection and re-planning module and a scheduling module handle conflicts caused by speed uncertainty. The algorithm performed best compared with other academic and industrial algorithms.",
+  "question_ru": "Как планирование путей для нескольких складских роботов может учитывать меняющуюся и неопределённую скорость движения с помощью обнаружения конфликтов и перепланирования?",
+  "summary_ru": "Рассматривается мультироботное планирование путей в автоматических складах с изменяющейся во времени и неопределённой скоростью роботов. Модуль поиска пути использует A* с затратой на трафик по вероятности конфликта, дополненный модулем обнаружения конфликтов и перепланирования и модулем планирования приоритетов. Метод показал лучший результат в сравнении с другими алгоритмами.",
+  "answer_ru": "Модуль планирования пути объединяет A* с затратой на трафик по вероятности конфликта, а модули обнаружения конфликтов с перепланированием и расписания обрабатывают конфликты из-за неопределённости скорости. Алгоритм показал лучший результат по сравнению с другими академическими и промышленными алгоритмами."
+ },
+ {
+  "chunk_id": "2301.00714",
+  "question": "How can regions an ego-vehicle visits while performing an action serve as scene representations for driver intention and risk object identification?",
+  "answer": "Learning scene-level representations through a semantic region prediction task and an automatic labeling algorithm led to state-of-the-art performance for driver intention prediction and risk object identification on the HDD and nuScenes datasets.",
+  "question_ru": "Как области, которые посещает эго-автомобиль при выполнении действия, могут служить представлениями сцены для предсказания намерения водителя и выявления объектов риска?",
+  "summary_ru": "Работа решает две задачи систем автоматизированного вождения (предсказание намерения водителя и выявление объекта риска по эгоцентрическим изображениям) и исследует хорошие представления дорожной сцены. Вводится представление семантических областей и задача их предсказания с автоматической разметкой. На HDD и nuScenes достигнуто лучшее качество.",
+  "answer_ru": "Обучение представлений сцены через задачу предсказания семантических областей и алгоритм автоматической разметки привело к лучшему качеству предсказания намерения водителя и выявления объектов риска на наборах HDD и nuScenes."
+ },
+ {
+  "chunk_id": "2301.12738",
+  "question": "How can diverse highway interchange topologies be generated with combinatorial coverage and differential evolution to test autonomous vehicles?",
+  "answer": "A model-driven method models interchange topology with a labeled digraph, derives topology equivalence classes from real interchanges, and generates concrete interchanges per class using k-way combinatorial coverage and differential evolution. Tests with SUMO traffic control and an autonomous truck trajectory tracker showed diversity in throughput and fuel consumption.",
+  "question_ru": "Как можно генерировать разнообразные топологии развязок на трассах с помощью комбинаторного покрытия и дифференциальной эволюции для тестирования беспилотных автомобилей?",
+  "summary_ru": "Предложен модельно-ориентированный метод генерации набора разнообразных развязок с измеряемым покрытием разнообразия. Топология задаётся размеченным орграфом, классы эквивалентности извлекаются из реальных развязок, а конкретные развязки создаются k-арным комбинаторным покрытием и дифференциальной эволюцией. Тесты в SUMO и на алгоритме беспилотных грузовиков показали разнообразие по пропускной способности и расходу топлива.",
+  "answer_ru": "Метод моделирует топологию развязки размеченным орграфом, выделяет классы эквивалентности топологий по реальным развязкам и создаёт конкретные развязки для каждого класса с помощью k-арного комбинаторного покрытия и дифференциальной эволюции. Тесты с управлением потоком в SUMO и отслеживанием траектории беспилотных грузовиков показали разнообразие по пропускной способности и расходу топлива."
+ },
+ {
+  "chunk_id": "2302.12973",
+  "question": "How can a graph convolutional recurrent network with global temporal attention capture both long-term and short-term dependencies in traffic forecasting?",
+  "answer": "A framework combines gated recurrent units with adaptive graph convolution to learn dynamic graph structure and local temporal relations, plus a global temporal attention layer implemented with multi-head self-attention, transformer or informer. All three variants beat baselines in MAE, RMSE and MAPE on five real traffic datasets.",
+  "question_ru": "Как графовая свёрточная рекуррентная сеть с глобальным временным вниманием может учитывать долгосрочные и краткосрочные зависимости при прогнозировании трафика?",
+  "summary_ru": "Существующие методы не могут одновременно точно моделировать долгосрочные и краткосрочные временные корреляции. Предложена сеть, объединяющая GRU и адаптивные графовые свёртки для динамического изучения структуры графа и локальных связей, а также слой временного внимания в трёх вариантах (самовнимание, трансформер, informer). На пяти реальных наборах все модели превосходят базовые по MAE, RMSE и MAPE.",
+  "answer_ru": "Фреймворк сочетает GRU с адаптивной графовой свёрткой для динамической структуры графа и локальных временных связей, а также глобальный временной слой внимания (многоголовое самовнимание, трансформер или informer). Все три варианта превосходят базовые по MAE, RMSE и MAPE на пяти реальных наборах данных."
+ },
+ {
+  "chunk_id": "2303.02309",
+  "question": "How can an ego vehicle plan a mandatory lane change in congested traffic with uncooperative surrounding vehicles using receding horizon planning?",
+  "answer": "An interactive planner first attempts the lane change when safe and, using receding horizon planning, aborts or continues depending on surrounding vehicles' reactions. In simulations with eight surrounding vehicles the lane change was safe and smooth, with per-step computation mostly under 10 ms on a laptop.",
+  "question_ru": "Как эго-автомобиль может спланировать обязательную смену полосы в плотном потоке с некооперативными соседними машинами с помощью планирования с убегающим горизонтом?",
+  "summary_ru": "Обязательная смена полосы в плотном потоке с некооперативными водителями затруднена. Предложен интерактивный планировщик, пытающийся перестроиться при безопасности и на основе планирования с убегающим горизонтом прерывающий или продолжающий манёвр в зависимости от реакции соседей. В симуляциях с восемью машинами смена безопасна и плавна, шаг расчёта обычно менее 10 мс на ноутбуке.",
+  "answer_ru": "Интерактивный планировщик сначала пытается сменить полосу при безопасности и, используя планирование с убегающим горизонтом, прерывает или продолжает манёвр в зависимости от реакции соседей. В симуляциях с восемью соседними машинами смена была безопасной и плавной, а расчёт шага чаще всего занимал менее 10 мс на ноутбуке."
+ },
+ {
+  "chunk_id": "2303.06310",
+  "question": "How can a system detect driver drowsiness in real time from face and eye tracking and sound an alarm when eyes stay closed?",
+  "answer": "The system detects the face, then tracks the eyes and matches the eye image against a dataset; a score increases while eyes are closed and decreases when open, and an alarm rings if eyes stay closed beyond a threshold. It reaches 80% accuracy.",
+  "question_ru": "Как система может обнаруживать сонливость водителя в реальном времени по лицу и отслеживанию глаз и подавать сигнал, если глаза остаются закрытыми?",
+  "summary_ru": "Сонливость за рулём — главная причина многих аварий. Система находит лицо, затем отслеживает глаза и сопоставляет изображение с набором данных; счёт растёт при закрытых глазах и падает при открытых, а при превышении порога звучит сигнал. Заявленная точность составляет 80%.",
+  "answer_ru": "Система находит лицо, затем отслеживает глаза и сопоставляет их изображение с набором данных; счёт растёт при закрытых глазах и снижается при открытых, при превышении порога включается сигнал. Точность достигает 80%."
+ },
+ {
+  "chunk_id": "2303.16821",
+  "question": "How can a POMDP solved with Monte Carlo tree search and a learned traffic prediction model handle merging into moving traffic among human drivers?",
+  "answer": "The merge is framed as a partially observable Markov decision process solved online with Monte Carlo tree search, producing high-level maneuvers such as giving way, keeping distance or merging. A data-learned model predicts future traffic states with interactions, and simulations show adaptation to situations and improvement over other methods.",
+  "question_ru": "Как POMDP, решаемый поиском по дереву Монте-Карло с обученной моделью прогноза трафика, справляется со слиянием в движущийся поток среди водителей-людей?",
+  "summary_ru": "Рассматривается принятие решений для беспилотного автомобиля при слиянии в движущийся поток, где неопределённость порождена поведением других водителей и шумом датчиков. Задача формулируется как POMDP и решается онлайн поиском по дереву Монте-Карло, а модель, обученная на данных, предсказывает будущие состояния трафика с учётом взаимодействий. В симуляции подход адаптируется к ситуациям и превосходит другие методы.",
+  "answer_ru": "Слияние формулируется как частично наблюдаемый марковский процесс принятия решений, решаемый онлайн поиском по дереву Монте-Карло и выдающий высокоуровневые манёвры (уступить, держать дистанцию, влиться). Обученная на данных модель предсказывает будущие состояния трафика с учётом взаимодействий; симуляции показывают адаптацию и улучшение по сравнению с другими методами."
+ },
+ {
+  "chunk_id": "2304.10260",
+  "question": "How can a deep reinforcement learning agent trained with cycle-consistent adversarial learning imitate trajectories across domains and find abnormal motion in maritime traffic?",
+  "answer": "A deep reinforcement learning agent uses a cycle-consistent generative adversarial method for domain-adaptive trajectory imitation. It outperforms imitation learning and optimal control baselines on synthetic trajectory families and discovers abnormal motion patterns in maritime traffic.",
+  "question_ru": "Как агент глубокого обучения с подкреплением, обученный с циклически согласованным состязательным подходом, может имитировать траектории между доменами и находить аномальное движение в морском трафике?",
+  "summary_ru": "Предложен агент глубокого RL для доменно-адаптивной имитации траекторий с циклически согласованным генеративно-состязательным методом, вдохновлённый навыком хищников. На синтетических семействах эталонных траекторий он превосходит базовые методы имитационного обучения и оптимального управления. На реальных данных выявляет аномальные паттерны движения в морском трафике.",
+  "answer_ru": "Агент глубокого RL использует циклически согласованный генеративно-состязательный метод для доменно-адаптивной имитации траекторий. Он превосходит базовые методы имитационного обучения и оптимального управления на синтетических семействах траекторий и обнаруживает аномальные паттерны движения в морском трафике."
+ },
+ {
+  "chunk_id": "2305.11307",
+  "question": "Can large language models be used to monitor vision-based driving policies and detect semantic edge-case anomalies such as stop signs on billboards?",
+  "answer": "Yes, an LLM-based monitoring framework was applied to a finite state machine driving policy and a learned object manipulation policy and effectively identified semantic anomalies in agreement with human reasoning. The work also discusses strengths and weaknesses of the approach.",
+  "question_ru": "Можно ли использовать большие языковые модели для мониторинга политик вождения на основе зрения и обнаружения семантических аномалий вроде знаков стоп на рекламных щитах?",
+  "summary_ru": "Исследуется применение больших языковых моделей для распознавания семантических аномалий (крайних случаев, простых для человека, но требующих рассуждений) в политиках на основе зрения. Предложена система мониторинга, применённая к конечному автомату для вождения и обученной политике манипуляции объектами. Монитор на LLM эффективно выявляет аномалии в согласии с рассуждениями человека.",
+  "answer_ru": "Да, система мониторинга на основе LLM, применённая к политике вождения на конечном автомате и обученной политике манипуляции объектами, эффективно выявляла семантические аномалии в согласии с рассуждениями человека. Также обсуждаются сильные и слабые стороны подхода."
+ },
+ {
+  "chunk_id": "2306.08259",
+  "question": "Which benchmark dataset provides several years of data from thousands of California sensors for evaluating large-scale road traffic forecasting?",
+  "answer": "The LargeST dataset has 8,600 sensors in California with a 5-year time coverage and comprehensive sensor metadata, and is used to analyze data, benchmark baselines for performance and efficiency and identify future challenges.",
+  "question_ru": "Какой эталонный набор данных содержит многолетние данные тысяч калифорнийских датчиков для оценки крупномасштабного прогнозирования дорожного трафика?",
+  "summary_ru": "Существующие публичные наборы данных мало отражают реальные масштабы сетей, имеют короткий временной охват и мало метаданных датчиков. Представлен набор LargeST с 8600 датчиками в Калифорнии за 5 лет и подробными метаданными. На нём проведён анализ данных, сравнение базовых моделей по качеству и эффективности и выделены проблемы.",
+  "answer_ru": "Набор LargeST содержит 8600 датчиков в Калифорнии с пятилетним охватом и подробными метаданными; он используется для анализа данных, сравнения базовых моделей по качеству и эффективности и выявления будущих проблем."
+ },
+ {
+  "chunk_id": "2307.03494",
+  "question": "How can the Hough transform and dynamic convolution kernels help detect lanes that are occluded by traffic or worn away?",
+  "answer": "A hierarchical Deep Hough Transform aggregates lane features into Hough parameter space, and a Dynamic Convolution Module learns kernel parameters for each lane to differentiate lanes. The network performs better on heavily occluded or worn lane images, outperforming or matching state-of-the-art methods.",
+  "question_ru": "Как преобразование Хафа и динамические свёрточные ядра помогают обнаруживать разметку полос, закрытую транспортом или стёртую?",
+  "summary_ru": "Полосы тонкие, фрагментированные и часто закрыты потоком, но по геометрии похожи на прямые линии. Предложен иерархический глубокий подход на основе преобразования Хафа, объединяющий признаки полос в пространстве параметров Хафа, и модуль динамической свёртки для разделения полос. Сеть лучше справляется с сильно закрытыми и стёртыми полосами и не уступает лучшим методам.",
+  "answer_ru": "Иерархическое глубокое преобразование Хафа собирает признаки полос в пространство параметров Хафа, а модуль динамической свёртки учит параметры ядра для каждой полосы, различая их. Сеть лучше работает на сильно закрытых или стёртых полосах, превосходя современные методы или не уступая им."
+ },
+ {
+  "chunk_id": "2307.15876",
+  "question": "How can spectral clustering on a constraint-embedded graph balance controller workloads in dynamic airspace configuration?",
+  "answer": "The airspace is built as a constraints-embedded graph, compressed, and a spectral clustering-enabled adaptive algorithm creates collaborative airport groups that distribute workloads evenly. Experiments under various traffic conditions show a 50% reduction in workload imbalances.",
+  "question_ru": "Как спектральная кластеризация на графе со встроенными ограничениями может уравновешивать рабочую нагрузку при динамической конфигурации воздушного пространства?",
+  "summary_ru": "Национальная система воздушного пространства близка к пределу пропускной способности и опирается на устаревшее заблаговременное планирование. Предложен динамический подход: воздушное пространство строится как граф с ограничениями, сжимается и обрабатывается адаптивным алгоритмом на спектральной кластеризации для формирования групп аэропортов. В экспериментах дисбаланс нагрузки снизился на 50%.",
+  "answer_ru": "Воздушное пространство строится как граф со встроенными ограничениями, сжимается, а адаптивный алгоритм на спектральной кластеризации создаёт группы аэропортов с равномерным распределением нагрузки. Эксперименты при разных условиях трафика показали снижение дисбаланса нагрузки на 50%."
+ },
+ {
+  "chunk_id": "2308.01654",
+  "question": "How can Model Predictive Path Integral control with circle-approximated obstacles be used for safe real-time motion planning in autonomous vehicles?",
+  "answer": "Motion planning is formulated as a nonlinear stochastic dynamic optimization problem solved with MPPI, with obstacles approximated by circles integrated into the cost with safety margins. Experiments on an autonomous vehicle in three primitive scenarios gave safe, feasible trajectories achieving the objective.",
+  "question_ru": "Как управление Model Predictive Path Integral с препятствиями в виде окружностей можно использовать для безопасного планирования движения беспилотных автомобилей в реальном времени?",
+  "summary_ru": "Планирование безопасных траекторий беспилотного автомобиля в реальном времени сложно из-за геометрии дорог, правил и динамических агентов. Задача формулируется как нелинейная стохастическая оптимизация, решаемая методом MPPI, с безопасной обработкой препятствий, аппроксимируемых окружностями в функции стоимости. На реальном автомобиле в трёх базовых сценариях траектории безопасны и осуществимы.",
+  "answer_ru": "Планирование движения формулируется как нелинейная стохастическая динамическая оптимизация, решаемая MPPI, а препятствия аппроксимируются окружностями и входят в стоимость с запасами безопасности. Эксперименты на беспилотном автомобиле в трёх базовых сценариях дали безопасные, осуществимые траектории, достигающие цели планирования."
+ },
+ {
+  "chunk_id": "2308.03404",
+  "question": "How can active learning and SHAP values make metamodels of air traffic management simulators more explainable with fewer simulation runs?",
+  "answer": "A three-step framework integrates active learning and SHAP values into simulation metamodels. It matches XGBoost metamodel predictive performance with fewer simulations and explains variable interactions better than non-active-learning metamodels, shown on Paris Charles de Gaulle arrival manager analysis.",
+  "question_ru": "Как активное обучение и значения SHAP могут сделать метамодели симуляторов управления воздушным движением более объяснимыми при меньшем числе запусков симуляции?",
+  "summary_ru": "Симуляторы управления воздушным движением сложны для планирования и эксплуатации. Предложена трёхшаговая система, интегрирующая активное обучение и значения SHAP в метамодели симуляций. По прогнозам она сопоставима с метамоделью XGBoost при меньшем числе симуляций и лучше объясняет взаимодействия переменных; применена к менеджеру прибытия аэропорта Парижа Шарль-де-Голль.",
+  "answer_ru": "Трёхшаговая система интегрирует активное обучение и значения SHAP в метамодели симуляций. Она сопоставима по качеству прогнозов с метамоделью XGBoost при меньшем числе симуляций и лучше объясняет взаимодействия переменных, что показано на анализе менеджера прибытия аэропорта Шарль-де-Голль."
+ },
+ {
+  "chunk_id": "2308.13563",
+  "question": "How consistent are ChatGPT, Bard and GPT-4 at extracting at-fault party, collision manner and work-zone involvement from crash narratives?",
+  "answer": "On 100 crash narratives from Iowa and Kansas, similarity among the three LLMs was 70% for at-fault, 35% for manner of collision, 96% for work-zone and 89% for pedestrian involvement. Similarity was higher for binary questions and lower for complex ones, so multiple models should be used with caution.",
+  "question_ru": "Насколько согласованно ChatGPT, Bard и GPT-4 извлекают виновника, характер столкновения и признак дорожных работ из описаний аварий?",
+  "summary_ru": "Исследована применимость трёх популярных LLM для извлечения информации из 100 описаний аварий в Айове и Канзасе по пяти вопросам. Сходство ответов по вопросам 1-4 составило 70%, 35%, 96% и 89% и было выше для бинарных вопросов. Рекомендуется использовать несколько моделей и осторожность при получении критичной информации.",
+  "answer_ru": "На 100 описаниях аварий из Айовы и Канзаса сходство ответов трёх LLM составило 70% по виновнику, 35% по характеру столкновения, 96% по зоне дорожных работ и 89% по участию пешеходов. Сходство выше для бинарных вопросов и ниже для сложных, поэтому рекомендуется использовать несколько моделей с осторожностью."
+ },
+ {
+  "chunk_id": "2308.16544",
+  "question": "Which models best forecast emergency department occupancy 24 hours ahead using beds, local traffic and weather as inputs?",
+  "answer": "N-BEATS and LightGBM outperformed benchmarks with 11% and 9% improvements respectively, and DeepAR predicted next-day crowding with an AUC of 0.76. Inputs included bed availability in nearby hospitals, traffic data and weather.",
+  "question_ru": "Какие модели лучше всего прогнозируют загрузку отделения неотложной помощи на 24 часа вперёд по данным о койках, местном трафике и погоде?",
+  "summary_ru": "Перегрузка отделений неотложной помощи угрожает безопасности пациентов. Протестирован набор современных ML-моделей для прогноза занятости на 24 часа вперёд по данным электронных карт и широкому набору переменных (койки в соседних больницах, трафик, погода). N-BEATS и LightGBM превзошли базовые на 11% и 9%, а DeepAR достигла AUC 0,76.",
+  "answer_ru": "N-BEATS и LightGBM превзошли базовые модели на 11% и 9% соответственно, а DeepAR предсказывала переполнение на следующий день с AUC 0,76. Входные данные включали наличие коек в соседних больницах, данные о трафике и погоду."
+ },
+ {
+  "chunk_id": "2309.00790",
+  "question": "How can federated learning with in-vehicle and out-of-vehicle video predict driver lane-change intentions while preserving privacy?",
+  "answer": "A personalized federated learning model with a long short-term transformer predicts intentions from in-vehicle videos of the driver and out-of-vehicle videos of the surroundings, trained on I-65 Indiana data. It shows high adaptability and precision, with rear-mirror viewing out-of-vehicle information reducing false positives.",
+  "question_ru": "Как федеративное обучение с видео из салона и снаружи автомобиля может предсказывать намерения водителя сменить полосу, сохраняя конфиденциальность?",
+  "summary_ru": "Предсказание намерений других водителей снижает число аварий, но видео с персональными данными нарушают приватность. Предложена персонализированная федеративная модель со встроенным трансформером long short-term, использующая видео водителя в салоне и видео окружения. Обучена на реальных данных трассы I-65 в Индиане; информация о взгляде в зеркало заднего вида повышает точность.",
+  "answer_ru": "Персонализированная федеративная модель с трансформером long short-term предсказывает намерения по видео водителя в салоне и видео окружения снаружи, обучаясь на данных I-65 в Индиане. Она адаптивна и точна, а информация снаружи (особенно взгляд в зеркало заднего вида) снижает ложные срабатывания."
+ },
+ {
+  "chunk_id": "2309.04976",
+  "question": "Can UAVs with onboard cameras and deep reinforcement learning signal control restore unexpected urban congestion in Dublin within a drone battery lifetime?",
+  "answer": "Yes, a system using UAVs with onboard cameras for DRL-based traffic light control recovered unexpected congestion in Dublin to its original un-congested level within the typical battery life of a UAV, in simulation with practical monitoring range and battery limits.",
+  "question_ru": "Могут ли БПЛА с бортовыми камерами и управлением светофорами на основе глубокого RL устранить внезапные городские заторы в Дублине за время работы батареи дрона?",
+  "summary_ru": "Традиционные системы вроде SCATS и SCOOT получают данные с индукционных петель редко, а камеры на инфраструктуре дороги. Предложена система использования БПЛА с камерами для управления сигналами светофоров на основе DRL при внезапных заторах. В симуляции с реалистичными ограничениями дальности наблюдения и батареи система вернула затор в Дублине к исходному уровню за время работы батареи.",
+  "answer_ru": "Да, система с БПЛА с бортовыми камерами для управления светофорами на основе DRL вернула внезапный затор в Дублине к исходному незагруженному уровню за типичное время работы батареи БПЛА в симуляции с реалистичными ограничениями дальности наблюдения и батареи."
+ },
+ {
+  "chunk_id": "2309.13363",
+  "question": "Can a pure multi-layer perceptron architecture predict traffic with linear complexity and far fewer parameters than deep spatio-temporal baselines?",
+  "answer": "Yes, a pure MLP framework captures spatial relationships from local and global receptive fields and temporal dependencies over different intervals with linear computational complexity and more than an order of magnitude fewer parameters than baselines, achieving the best time and space efficiency among models with optimal accuracy.",
+  "question_ru": "Может ли чистая архитектура многослойного перцептрона прогнозировать трафик с линейной сложностью и намного меньшим числом параметров, чем глубокие пространственно-временные базовые модели?",
+  "summary_ru": "Идеальный метод пространственно-временного прогноза должен быть эффективным, лёгким и точным, а современные глубокие модели слишком сложны. Предложена чисто MLP-архитектура, учитывающая пространственные связи в локальном и глобальном полях и временные зависимости в разных интервалах. Она требует линейной вычислительной сложности и более чем на порядок меньше параметров, показывая лучшую эффективность.",
+  "answer_ru": "Да, чистый MLP-подход учитывает пространственные связи в локальном и глобальном полях и временные зависимости в разных интервалах с линейной вычислительной сложностью и более чем на порядок меньшим числом параметров, чем базовые модели, достигая лучшей эффективности по времени и памяти среди моделей с оптимальной точностью."
+ },
+ {
+  "chunk_id": "2310.10357",
+  "question": "Can a generative pre-trained model with only bird's-eye-view images as input jointly handle driving prediction, decision-making and planning?",
+  "answer": "Yes, a generative pre-trained model takes bird's-eye-view images as its only input and integrates scenario prediction, decision-making and optimization-based motion planning. On the Lyft Level 5 dataset it outperformed previous methods in 100% of decision-making metrics and 66% of motion planning metrics.",
+  "question_ru": "Может ли генеративная предобученная модель, использующая только изображения вида сверху, совместно решать задачи прогнозирования, принятия решений и планирования в вождении?",
+  "summary_ru": "Предсказание, принятие решений и планирование движения обычно решаются отдельными модулями. Предложена минималистичная генеративная предобученная модель, интегрирующая прогноз сцены, решения и планирование и принимающая только изображения вида сверху, с оптимизационным планированием для гладких траекторий. На данных Lyft Level 5 модель превосходит прежние методы по 100% метрик решений и 66% метрик планирования.",
+  "answer_ru": "Да, генеративная предобученная модель принимает только изображения вида сверху и объединяет прогноз сцены, принятие решений и оптимизационное планирование движения. На наборе Lyft Level 5 она превзошла прежние методы по 100% метрик принятия решений и 66% метрик планирования."
+ },
+ {
+  "chunk_id": "2310.17729",
+  "question": "How do GCN, GraphSAGE and gated graph neural networks compare in predicting traffic density in intelligent transportation systems?",
+  "answer": "Gated Graph Neural Networks were the most effective of the three architectures, with the lowest reported MAE of 7.1, while GraphSAGE had RMSE 8.3 and MAE 7.5 and GCN had RMSE 9.10 and MAE 8.00. The reported results are described as hypothetical.",
+  "question_ru": "Как GCN, GraphSAGE и управляемые графовые нейронные сети соотносятся при прогнозировании плотности трафика в интеллектуальных транспортных системах?",
+  "summary_ru": "Исследованы три архитектуры графовых нейросетей (GCN, GraphSAGE и управляемые графовые сети) для прогноза трафика с описанием слоёв, активаций и гиперпараметров. Цель — минимизировать ошибку, лучшими оказались управляемые сети с MAE 7,1. Результаты в тексте названы гипотетическими.",
+  "answer_ru": "Управляемые графовые нейронные сети оказались самыми эффективными из трёх архитектур с наименьшей MAE 7,1, тогда как у GraphSAGE RMSE 8,3 и MAE 7,5, а у GCN RMSE 9,10 и MAE 8,00. Приведённые результаты описаны как гипотетические."
+ },
+ {
+  "chunk_id": "2311.00280",
+  "question": "Which RFID encoding scheme and antenna orientation work best for reading on-road tags from moving vehicles for intelligent road infrastructure?",
+  "answer": "The Miller 2 encoding scheme gives the best balance between reading throughput and noise tolerance to multipath effects, and the on-vehicle antenna should be oriented to maximize time available for reading road tags, even if this reduces tag received power. The system suits sign inventory and environmental monitoring but not high-speed navigation.",
+  "question_ru": "Какая схема кодирования RFID и ориентация антенны лучше всего подходят для считывания меток на дороге с движущихся автомобилей в интеллектуальной дорожной инфраструктуре?",
+  "summary_ru": "Исследована дорожная инфраструктура с UHF RFID-метками по протоколу EPC GEN 2 и считывателями на автомобилях. Реальные эксперименты в разных городских условиях дали рекомендации по проектированию считывателей и меток с учётом динамики, геометрии дороги и размещения. Система годится для инвентаризации знаков и мониторинга среды, но не для высокоскоростной навигации.",
+  "answer_ru": "Схема кодирования Miller 2 даёт лучший баланс между пропускной способностью считывания и устойчивостью к многолучёвости, а антенну на автомобиле следует ориентировать так, чтобы максимизировать время чтения дорожных меток, даже если это снижает принимаемую метками мощность. Система подходит для инвентаризации знаков и мониторинга среды, но не для высокоскоростной навигации."
+ },
+ {
+  "chunk_id": "2311.14770",
+  "question": "How can cooperative agents learn to adapt message size and encoding when communicating over a limited and unreliable channel?",
+  "answer": "A communication approach based on independent Q-learning lets agents choose messages of different sizes depending on local observations and channel properties, while also learning to encode and decode messages. It outperforms non-adaptive approaches in a cooperative digit-prediction environment, with limitations discussed in a traffic junction environment.",
+  "question_ru": "Как кооперативные агенты могут учиться адаптировать размер и кодирование сообщений при обмене по ограниченному и ненадёжному каналу?",
+  "summary_ru": "Рассматривается децентрализованная кооперативная мультиагентная система с ограниченным и ненадёжным каналом связи. Предложен метод на основе независимого Q-обучения, где агенты выбирают размер сообщения по локальным наблюдениям и свойствам канала и учатся кодировать и декодировать сообщения. Метод превосходит неадаптивные подходы в задаче предсказания цифр, ограничения показаны на перекрёстке.",
+  "answer_ru": "Подход на основе независимого Q-обучения позволяет агентам выбирать сообщения разного размера в зависимости от локальных наблюдений и свойств канала, а также учиться кодировать и декодировать сообщения. Он превосходит неадаптивные подходы в кооперативной среде предсказания цифр, а ограничения обсуждаются на среде перекрёстка."
+ },
+ {
+  "chunk_id": "2312.00053",
+  "question": "How can NLP detect sexist comments in Spanish on social media and flag overall sexism with a traffic-light colour scheme?",
+  "answer": "An AI system based on natural language processing analyzes public posts to decide whether a comment is sexist and uses a color-based, traffic-light-like system to judge sexism across all comments on a piece of content. It was trained on a newly created labeled Spanish dataset and performed very well in validation.",
+  "question_ru": "Как NLP может выявлять сексистские комментарии на испанском в соцсетях и сигнализировать об общем сексизме цветовой схемой наподобие светофора?",
+  "summary_ru": "Представлена система предупреждения о сексизме на основе обработки естественного языка и ИИ, анализирующая публичные сообщения и все комментарии к контенту. Итоговая оценка выводится цветовой системой, похожей на светофор. Для обучения создан размеченный набор данных на испанском языке, система показала очень хорошее качество при валидации.",
+  "answer_ru": "Система ИИ на основе обработки естественного языка анализирует публичные сообщения, определяет, сексистский ли комментарий, и цветовой системой наподобие светофора оценивает сексизм во всех комментариях к материалу. Обучена на новом размеченном наборе на испанском языке и показала очень хорошее качество при валидации."
+ },
+ {
+  "chunk_id": "2312.01659",
+  "question": "Which large scenario-based benchmark compares ten algorithms for detecting, anticipating and acting on driving risks?",
+  "answer": "RiskBench is a large-scale scenario-based risk identification benchmark with a scenario taxonomy and augmentation pipeline. It assesses ten algorithms on detecting and locating risks, anticipating risks and facilitating decision-making.",
+  "question_ru": "Какой крупный сценарный бенчмарк сравнивает десять алгоритмов по обнаружению, предвидению рисков и принятию решений при вождении?",
+  "summary_ru": "Работа посвящена идентификации рисков от динамических участников движения и неожиданных событий; текущие алгоритмы оценивались на независимых наборах, что затрудняло сравнение. Представлен крупный сценарный бенчмарк со сценарной таксономией и конвейером аугментации. Оценены десять алгоритмов по обнаружению, предвидению рисков и поддержке решений.",
+  "answer_ru": "RiskBench это крупный сценарный бенчмарк идентификации рисков со сценарной таксономией и конвейером аугментации. Он оценивает десять алгоритмов по обнаружению и локализации рисков, их предвидению и поддержке принятия решений."
+ },
+ {
+  "chunk_id": "2401.06305",
+  "question": "How can breadth-first search over traffic gaps and quadratic programming produce smooth optimal speed plans for autonomous driving?",
+  "answer": "The algorithm explores inter-traffic gaps in time and space with breadth-first search and solves a quadratic program for each gap to find an optimal speed profile synchronized with dynamic obstacles. It was validated in high-fidelity CARLA simulation for smoothness and robustness and in an urban road demonstration.",
+  "question_ru": "Как поиск в ширину по промежуткам в потоке и квадратичное программирование могут давать плавные оптимальные профили скорости для автономного вождения?",
+  "summary_ru": "Представлена математическая постановка оптимального планирования скорости беспилотного автомобиля, проверенная в симуляциях высокой точности и на реальной дороге. Алгоритм ищет промежутки между машинами по времени и пространству поиском в ширину, а для каждого промежутка квадратичное программирование находит оптимальный профиль скорости. Анализ в Carla показывает плавность и устойчивость.",
+  "answer_ru": "Алгоритм исследует промежутки между машинами во времени и пространстве поиском в ширину и решает для каждого промежутка задачу квадратичного программирования для оптимального профиля скорости, синхронизированного с динамическими препятствиями. Он проверен в симуляции CARLA на плавность и устойчивость и в демонстрации на городской дороге."
+ },
+ {
+  "chunk_id": "2401.14504",
+  "question": "How can a battery-powered roadside traffic sensor decide when to observe and reconstruct the full data stream to prolong lifetime?",
+  "answer": "A learning framework with a predictor, a controller and an estimator decides observation times and reconstructs the complete data profile from sparse samples. On PeMS data with an RNN predictor and estimator and a DRQN controller, it improved estimation accuracy by 10% over a Kalman filter with uniform sampling.",
+  "question_ru": "Как придорожный датчик трафика на батарее может решать, когда наблюдать, и восстанавливать полный поток данных, чтобы продлить срок работы?",
+  "summary_ru": "Сбор данных о трафике часто выполняют маломощными устройствами, что вынуждает искать компромисс между длительностью и точностью. Предложена обучаемая система из предиктора, контроллера и оценщика: прогноз определяет моменты наблюдения, а оценщик восстанавливает полный профиль по разреженным данным. На данных PeMS точность оценки выросла на 10% относительно базового метода.",
+  "answer_ru": "Обучаемая система из предиктора, контроллера и оценщика определяет моменты наблюдения и восстанавливает полный профиль данных по разреженным выборкам. На данных PeMS с RNN-предиктором и оценщиком и контроллером DRQN она повысила точность оценки на 10% по сравнению с фильтром Калмана с равномерной выборкой."
+ },
+ {
+  "chunk_id": "2401.15561",
+  "question": "How can a privacy filter protect car-following parameters of human-driven vehicles in a mixed platoon using leading cruise control?",
+  "answer": "A parameter privacy filter inside leading cruise control distorts true parameters into pseudo parameters, generating realistic pseudo states, with an individual-level privacy constraint and a neural network estimator for continuous parameter spaces. Simulation shows it can trade off privacy and control performance, though string stability analysis shows possible degradation of mixed traffic flow.",
+  "question_ru": "Как фильтр приватности может защитить параметры следования за лидером человеческих водителей в смешанном взводе с управлением leading cruise control?",
+  "summary_ru": "Управление LCC требует от обычных автомобилей делиться состояниями, по которым можно вывести поведение водителя. Предложен фильтр приватности параметров, искажающий истинные параметры до псевдопараметров и порождающий правдоподобные псевдосостояния, с ограничением на уровне отдельных параметров и нейросетевой оценкой для непрерывных пространств. Симуляция показывает компромисс между приватностью и качеством управления.",
+  "answer_ru": "Фильтр приватности параметров внутри LCC искажает истинные параметры до псевдопараметров, порождая правдоподобные псевдосостояния, с ограничением приватности на уровне отдельных параметров и нейросетевым оценщиком для непрерывных пространств. Симуляция показывает компромисс между приватностью и качеством управления, хотя анализ строковой устойчивости указывает на возможное ухудшение смешанного потока."
+ },
+ {
+  "chunk_id": "2402.01918",
+  "question": "How does a dynamic game solved with iLQGames compare open-loop and feedback Nash equilibria for competitive autonomous racing?",
+  "answer": "Racing is formulated as a dynamic game and solved with iLQGames, which finds equilibrium trajectories for a linear-quadratic approximation. The method is evaluated on interaction awareness, competitiveness and safety, and open-loop and feedback Nash equilibria are compared in simple scenarios on a straight track section.",
+  "question_ru": "Как динамическая игра, решаемая с помощью iLQGames, сравнивает равновесия Нэша с разомкнутым и замкнутым контуром для соревновательных автономных гонок?",
+  "summary_ru": "Игровая теория применяется для планирования траекторий автономных гоночных машин с учётом взаимодействия. Гонка формулируется как динамическая игра и решается вариантом iLQR, iLQGames, ранее применявшимся в дорожных сценариях. Оцениваются учёт взаимодействия, соревновательность и безопасность, сравниваются равновесия с разомкнутым и замкнутым контуром на прямом участке трассы.",
+  "answer_ru": "Гонка формулируется как динамическая игра и решается iLQGames, находящим траектории равновесия для линейно-квадратичной аппроксимации. Метод оценивается по учёту взаимодействия, соревновательности и безопасности, а равновесия Нэша с разомкнутым и замкнутым контуром сравниваются в простых сценариях на прямом участке трассы."
+ },
+ {
+  "chunk_id": "2402.13781",
+  "question": "How can gradient sparsification avoid gradient build-up and workload imbalance between workers to scale distributed deep learning training?",
+  "answer": "The gradient tensor is split into fine-grained blocks grouped into non-overlapping partitions, each worker selects gradients only in its own partition so build-up never occurs, partition topology is adjusted to balance workloads, and online threshold scaling meets the required sparsity. It outperformed state-of-the-art sparsifiers in training speed and sparsification performance with high accuracy.",
+  "question_ru": "Как разреживание градиентов может избежать накопления градиентов и дисбаланса нагрузки между рабочими узлами для масштабирования распределённого глубокого обучения?",
+  "summary_ru": "Коммуникационные издержки мешают масштабированию распределённого обучения, а существующие методы разреживания градиентов плохо масштабируются из-за накопления градиентов и неточного контроля разреженности. Предложена схема, где тензор делится на блоки и непересекающиеся разделы, каждый узел выбирает градиенты в своём разделе, а топология разделов балансирует нагрузку; порог масштабируется онлайн. Метод превзошёл современные аналоги по скорости обучения и разреживанию.",
+  "answer_ru": "Тензор градиентов делится на мелкие блоки, сгруппированные в непересекающиеся разделы, каждый узел выбирает градиенты только в своём разделе, поэтому накопление не возникает, топология разделов подстраивается для баланса нагрузки, а онлайн-масштабирование порога обеспечивает заданную разреженность. Метод превзошёл современные аналоги по скорости обучения и качеству разреживания при высокой точности."
+ },
+ {
+  "chunk_id": "2403.11914",
+  "question": "How can a single-agent reinforcement learning actor-critic with attention and masking learn decentralized cooperative driving to ease bottlenecks in traffic?",
+  "answer": "An asymmetric actor-critic learns decentralized cooperative driving policies for autonomous vehicles with single-agent RL, using attention networks with masking to handle partial observability and traffic dynamics without predefined agents or agent-specific buffers. It improves traffic flow at bottlenecks and alleviates slowdowns from conservative AV behavior without compromising safety.",
+  "question_ru": "Как актор-критик с одноагентным обучением с подкреплением, вниманием и маскированием может обучить децентрализованное кооперативное вождение для снятия узких мест в трафике?",
+  "summary_ru": "Предложена асимметричная модель актор-критик, обучающая децентрализованные кооперативные политики вождения беспилотных автомобилей методами одноагентного RL. Сети внимания с маскированием справляются с частичной наблюдаемостью без предопределённых агентов и индивидуальных буферов опыта. Метод улучшает поток в критических узких местах и смягчает замедления из-за консервативного поведения без ущерба для безопасности.",
+  "answer_ru": "Асимметричный актор-критик обучает децентрализованные кооперативные политики вождения методами одноагентного RL, используя сети внимания с маскированием для частичной наблюдаемости и динамики трафика без предопределённых агентов и индивидуальных буферов. Он улучшает поток в узких местах и смягчает замедления из-за консервативного поведения беспилотников без ущерба для безопасности."
+ },
+ {
+  "chunk_id": "2404.06732",
+  "question": "How does Gaussian process learning combined with a first-principles model improve model predictive control of autonomous vehicles in mixed platoons with human drivers?",
+  "answer": "Combining a first-principles model with Gaussian process learning improves human-driven vehicle velocity prediction and provides measurable uncertainty, enabling GP-MPC with uncertainty-aware distance constraints that gives more reliable safe distancing and higher platoon speeds than conventional MPC. Sparse GP and dynamic prediction made its computation only 4.6% slower than conventional MPC, about 100 times faster than earlier work.",
+  "question_ru": "Как обучение гауссовых процессов в сочетании с моделью из первых принципов улучшает прогнозирующее управление беспилотными автомобилями в смешанных колоннах с людьми?",
+  "summary_ru": "Предложен метод моделирования поведения водителей-людей, объединяющий модель из первых принципов с гауссовыми процессами для точного прогноза скорости с измеримой неопределённостью. На его основе построено GP-MPC, учитывающее неопределённость в ограничениях дистанции и повышающее безопасность смешанных колонн. Разреженные GP сократили вычисления: всего на 4,6% дольше обычного MPC.",
+  "answer_ru": "Сочетание модели из первых принципов и обучения гауссовых процессов улучшает прогноз скорости автомобилей с водителями-людьми и даёт измеримую неопределённость, позволяя строить GP-MPC с ограничениями дистанции, учитывающими неопределённость, что обеспечивает более надёжную безопасную дистанцию и более высокие скорости колонны, чем обычный MPC. Разреженные GP и динамический прогноз сделали вычисления лишь на 4,6% длиннее обычного MPC, примерно в 100 раз быстрее прежней работы."
+ },
+ {
+  "chunk_id": "2404.07446",
+  "question": "Can graph attention autoencoders serve as lightweight digital twins that estimate lane-level traffic waveforms at signalized intersections of any topology?",
+  "answer": "Yes, two attentional graph auto-encoder digital twins capture temporal, spatial and contextual aspects of intersection traffic from loop detector waveforms, signal states, driving behaviors and turning counts. Trained on counterfactual scenarios from multiple intersections, they generalize to estimate detailed waveforms for any approach and exit lane, performing comparably to microsimulations.",
+  "question_ru": "Могут ли графовые автокодировщики с вниманием служить лёгкими цифровыми двойниками, оценивающими пополосные волновые формы трафика на светофорных перекрёстках любой топологии?",
+  "summary_ru": "Микроскопические симуляторы трафика вычислительно затратны и трудно калибруются, а существующие ML-подходы не дают пополосных волновых форм. Предложены две модели цифровых двойников перекрёстков на графовых сетях внимания, учитывающие данные петлевых детекторов, сигналы светофоров, поведение водителей и счётчики поворотов. Обученные на разных перекрёстках, они обобщаются и сопоставимы с микросимуляцией.",
+  "answer_ru": "Да, две модели цифровых двойников на графовых автокодировщиках с вниманием отражают временные, пространственные и контекстные аспекты трафика перекрёстка по волновым формам петлевых детекторов, сигналам, поведению водителей и счётчикам поворотов. Обученные на контрфактических сценариях нескольких перекрёстков, они обобщаются для оценки детальных волновых форм любого подхода и выезда, сопоставимо с микросимуляцией."
+ },
+ {
+  "chunk_id": "2404.10540",
+  "question": "Which synthetic dataset offers multi-view event camera recordings from vehicles and fixed roadside sensors across lighting and weather conditions in CARLA?",
+  "answer": "SEVD is a synthetic multi-view event-based dataset recorded with multiple dynamic vision sensors in CARLA, covering noon, nighttime and twilight lighting and clear to foggy weather, urban to highway scenes, with RGB, depth, optical flow and segmentation. It was benchmarked with RED, RVT and YOLOv8 for traffic participant detection.",
+  "question_ru": "Какой синтетический набор данных содержит многоракурсные записи событийных камер с автомобилей и стационарных придорожных датчиков при разном освещении и погоде в CARLA?",
+  "summary_ru": "Событийные датчики зрения привлекают внимание для автономного вождения, но наборов данных для них мало. Представлен первый синтетический многоракурсный событийный набор из CARLA с эго-видом и фиксированными камерами, разным освещением и погодой, городскими и загородными сценами, с RGB, глубиной, оптическим потоком и сегментацией. Проведены базовые оценки детекции участников движения и обобщения.",
+  "answer_ru": "SEVD это синтетический многоракурсный событийный набор данных, записанный несколькими динамическими датчиками зрения в CARLA, охватывающий полдень, ночь и сумерки, погоду от ясной до туманной и сцены от города до трассы, с RGB, глубиной, оптическим потоком и сегментацией. Для детекции участников движения проведены бенчмарки с RED, RVT и YOLOv8."
+ },
+ {
+  "chunk_id": "2406.10661",
+  "question": "What open-source GPU-accelerated microscopic traffic simulator can run millions of vehicles faster than CityFlow for optimization benchmarking?",
+  "answer": "The first open-source GPU-accelerated large-scale microscopic simulator iterates at 84.09 Hz, achieving 88.92 times acceleration over CityFlow with 2,464,950 vehicles, uses IDM car-following and randomized MOBIL lane-changing models, and provides a Python API and benchmarks of rule-based, reinforcement learning and black-box optimization methods in four cities.",
+  "question_ru": "Какой симулятор микроскопического трафика с открытым кодом и ускорением на GPU может моделировать миллионы машин быстрее CityFlow для бенчмарков оптимизации?",
+  "summary_ru": "Современным обучающимся методам оптимизации транспорта нужны эффективные микроскопические симуляторы, но существующие плохо масштабируются и ограничены управлением светофорами. Предложен первый открытый крупномасштабный симулятор на GPU с частотой 84,09 Гц и ускорением в 88,92 раза относительно CityFlow на 2,5 млн машин. Реалистичность обеспечена моделями IDM и MOBIL, проведены бенчмарки пяти сценариев в четырёх городах.",
+  "answer_ru": "Первый открытый крупномасштабный микроскопический симулятор на GPU работает с частотой 84,09 Гц и даёт ускорение в 88,92 раза относительно CityFlow на 2 464 950 машин, использует модели IDM и случайную MOBIL, предоставляет Python API и бенчмарки алгоритмов на правилах, RL и чёрного ящика в четырёх городах."
+ },
+ {
+  "chunk_id": "2406.11921",
+  "question": "How can multi-view spatial augmentation and gated temporal self-attention improve transformer-based traffic prediction on benchmark datasets?",
+  "answer": "A transformer captures spatial dependencies at local geographic, global semantic and pivotal-node levels using three augmented views with parallel self-attention, plus gated temporal self-attention for long- and short-term dependencies and a context broadcasting module. It achieved state-of-the-art results on six benchmarks with up to 4.32% improvement.",
+  "question_ru": "Как многоракурсная пространственная аугментация и управляемое временное самовнимание могут улучшить прогноз трафика на трансформерах на эталонных наборах данных?",
+  "summary_ru": "Предложен трансформер, захватывающий пространственные зависимости на трёх уровнях (локальный географический, глобальный семантический и ключевые узлы) с помощью трёх аугментированных видов и параллельного самовнимания. Управляемое временное самовнимание учитывает долгосрочные и краткосрочные зависимости, а модуль широковещания контекста снижает переобучение. На шести бенчмарках достигнуто лучшее качество, улучшение до 4,32%.",
+  "answer_ru": "Трансформер учитывает пространственные зависимости на локальном географическом, глобальном семантическом уровнях и уровне ключевых узлов с помощью трёх аугментированных видов и параллельного самовнимания, а также управляемое временное самовнимание для долгосрочных и краткосрочных зависимостей и модуль широковещания контекста. На шести бенчмарках достигнуто лучшее качество с улучшением до 4,32%."
+ },
+ {
+  "chunk_id": "2406.19781",
+  "question": "How can a traffic simulator with a diffusion-based motion planner generate large-scale scenarios reflecting different driving styles for benchmarking autonomous driving?",
+  "answer": "A controllable simulator defines a unified traffic scenario data format with tools to build scenarios from multiple data sources and integrates a diffusion-based vehicle motion planner. Under specific guidance, it creates realistic, diverse virtual traffic with various driving styles at large scale.",
+  "question_ru": "Как симулятор трафика с планировщиком движения на основе диффузии может генерировать крупные сценарии с разными стилями вождения для тестирования автономного вождения?",
+  "summary_ru": "Традиционные симуляторы вроде SUMO опираются на ручные сценарии и правила, а data-driven симуляторы повторяют стили вождения из своих наборов. Предложен управляемый крупномасштабный симулятор с единым форматом данных сценариев и инструментами их построения из разных источников. Диффузионный планировщик движения машин под управлением даёт реалистичные и разнообразные сценарии с разными стилями вождения.",
+  "answer_ru": "Управляемый симулятор определяет единый формат данных сценариев с инструментами их построения из нескольких источников и включает диффузионный планировщик движения машин. При заданном управлении он создаёт реалистичный и разнообразный виртуальный трафик с разными стилями вождения в большом масштабе."
+ },
+ {
+  "chunk_id": "2407.01216",
+  "question": "How can a deep reinforcement learning lane change decision maker be combined with a hybrid A* planner and temporal logic rewards to obey traffic rules?",
+  "answer": "DRL makes high-level decisions such as lane change commands and keeps them consistent over a time period, then hybrid A* generates a collision-free trajectory executed by an MPC. Traffic rules are encoded in linear temporal logic and used as the DRL reward, and the method was validated on a real system.",
+  "question_ru": "Как решение о смене полосы на основе глубокого RL можно объединить с планировщиком hybrid A* и наградами на темпоральной логике для соблюдения правил дорожного движения?",
+  "summary_ru": "Предложено объединить глубокое обучение с подкреплением, принимающее высокоуровневые решения о смене полосы, и планировщик hybrid A*, строящий безопасную траекторию для исполнения MPC. DRL удерживает команду смены полосы согласованной в течение периода, а правила движения заданы линейной темпоральной логикой и используются как награда. Метод проверен на реальной системе.",
+  "answer_ru": "DRL принимает высокоуровневые решения, такие как команды смены полосы, и удерживает их согласованными в течение периода, после чего hybrid A* строит безопасную траекторию для исполнения MPC. Правила дорожного движения заданы линейной темпоральной логикой и используются как награда DRL; метод проверен на реальной системе."
+ },
+ {
+  "chunk_id": "2407.04281",
+  "question": "Which large question-answer dataset on Waymo driving scenarios supports language models in reasoning about traffic rule-induced interactions?",
+  "answer": "WOMD-Reasoning is a large-scale Q&A dataset built on the Waymo Open Motion Dataset with 3 million Q&As, describing and reasoning about traffic rule-induced interactions, map and motion descriptions, and agents' behaviors and intentions. A motion-language model fine-tuned on it, Motion-LLaVA, demonstrates its applications.",
+  "question_ru": "Какой крупный набор вопросов и ответов по сценариям Waymo помогает языковым моделям рассуждать о взаимодействиях, вызванных правилами дорожного движения?",
+  "summary_ru": "Языковые модели хорошо анализируют сценарии вождения, но анализ взаимодействий, вызванных правилами, мало исследован из-за нехватки датчиков данных. Представлен набор на основе Waymo Open Motion Dataset с 3 миллионами вопросов и ответов о картах, статусе движения, взаимодействиях, поведении и намерениях агентов. Для демонстрации обучена модель Motion-LLaVA.",
+  "answer_ru": "WOMD-Reasoning это крупный набор вопросов и ответов на основе Waymo Open Motion Dataset с 3 миллионами пар, описывающий и разбирающий взаимодействия, вызванные правилами дорожного движения, описания карт и движения, поведение и намерения агентов. Применение показано на модели движения и языка Motion-LLaVA, дообученной на нём."
+ }
+]

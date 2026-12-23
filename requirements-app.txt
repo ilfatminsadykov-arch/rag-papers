@@ -1,0 +1,14 @@
+# Зависимости контейнера api (версии закреплены, чтобы сборка повторялась).
+# torch ставится отдельно, CPU-версия (см. Dockerfile).
+fastapi==0.168.4
+uvicorn==0.54.0
+pydantic==2.14.4
+requests
+numpy==2.5.5
+pandas==3.1.1
+rank-bm25==0.2.2
+sentence-transformers==6.3.0   # энкодер e5 для запроса
+transformers==5.24.1           # токенизатор реранкера
+chromadb==1.5.9
+onnxruntime==1.32.0            # реранкер в ONNX
+prometheus-client==0.27.0      # метрики
