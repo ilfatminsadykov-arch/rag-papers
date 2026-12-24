@@ -210,10 +210,9 @@ API отдаёт метрики по адресу `/metrics`, Prometheus заб�
 histogram_quantile(0.95, sum by (le) (rate(rag_stage_seconds_bucket{stage="search"}[2m])))
 ```
 
-<!-- СКРИНШОТЫ: после запуска положить docs/img/app.png и docs/img/grafana.png и убрать эту строку и стрелки вокруг
 ![Интерфейс](docs/img/app.png)
 ![Grafana](docs/img/grafana.png)
--->
+
 
 ## API
 
