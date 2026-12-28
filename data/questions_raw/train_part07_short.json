@@ -1,0 +1,402 @@
+[
+ {
+  "chunk_id": "2309.01593",
+  "question_short": "Detecting overweight trucks on bridges from monitoring sensor data"
+ },
+ {
+  "chunk_id": "2309.01981",
+  "question_short": "Predicting highway vehicle paths by modeling interactions between cars"
+ },
+ {
+  "chunk_id": "2309.02010",
+  "question_short": "Forecasting unusually heavy street traffic with neural networks"
+ },
+ {
+  "chunk_id": "2309.03051",
+  "question_short": "Can self-driving planning work without precise GPS localization?"
+ },
+ {
+  "chunk_id": "2309.03239",
+  "question_short": "Estimating visitor counts at places from noisy location data"
+ },
+ {
+  "chunk_id": "2309.03475",
+  "question_short": "Combining motion forecasting and planning for self-driving cars"
+ },
+ {
+  "chunk_id": "2309.03544",
+  "question_short": "Classifying vehicle types from road sound recordings"
+ },
+ {
+  "chunk_id": "2309.03569",
+  "question_short": "Privacy-preserving distributed training of lightweight vehicle detection models"
+ },
+ {
+  "chunk_id": "2309.06800",
+  "question_short": "Traffic forecasting at locations without sensors, with uncertainty estimates"
+ },
+ {
+  "chunk_id": "2309.07808",
+  "question_short": "Making learned driving agents obey traffic lights and stop signs"
+ },
+ {
+  "chunk_id": "2309.08965",
+  "question_short": "Cutting energy use in long-range IoT networks with learning"
+ },
+ {
+  "chunk_id": "2309.08989",
+  "question_short": "Masked pretraining for predicting movement of road users"
+ },
+ {
+  "chunk_id": "2309.09726",
+  "question_short": "Teaching autonomous cars human-like cooperative behavior in mixed traffic"
+ },
+ {
+  "chunk_id": "2309.10186",
+  "question_short": "Combining graph networks and RL to forecast sequential data"
+ },
+ {
+  "chunk_id": "2309.13483",
+  "question_short": "Machine learning to predict how severe road crashes are"
+ },
+ {
+  "chunk_id": "2309.14497",
+  "question_short": "Autonomous car merging decisions that infer other drivers' intentions"
+ },
+ {
+  "chunk_id": "2309.14957",
+  "question_short": "Probabilistic models for forecasting flight paths in busy airspace"
+ },
+ {
+  "chunk_id": "2309.15252",
+  "question_short": "Using lidar and vehicle communication for driving through unsignalized junctions"
+ },
+ {
+  "chunk_id": "2309.15284",
+  "question_short": "Combining car-following physics with neural networks for trajectory forecasting"
+ },
+ {
+  "chunk_id": "2309.15289",
+  "question_short": "Self-supervised pretraining for forecasting vehicle motion in traffic scenes"
+ },
+ {
+  "chunk_id": "2309.16390",
+  "question_short": "Recognizing blurry tiny images for road scene perception"
+ },
+ {
+  "chunk_id": "2310.00270",
+  "question_short": "Ranking highest-risk locations for crimes and accidents"
+ },
+ {
+  "chunk_id": "2310.00981",
+  "question_short": "Learning best staff responses to aggressive client behavior"
+ },
+ {
+  "chunk_id": "2310.02477",
+  "question_short": "Imitating human highway drivers for autonomous driving in crowded traffic"
+ },
+ {
+  "chunk_id": "2310.02625",
+  "question_short": "Planning safe self-driving paths adapting to changing freeway congestion"
+ },
+ {
+  "chunk_id": "2310.03687",
+  "question_short": "Generating diverse roundabout designs automatically"
+ },
+ {
+  "chunk_id": "2310.04259",
+  "question_short": "Do real drivers keep safe distances in car-following models?"
+ },
+ {
+  "chunk_id": "2310.05034",
+  "question_short": "Reinforcement learning for routing and resources in terahertz wireless backhaul"
+ },
+ {
+  "chunk_id": "2310.06119",
+  "question_short": "Fair comparison of forecasting models for multiple correlated time series"
+ },
+ {
+  "chunk_id": "2310.07435",
+  "question_short": "Predicting rare heavy rainfall events with deep learning"
+ },
+ {
+  "chunk_id": "2310.08595",
+  "question_short": "Reinforcement learning for self-driving cars at T-junctions"
+ },
+ {
+  "chunk_id": "2310.10810",
+  "question_short": "Making cooperative multi-agent policies robust to environment changes"
+ },
+ {
+  "chunk_id": "2310.10948",
+  "question_short": "Jointly controlling signals and vehicle platoons with multi-agent learning"
+ },
+ {
+  "chunk_id": "2310.12075",
+  "question_short": "Tree search for lane changes and turns in self-driving"
+ },
+ {
+  "chunk_id": "2310.12353",
+  "question_short": "Predicting network traffic speed using weather and lane closures"
+ },
+ {
+  "chunk_id": "2310.13129",
+  "question_short": "Reducing carbon emissions with learned traffic light control"
+ },
+ {
+  "chunk_id": "2310.14224",
+  "question_short": "End-to-end driving model that detects obstacles with transformers"
+ },
+ {
+  "chunk_id": "2310.15586",
+  "question_short": "Spotting ships that deliberately switch off tracking transponders"
+ },
+ {
+  "chunk_id": "2310.16070",
+  "question_short": "Hypergraph network for forecasting road traffic"
+ },
+ {
+  "chunk_id": "2310.16842",
+  "question_short": "Energy-efficient LSTM inference on small FPGA devices"
+ },
+ {
+  "chunk_id": "2310.17773",
+  "question_short": "Classifying driving scenarios like cut-ins using graph networks"
+ },
+ {
+  "chunk_id": "2310.18966",
+  "question_short": "Satellites that decide collision-avoidance maneuvers on their own"
+ },
+ {
+  "chunk_id": "2310.19394",
+  "question_short": "Graph-based item retrieval for e-commerce ad recommendations"
+ },
+ {
+  "chunk_id": "2310.19620",
+  "question_short": "Do scaling laws apply to driving motion prediction models?"
+ },
+ {
+  "chunk_id": "2311.00252",
+  "question_short": "Cooperative robot exploration of unknown spaces using topological maps"
+ },
+ {
+  "chunk_id": "2311.02577",
+  "question_short": "Staffing queues with self-exciting arrival processes"
+ },
+ {
+  "chunk_id": "2311.02631",
+  "question_short": "Recovering complete routes from sparse GPS trajectory samples"
+ },
+ {
+  "chunk_id": "2311.02738",
+  "question_short": "Generating controllable synthetic driving scenes with diffusion models"
+ },
+ {
+  "chunk_id": "2311.03756",
+  "question_short": "Decentralized traffic light control using graph-based multi-agent learning"
+ },
+ {
+  "chunk_id": "2311.04239",
+  "question_short": "Fairness and reciprocity to improve cooperation among learning agents"
+ },
+ {
+  "chunk_id": "2311.04383",
+  "question_short": "Preventing e-scooter collisions with pedestrians by predicting their paths"
+ },
+ {
+  "chunk_id": "2311.06184",
+  "question_short": "Simple neural networks working on spectral features for forecasting"
+ },
+ {
+  "chunk_id": "2311.06417",
+  "question_short": "Modeling how drivers handle uncertainty with a brain-inspired framework"
+ },
+ {
+  "chunk_id": "2311.10747",
+  "question_short": "Safe offline reinforcement learning for autonomous driving in unseen situations"
+ },
+ {
+  "chunk_id": "2311.11058",
+  "question_short": "Open-source modular simulator for testing driving decision algorithms"
+ },
+ {
+  "chunk_id": "2311.12261",
+  "question_short": "Robot vehicles that reduce traffic jams among human drivers"
+ },
+ {
+  "chunk_id": "2311.14916",
+  "question_short": "Game-theoretic planning for merging cars into dense highway traffic"
+ },
+ {
+  "chunk_id": "2311.15530",
+  "question_short": "Estimating rainfall between rain gauges with self-supervised learning"
+ },
+ {
+  "chunk_id": "2311.16030",
+  "question_short": "Scheduling aircraft landings with machine learning under delay uncertainty"
+ },
+ {
+  "chunk_id": "2311.16142",
+  "question_short": "Driving simulator for studying human behavior without lane markings"
+ },
+ {
+  "chunk_id": "2312.01728",
+  "question_short": "Filling in missing sensor data with low-rank transformer models"
+ },
+ {
+  "chunk_id": "2312.02409",
+  "question_short": "Transformer with lidar features for predicting road agents' motion"
+ },
+ {
+  "chunk_id": "2312.02467",
+  "question_short": "Which nearby road users matter most to a driver?"
+ },
+ {
+  "chunk_id": "2312.04609",
+  "question_short": "Forecasting construction dump truck activity to curb urban pollution"
+ },
+ {
+  "chunk_id": "2312.05052",
+  "question_short": "Does showing the same ad repeatedly hurt click predictions?"
+ },
+ {
+  "chunk_id": "2312.08052",
+  "question_short": "Interpretable compact representation of vehicle trips using common subpaths"
+ },
+ {
+  "chunk_id": "2312.08200",
+  "question_short": "Diffusion generative model for covariance matrices"
+ },
+ {
+  "chunk_id": "2312.09086",
+  "question_short": "Speeding up graph combinatorial optimization by pruning with neural networks"
+ },
+ {
+  "chunk_id": "2312.09466",
+  "question_short": "Adding noise-prediction tasks to improve pedestrian path forecasting"
+ },
+ {
+  "chunk_id": "2312.10339",
+  "question_short": "Learning to clear traffic for ambulances using connected autonomous cars"
+ },
+ {
+  "chunk_id": "2312.10374",
+  "question_short": "Neural network controllers to calm traffic jam waves on highways"
+ },
+ {
+  "chunk_id": "2312.11198",
+  "question_short": "Graph ODE models that handle positive and negative relationships"
+ },
+ {
+  "chunk_id": "2312.11207",
+  "question_short": "Self-organizing air traffic coordination for many drones"
+ },
+ {
+  "chunk_id": "2312.12123",
+  "question_short": "Personalized driver-specific forecasting of car positions with uncertainty"
+ },
+ {
+  "chunk_id": "2312.12772",
+  "question_short": "Simulating rain effects on lidar to improve object detection"
+ },
+ {
+  "chunk_id": "2312.16168",
+  "question_short": "Predicting pedestrian movement using body pose and social cues"
+ },
+ {
+  "chunk_id": "2312.16596",
+  "question_short": "Handling sudden anomalies in real-time road traffic prediction"
+ },
+ {
+  "chunk_id": "2312.16606",
+  "question_short": "Swarm robots forming paths to explore unknown areas"
+ },
+ {
+  "chunk_id": "2401.00230",
+  "question_short": "Does dimensionality reduction help transformers forecast faster and better?"
+ },
+ {
+  "chunk_id": "2401.00391",
+  "question_short": "Realistic dangerous scenarios for stress-testing self-driving planners"
+ },
+ {
+  "chunk_id": "2401.00713",
+  "question_short": "Survey of graph neural networks for transportation applications"
+ },
+ {
+  "chunk_id": "2401.00781",
+  "question_short": "How do different crash types affect highway speeds causally?"
+ },
+ {
+  "chunk_id": "2401.01425",
+  "question_short": "Learning when to overtake on highways via imitation"
+ },
+ {
+  "chunk_id": "2401.02199",
+  "question_short": "Real-time risk assessment for automated vehicles from onboard sensors"
+ },
+ {
+  "chunk_id": "2401.02323",
+  "question_short": "Reducing interference when assigning millimeter-wave beams to vehicles"
+ },
+ {
+  "chunk_id": "2401.02723",
+  "question_short": "Faster traffic prediction with federated graph neural networks"
+ },
+ {
+  "chunk_id": "2401.03138",
+  "question_short": "Using mobile network data to forecast vehicle movement"
+ },
+ {
+  "chunk_id": "2401.04135",
+  "question_short": "Improving graph recurrent networks with global awareness for traffic forecasting"
+ },
+ {
+  "chunk_id": "2401.04968",
+  "question_short": "Cooperative decision-making for connected cars on any road layout"
+ },
+ {
+  "chunk_id": "2401.05322",
+  "question_short": "Predicting arrival times of self-driving shuttle buses"
+ },
+ {
+  "chunk_id": "2401.07582",
+  "question_short": "Estimating GPS positions of roadside objects from a single camera"
+ },
+ {
+  "chunk_id": "2401.08119",
+  "question_short": "Probabilistic traffic forecasting with fast diffusion models"
+ },
+ {
+  "chunk_id": "2401.08121",
+  "question_short": "Reinforcement learning traffic lights choosing signal cycle length"
+ },
+ {
+  "chunk_id": "2401.08727",
+  "question_short": "Predicting congestion from taxi GPS trajectories with graph networks"
+ },
+ {
+  "chunk_id": "2401.10213",
+  "question_short": "Detecting drowsy and distracted drivers from camera images"
+ },
+ {
+  "chunk_id": "2401.10518",
+  "question_short": "Forecasting for areas with no historical sensor data"
+ },
+ {
+  "chunk_id": "2401.13098",
+  "question_short": "Forecasting global shipping routes to assess invasive species spread"
+ },
+ {
+  "chunk_id": "2401.14695",
+  "question_short": "Continuous-time graph models for traffic forecasting"
+ },
+ {
+  "chunk_id": "2401.15315",
+  "question_short": "Predicting other drivers' intentions for efficient planning under uncertainty"
+ },
+ {
+  "chunk_id": "2401.15818",
+  "question_short": "Speed control for automated cars avoiding unsafe slow recommendations"
+ }
+]

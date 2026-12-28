@@ -23,7 +23,8 @@ class FakePipeline:
         self.last_call = None
 
     def info(self):
-        return {**INFO, "llm_model": self.llm_model, "llm_available": self.llm_ok}
+        return {**INFO, "llm_model": self.llm_model, "llm_available": self.llm_ok,
+                "openai_model": "gpt-6-luna", "openai_available": True}
 
     def search(self, query, top_k=5, year_from=None, year_to=None, source="all"):
         self.last_call = (query, top_k, year_from, year_to, source)
@@ -32,11 +33,12 @@ class FakePipeline:
                 "score": 5.0 - i, "abstract": "text"} for i in range(1, top_k + 1)]
         return {"sources": src, "timings": {"search_ms": 120.0, "rerank_ms": 100.0}}
 
-    def ask(self, query, top_k=4, year_from=None, year_to=None, source="all"):
+    def ask(self, query, top_k=4, year_from=None, year_to=None, source="all", llm="qwen"):
         res = self.search(query, top_k, year_from, year_to, source)
         res["timings"]["llm_s"] = None
         res.update({"answer": None, "cited": [], "invalid_citations": [], "refusal": False,
-                    "llm_model": self.llm_model, "llm_error": None})
+                    "llm": llm, "llm_model": "gpt-6-luna" if llm == "openai" else self.llm_model,
+                    "llm_error": None, "cost_usd": 0.000232 if llm == "openai" else None})
         if not self.llm_ok:
             res["llm_error"] = "LLM недоступна: Ollama не запущена. Показаны только найденные статьи."
             return res
@@ -165,3 +167,13 @@ def test_metrics_count_requests(client):
     assert r.status_code == 200
     assert "rag_stage_seconds_bucket" in r.text and "rag_models_loaded 1.0" in r.text
     assert "sleep apnea" not in r.text                          # текста вопросов в метриках нет
+
+
+# ---------- выбор модели ответа ----------
+def test_ask_openai_switch(client):
+    q = {"query": "how does shift work affect sleep"}
+    assert client.post("/ask", json=q).json()["llm"] == "qwen"          # по умолчанию своя модель
+    data = client.post("/ask", json={**q, "llm": "openai"}).json()
+    assert data["llm_model"] == "gpt-6-luna" and data["cost_usd"] == 0.000232
+    r = client.post("/ask", json={**q, "llm": "claude"})
+    assert r.status_code == 422 and r.json()["details"][0]["field"] == "llm"

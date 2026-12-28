@@ -1,4 +1,17 @@
-"""Собирает вопросы, сгенерированные LLM, в файлы для обучения и оценки"""
+"""Собирает вопросы, сгенерированные LLM, в файлы для обучения и оценки.
+
+Вопросы сгенерированы LLM по аннотациям (промпты: data/questions_raw/PROMPT_*.md),
+исходные ответы LLM лежат в data/questions_raw/*.json. Скрипт их только собирает и проверяет.
+
+Выход:
+  data/questions_test.json        — 300 подробных тестовых вопросов
+  data/questions_test_short.json  — 300 коротких тестовых вопросов (ОСНОВНОЙ тест)
+  data/questions_val_short.json   — 300 коротких вопросов val (подбор параметров)
+  data/questions_train_short.json — 2400 коротких вопросов train (обучение реранкера)
+  data/check_questions.csv        — 50 вопросов для ручной проверки (если файла ещё нет)
+
+Запуск (из корня проекта): py src\\data\\make_questions.py   (уже выполнено, файлы есть)
+"""
 import glob
 import json
 import os

@@ -1,0 +1,402 @@
+[
+ {
+  "chunk_id": "2410.05982",
+  "question_short": "predicting future vehicle paths with separate intent and state queries"
+ },
+ {
+  "chunk_id": "2410.23085",
+  "question_short": "improving self-supervised learning for driving images with uncommon objects"
+ },
+ {
+  "chunk_id": "2411.10291",
+  "question_short": "review of self-driving software stacks and computing hardware"
+ },
+ {
+  "chunk_id": "2412.12572",
+  "question_short": "reading license plates with deep learning, does font matter"
+ },
+ {
+  "chunk_id": "2412.14537",
+  "question_short": "efficient pretraining for spatiotemporal prediction models"
+ },
+ {
+  "chunk_id": "2412.16750",
+  "question_short": "fast differentiable car-following simulator for fitting vehicle trajectories"
+ },
+ {
+  "chunk_id": "2501.03287",
+  "question_short": "real-world test data of commercial lane keeping assist systems"
+ },
+ {
+  "chunk_id": "2501.10214",
+  "question_short": "forecasting sensor data with missing values using MLP mixer"
+ },
+ {
+  "chunk_id": "2501.11560",
+  "question_short": "explainable prediction of risky lane changes before near-crashes"
+ },
+ {
+  "chunk_id": "2501.16349",
+  "question_short": "trajectory prediction for rare crash situations with diffusion"
+ },
+ {
+  "chunk_id": "2501.16728",
+  "question_short": "controlling mixed human and robot vehicle traffic at varied intersections"
+ },
+ {
+  "chunk_id": "2501.16754",
+  "question_short": "separating moving objects from static background in lidar point clouds"
+ },
+ {
+  "chunk_id": "2502.01946",
+  "question_short": "multi-radar dataset for place recognition in city driving"
+ },
+ {
+  "chunk_id": "2502.09918",
+  "question_short": "highway merging while inferring behavior of human drivers"
+ },
+ {
+  "chunk_id": "2502.20065",
+  "question_short": "simulating route choice of self-driving cars with multi-agent learning"
+ },
+ {
+  "chunk_id": "2503.03262",
+  "question_short": "overview of methods for forecasting surrounding vehicle motion"
+ },
+ {
+  "chunk_id": "2503.09024",
+  "question_short": "making automated driving follow traffic laws with vision language models"
+ },
+ {
+  "chunk_id": "2503.10088",
+  "question_short": "route planning with guaranteed uncertainty intervals for travel times"
+ },
+ {
+  "chunk_id": "2503.18192",
+  "question_short": "vehicles pooling sensor views to detect pedestrians despite weak connectivity"
+ },
+ {
+  "chunk_id": "2504.01409",
+  "question_short": "vehicle planning around crowds of pedestrians"
+ },
+ {
+  "chunk_id": "2504.01985",
+  "question_short": "robot path planning in multi-level warehouses avoiding congestion"
+ },
+ {
+  "chunk_id": "2504.03171",
+  "question_short": "detecting potholes and road hazards for e-scooter riders"
+ },
+ {
+  "chunk_id": "2504.03792",
+  "question_short": "predicting cellular network load with transformer and convolutions"
+ },
+ {
+  "chunk_id": "2505.00668",
+  "question_short": "optimal locations for pollution control units in a big city"
+ },
+ {
+  "chunk_id": "2505.01437",
+  "question_short": "detecting IoT botnet attacks with imbalanced data"
+ },
+ {
+  "chunk_id": "2505.04231",
+  "question_short": "roadside unit coordinating autonomous cars at unsignalized crossings"
+ },
+ {
+  "chunk_id": "2505.09949",
+  "question_short": "can large language models explain causes of highway crashes"
+ },
+ {
+  "chunk_id": "2506.12092",
+  "question_short": "text analysis to classify accident reports in a city"
+ },
+ {
+  "chunk_id": "2506.12474",
+  "question_short": "inverse reinforcement learning for vehicle trajectory prediction that generalizes"
+ },
+ {
+  "chunk_id": "2507.05254",
+  "question_short": "joint versus independent motion prediction of road users"
+ },
+ {
+  "chunk_id": "2507.09694",
+  "question_short": "custom Gaussian process kernels for periodic forecasting"
+ },
+ {
+  "chunk_id": "2507.09822",
+  "question_short": "planning that actively probes other drivers under uncertain predictions"
+ },
+ {
+  "chunk_id": "2507.14456",
+  "question_short": "routing between specialist models for robust driving planning"
+ },
+ {
+  "chunk_id": "2507.19686",
+  "question_short": "lightweight intrusion detection for in-vehicle CAN messages"
+ },
+ {
+  "chunk_id": "2508.00884",
+  "question_short": "combining global and local patterns for robust traffic flow forecasting"
+ },
+ {
+  "chunk_id": "2508.01057",
+  "question_short": "small vision-language planner using roadside warnings on embedded hardware"
+ },
+ {
+  "chunk_id": "2508.01778",
+  "question_short": "combining raster and vector maps for driving trajectory prediction"
+ },
+ {
+  "chunk_id": "2508.09227",
+  "question_short": "predicting bus trajectories from GPS data only"
+ },
+ {
+  "chunk_id": "2508.09233",
+  "question_short": "real-world tests of commercial driver assistance lane changing safety"
+ },
+ {
+  "chunk_id": "2509.09349",
+  "question_short": "spotting distracted or impaired drivers from outside cameras"
+ },
+ {
+  "chunk_id": "2509.26636",
+  "question_short": "video question answering benchmark for accident understanding"
+ },
+ {
+  "chunk_id": "2510.03300",
+  "question_short": "adaptive cruise control research gaps and survey"
+ },
+ {
+  "chunk_id": "2510.15365",
+  "question_short": "open-source simulator linking drone and ground views of traffic"
+ },
+ {
+  "chunk_id": "2510.23668",
+  "question_short": "hybrid decomposition forecasting model for intersection traffic flow"
+ },
+ {
+  "chunk_id": "2511.04155",
+  "question_short": "generating aircraft landing trajectories for airports with little data"
+ },
+ {
+  "chunk_id": "2511.05886",
+  "question_short": "fairness in coordinating autonomous vehicles at intersections"
+ },
+ {
+  "chunk_id": "2511.08888",
+  "question_short": "lightweight transformer alternative for road network traffic prediction"
+ },
+ {
+  "chunk_id": "2511.10434",
+  "question_short": "federated graph learning for traffic forecasting across data owners"
+ },
+ {
+  "chunk_id": "2512.01497",
+  "question_short": "finding critical nodes in networks with uncertain edges"
+ },
+ {
+  "chunk_id": "2512.14749",
+  "question_short": "ranking important flight routes using graph Laplacian centrality"
+ },
+ {
+  "chunk_id": "PMC10004168",
+  "question_short": "should insomnia be treated separately from depression and anxiety"
+ },
+ {
+  "chunk_id": "PMC10019971",
+  "question_short": "prevalence and predictors of pain in elderly people"
+ },
+ {
+  "chunk_id": "PMC10041010",
+  "question_short": "pandemic distress and insomnia in juvenile lupus families"
+ },
+ {
+  "chunk_id": "PMC10046559",
+  "question_short": "mice lacking brain noradrenaline behavior and gene expression"
+ },
+ {
+  "chunk_id": "PMC10073415",
+  "question_short": "is dietary vitamin K linked to depression in adults"
+ },
+ {
+  "chunk_id": "PMC10081333",
+  "question_short": "fruit fly models of neurodevelopmental chromatin disorders and sleep"
+ },
+ {
+  "chunk_id": "PMC10097717",
+  "question_short": "irregular sleep schedule between workdays and weekends and kidney disease"
+ },
+ {
+  "chunk_id": "PMC10146008",
+  "question_short": "measuring blood pressure from pulse signal without cuff or calibration"
+ },
+ {
+  "chunk_id": "PMC10151587",
+  "question_short": "daily rhythm of motivation for activity versus rest"
+ },
+ {
+  "chunk_id": "PMC10182451",
+  "question_short": "app-based self-management program for inflammatory bowel disease fatigue and stress"
+ },
+ {
+  "chunk_id": "PMC10200120",
+  "question_short": "high carbon dioxide and memory problems in sleep apnea patients"
+ },
+ {
+  "chunk_id": "PMC10356778",
+  "question_short": "predicting prenatal alcohol disorder in hyperactive children using machine learning"
+ },
+ {
+  "chunk_id": "PMC10378969",
+  "question_short": "high blood pressure prevalence and control in older community residents"
+ },
+ {
+  "chunk_id": "PMC10474275",
+  "question_short": "glucocerebrosidase gene variants in Parkinson's disease patients"
+ },
+ {
+  "chunk_id": "PMC10476631",
+  "question_short": "does social media harm teenagers' mental health"
+ },
+ {
+  "chunk_id": "PMC10558350",
+  "question_short": "students' exercise, sleep and mood after lockdown one year later"
+ },
+ {
+  "chunk_id": "PMC10622959",
+  "question_short": "how long should video EEG monitoring last to diagnose epilepsy"
+ },
+ {
+  "chunk_id": "PMC10659686",
+  "question_short": "sleep quality and anxiety in patients with blood disorders"
+ },
+ {
+  "chunk_id": "PMC10690674",
+  "question_short": "burden of a severe childhood epilepsy on families and costs"
+ },
+ {
+  "chunk_id": "PMC10727629",
+  "question_short": "what factors make adults feel physically and mentally tired"
+ },
+ {
+  "chunk_id": "PMC10790447",
+  "question_short": "aches and eye problems among professional video game players"
+ },
+ {
+  "chunk_id": "PMC10852126",
+  "question_short": "teeth grinding and bite problems risk factors"
+ },
+ {
+  "chunk_id": "PMC10879299",
+  "question_short": "do friends' online posts in youth predict later physical health"
+ },
+ {
+  "chunk_id": "PMC10918519",
+  "question_short": "eating window and tiredness in bowel cancer survivors"
+ },
+ {
+  "chunk_id": "PMC10928689",
+  "question_short": "sleep apnea risk and dementia among elderly adults"
+ },
+ {
+  "chunk_id": "PMC10993547",
+  "question_short": "insomnia and depression after broken pelvis surgery"
+ },
+ {
+  "chunk_id": "PMC11081316",
+  "question_short": "altered taste and malnutrition in chemotherapy patients"
+ },
+ {
+  "chunk_id": "PMC11108681",
+  "question_short": "who gets malaria in rural clinic outpatients and why"
+ },
+ {
+  "chunk_id": "PMC11143022",
+  "question_short": "autistic traits and adjustment when moving to high school"
+ },
+ {
+  "chunk_id": "PMC11168764",
+  "question_short": "long sleepers with parental dementia show more brain inflammation"
+ },
+ {
+  "chunk_id": "PMC11249210",
+  "question_short": "sleep hours and muscle quality gender differences"
+ },
+ {
+  "chunk_id": "PMC11260665",
+  "question_short": "does farming work help older people control high blood pressure"
+ },
+ {
+  "chunk_id": "PMC11341374",
+  "question_short": "software for removing artifacts from overnight high-density EEG"
+ },
+ {
+  "chunk_id": "PMC11353641",
+  "question_short": "nasal surgery outcomes in patients with breathing problems during sleep"
+ },
+ {
+  "chunk_id": "PMC11356566",
+  "question_short": "sleep quality and mood months after COVID infection"
+ },
+ {
+  "chunk_id": "PMC11357382",
+  "question_short": "cannabinol supplement versus melatonin for better sleep trial"
+ },
+ {
+  "chunk_id": "PMC11362884",
+  "question_short": "herbal treatment for ringing in the ears and sleep"
+ },
+ {
+  "chunk_id": "PMC11370502",
+  "question_short": "sleep profiles of elderly men and long term dementia risk"
+ },
+ {
+  "chunk_id": "PMC11394888",
+  "question_short": "does going hungry and stress cause tiredness in elderly"
+ },
+ {
+  "chunk_id": "PMC11444204",
+  "question_short": "anti-inflammatory diet effects on weight and sleep in obesity"
+ },
+ {
+  "chunk_id": "PMC11459859",
+  "question_short": "what is it like to live with narcolepsy"
+ },
+ {
+  "chunk_id": "PMC11520577",
+  "question_short": "non-opioid care for newborns withdrawing from maternal drug use"
+ },
+ {
+  "chunk_id": "PMC11523061",
+  "question_short": "different sleep patterns among hospital staff and mental distress"
+ },
+ {
+  "chunk_id": "PMC11572078",
+  "question_short": "T cell biomarkers predicting neurodegeneration in dream enactment sleep disorder"
+ },
+ {
+  "chunk_id": "PMC11588257",
+  "question_short": "ear nerve stimulation for chronic insomnia review protocol"
+ },
+ {
+  "chunk_id": "PMC11589494",
+  "question_short": "traditional herbal tonic trial to improve elderly wellbeing"
+ },
+ {
+  "chunk_id": "PMC11620032",
+  "question_short": "personality, body constitution and sleep in nursing students"
+ },
+ {
+  "chunk_id": "PMC11629444",
+  "question_short": "restoring age-related loss of norepinephrine release in rat brain"
+ },
+ {
+  "chunk_id": "PMC11645309",
+  "question_short": "sleep apnea and thinking ability in severe lung disease patients"
+ },
+ {
+  "chunk_id": "PMC11646383",
+  "question_short": "how doctors recognize and treat behavioral symptoms of dementia"
+ }
+]

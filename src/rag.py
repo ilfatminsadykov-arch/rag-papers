@@ -3,7 +3,7 @@
 Шаги те же, что в ask.py и 6_evaluate.py:
   1. гибридный поиск (BM25 + e5/ChromaDB, взвешенный RRF) -> 100 кандидатов;
   2. реранкер в ONNX Runtime переставляет первые depth кандидатов;
-  3. LLM (Ollama) пишет ответ по лучшим статьям со ссылками [n].
+  3. LLM пишет ответ по лучшим статьям со ссылками [n]: своя Qwen (Ollama) или GPT (OpenAI API).
 Плюс фильтры по году и источнику (теме): применяются ДО поиска, к обоим поисковикам.
 Без фильтров результат совпадает с оценённым на test (nDCG@10 = 0,847 для ONNX INT8).
 """
@@ -16,7 +16,8 @@ import numpy as np
 import pandas as pd
 import requests
 
-from llm import DEFAULT_LLM, OLLAMA_URL, cited_numbers, generate, is_refusal
+from llm import (DEFAULT_LLM, OLLAMA_URL, OPENAI_MODEL, LLMError, cited_numbers, generate, generate_openai,
+                 is_refusal, openai_ready)
 from reranker import ONNX_INT8_PATH, ONNX_OPT_PATH, OnnxReranker
 from search import E5_MODEL, K_CANDIDATES, Retriever, fuse_rrf, load_hybrid_config, tokenize
 
@@ -88,7 +89,8 @@ class RAGPipeline:
 
     # ---------- служебное ----------
     def info(self):
-        return {**self.model_info, "llm_model": self.llm_model, "llm_available": llm_available(self.llm_model)}
+        return {**self.model_info, "llm_model": self.llm_model, "llm_available": llm_available(self.llm_model),
+                "openai_model": OPENAI_MODEL, "openai_available": openai_ready()}
 
     def _mask(self, year_from, year_to, source):
         m = np.ones(len(self.years), dtype=bool)
@@ -154,17 +156,21 @@ class RAGPipeline:
                                             "rerank_ms": round(t_rerank * 1000, 1)}}
 
     # ---------- шаг 3: ответ LLM ----------
-    def ask(self, query, top_k=4, year_from=None, year_to=None, source="all"):
+    def ask(self, query, top_k=4, year_from=None, year_to=None, source="all", llm="qwen"):
+        model = OPENAI_MODEL if llm == "openai" else self.llm_model
         res = self.search(query, top_k, year_from, year_to, source)
         res.update({"answer": None, "cited": [], "invalid_citations": [], "refusal": False,
-                    "llm_model": self.llm_model, "llm_error": None})
+                    "llm": llm, "llm_model": model, "llm_error": None, "cost_usd": None})
         res["timings"]["llm_s"] = None
         if not res["sources"]:
             res["llm_error"] = "Под выбранные фильтры не подходит ни одна статья."
             return res
         texts = [self.r.text[s["chunk_id"]] for s in res["sources"]]
         try:
-            answer, stats = generate(query, texts, self.llm_model)
+            answer, stats = (generate_openai if llm == "openai" else generate)(query, texts, model)
+        except LLMError as e:
+            res["llm_error"] = f"{e} Показаны только найденные статьи."
+            return res
         except requests.exceptions.ConnectionError:
             res["llm_error"] = "LLM недоступна: Ollama не запущена. Показаны только найденные статьи."
             return res
@@ -178,6 +184,6 @@ class RAGPipeline:
         cited = sorted(cited_numbers(answer))
         res.update({"answer": answer, "cited": cited,
                     "invalid_citations": [n for n in cited if not 1 <= n <= len(res["sources"])],
-                    "refusal": is_refusal(answer)})
+                    "refusal": is_refusal(answer), "cost_usd": stats.get("cost_usd")})
         res["timings"]["llm_s"] = round(stats["llm_s"], 1)
         return res

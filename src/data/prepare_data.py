@@ -1,4 +1,14 @@
-"""Подготовка данных: статьи → фрагменты → разбиение на train / val / test."""
+"""Подготовка данных: статьи → фрагменты → разбиение на train / val / test.
+
+Вход:  data/papers_arxiv.csv, data/papers_pubmed.csv   (скачаны fetch_arxiv.py и fetch_pubmed.py)
+Выход: data/chunks.csv  — фрагменты «название. аннотация», одна статья = один фрагмент
+       data/splits.csv  — какая статья в какой выборке
+
+Разбиение ПО СТАТЬЯМ (одна статья не может попасть в две выборки — нет утечки), поровну по
+источникам: на каждый источник 150 test + 150 val, остальные train. Итого 300 / 300 / 2400.
+
+Запуск (из корня проекта): py src\\data\\prepare_data.py
+"""
 import csv
 import os
 from pathlib import Path

@@ -1,0 +1,402 @@
+[
+ {
+  "chunk_id": "PMC9413015",
+  "question_short": "Wrist accelerometer sampling rate for tracking activity and sleep"
+ },
+ {
+  "chunk_id": "PMC9414854",
+  "question_short": "Whole-body light therapy, sleep and recovery in soccer players"
+ },
+ {
+  "chunk_id": "PMC9425810",
+  "question_short": "What helps women change health habits before pregnancy?"
+ },
+ {
+  "chunk_id": "PMC9430001",
+  "question_short": "Bright light treatment for people on rotating night shifts"
+ },
+ {
+  "chunk_id": "PMC9437159",
+  "question_short": "Does sleep apnea predict death in Marfan patients?"
+ },
+ {
+  "chunk_id": "PMC9438082",
+  "question_short": "Needle therapy or massage for advanced cancer pain trial"
+ },
+ {
+  "chunk_id": "PMC9449505",
+  "question_short": "Multiple chronic diseases and healthy lifestyle in city adults"
+ },
+ {
+  "chunk_id": "PMC9464837",
+  "question_short": "Poor sleep in college students and internet addiction or anxiety"
+ },
+ {
+  "chunk_id": "PMC9478534",
+  "question_short": "Jaw bone changes on X-ray in teeth grinders"
+ },
+ {
+  "chunk_id": "PMC9479439",
+  "question_short": "Behavior problems in children who snore or have apnea"
+ },
+ {
+  "chunk_id": "PMC9479708",
+  "question_short": "Anxiety, depression and sleep in hospitalized COVID patients"
+ },
+ {
+  "chunk_id": "PMC9480744",
+  "question_short": "Lockdown effects on mental health in rural villages"
+ },
+ {
+  "chunk_id": "PMC9489633",
+  "question_short": "Evening screen light in pregnancy, blood sugar and baby weight"
+ },
+ {
+  "chunk_id": "PMC9497702",
+  "question_short": "Deep learning spots leg jerks in sleep from heartbeat"
+ },
+ {
+  "chunk_id": "PMC9507576",
+  "question_short": "Custom mouth device for treating sleep apnea: pilot results"
+ },
+ {
+  "chunk_id": "PMC9513763",
+  "question_short": "CPAP effects on sleep brain waves in diabetic apnea patients"
+ },
+ {
+  "chunk_id": "PMC9517076",
+  "question_short": "Does saffron help people with insomnia?"
+ },
+ {
+  "chunk_id": "PMC9517801",
+  "question_short": "Personality traits and healthy habits during the pandemic in students"
+ },
+ {
+  "chunk_id": "PMC9521356",
+  "question_short": "Risk factors for premature birth: mothers' diet and rest"
+ },
+ {
+  "chunk_id": "PMC9525409",
+  "question_short": "Clusters of unhealthy habits and early death risk in adults"
+ },
+ {
+  "chunk_id": "PMC9531780",
+  "question_short": "Prion disease mouse brain cell types and affected signaling"
+ },
+ {
+  "chunk_id": "PMC9534757",
+  "question_short": "Rare channel gene mutations causing developmental delay and sleep apnea"
+ },
+ {
+  "chunk_id": "PMC9549381",
+  "question_short": "Tai chi or yoga for non-motor Parkinson's symptoms"
+ },
+ {
+  "chunk_id": "PMC9553267",
+  "question_short": "Lesser-known symptoms of sleep apnea beyond daytime sleepiness"
+ },
+ {
+  "chunk_id": "PMC9557847",
+  "question_short": "Is children's sleep length linked to body fat?"
+ },
+ {
+  "chunk_id": "PMC9559413",
+  "question_short": "Potato and banana fiber blend: gut symptoms and microbiome"
+ },
+ {
+  "chunk_id": "PMC9571539",
+  "question_short": "Melatonin supplements: benefits beyond sleep, and safety concerns"
+ },
+ {
+  "chunk_id": "PMC9573680",
+  "question_short": "Does slow flumazenil drip worsen anxiety in tranquilizer withdrawal?"
+ },
+ {
+  "chunk_id": "PMC9585220",
+  "question_short": "Add-on seizure medicine for children with sleep-related epilepsy"
+ },
+ {
+  "chunk_id": "PMC9588025",
+  "question_short": "Imaging deep neurons in large animals' brains with new microscopy"
+ },
+ {
+  "chunk_id": "PMC9605178",
+  "question_short": "Low vitamin D when COPD and sleep apnea coexist"
+ },
+ {
+  "chunk_id": "PMC9605212",
+  "question_short": "Ultrasound of body fat and AI to predict apnea"
+ },
+ {
+  "chunk_id": "PMC9609939",
+  "question_short": "Heart complications of sleep apnea in critically ill patients"
+ },
+ {
+  "chunk_id": "PMC9613922",
+  "question_short": "Boys versus girls: healthy and unhealthy obesity in Chinese youth"
+ },
+ {
+  "chunk_id": "PMC9618751",
+  "question_short": "Designing a patient management portal for sleep clinic specialists"
+ },
+ {
+  "chunk_id": "PMC9618948",
+  "question_short": "Is trauma stress linked to poor sleep in elderly adults?"
+ },
+ {
+  "chunk_id": "PMC9638731",
+  "question_short": "New EEG pattern as a marker of seizure risk"
+ },
+ {
+  "chunk_id": "PMC9639319",
+  "question_short": "Does sleep apnea impair good cholesterol function?"
+ },
+ {
+  "chunk_id": "PMC9653046",
+  "question_short": "Does social support lower heart failure deaths via anxiety?"
+ },
+ {
+  "chunk_id": "PMC9655114",
+  "question_short": "Phone app with AI diet advice for weight loss"
+ },
+ {
+  "chunk_id": "PMC9656353",
+  "question_short": "Screen use and sleep quality when working from home"
+ },
+ {
+  "chunk_id": "PMC9657412",
+  "question_short": "Jaw bony growth predicts success of anti-snoring mouth device"
+ },
+ {
+  "chunk_id": "PMC9657472",
+  "question_short": "Comparing peppermint and antispasmodic pills for stomach cramps"
+ },
+ {
+  "chunk_id": "PMC9658124",
+  "question_short": "Do university students with back or neck pain sleep worse?"
+ },
+ {
+  "chunk_id": "PMC9667037",
+  "question_short": "Gut microbes' amino acids in Parkinson's"
+ },
+ {
+  "chunk_id": "PMC9668203",
+  "question_short": "Sleep apnea during pregnancy: diagnosis and treatment overview"
+ },
+ {
+  "chunk_id": "PMC9671778",
+  "question_short": "Long sleep and later depressive symptoms in older rural adults"
+ },
+ {
+  "chunk_id": "PMC9673914",
+  "question_short": "Does sleeping longer relate to telomeres in centenarians?"
+ },
+ {
+  "chunk_id": "PMC9683534",
+  "question_short": "Cognitive complaints after breast cancer and lifestyle factors"
+ },
+ {
+  "chunk_id": "PMC9686728",
+  "question_short": "Wild lettuce seed extracts for anxiety and seizures in mice"
+ },
+ {
+  "chunk_id": "PMC9690080",
+  "question_short": "Soldiers' sleep and workload versus mood in field training"
+ },
+ {
+  "chunk_id": "PMC9690622",
+  "question_short": "Why are long-haul truckers so fatigued? Shiftwork and sleep"
+ },
+ {
+  "chunk_id": "PMC9697441",
+  "question_short": "Deep sleep brain wave changes after CPAP in apnea patients"
+ },
+ {
+  "chunk_id": "PMC9700701",
+  "question_short": "Sleep length and belly fat differences by sex"
+ },
+ {
+  "chunk_id": "PMC9714392",
+  "question_short": "Pandemic mental health of health workers in Africa"
+ },
+ {
+  "chunk_id": "PMC9716381",
+  "question_short": "Can an anesthetic drip prevent insomnia after laparoscopic surgery?"
+ },
+ {
+  "chunk_id": "PMC9719140",
+  "question_short": "Sleep spindle deficits in psychosis and bipolar illness"
+ },
+ {
+  "chunk_id": "PMC9724286",
+  "question_short": "Is post-COVID brain fog like chronic fatigue illness?"
+ },
+ {
+  "chunk_id": "PMC9744509",
+  "question_short": "Nest building and sleep in an Alzheimer's mouse model"
+ },
+ {
+  "chunk_id": "PMC9759004",
+  "question_short": "Is the Epworth sleepiness questionnaire reliable?"
+ },
+ {
+  "chunk_id": "PMC9762367",
+  "question_short": "Does smoking more cigarettes worsen sleep in young men?"
+ },
+ {
+  "chunk_id": "PMC9770061",
+  "question_short": "Screens, sleepiness and grades in remote-learning medical students"
+ },
+ {
+  "chunk_id": "PMC9775449",
+  "question_short": "What do people google about insomnia, light and circadian rhythm?"
+ },
+ {
+  "chunk_id": "PMC9776797",
+  "question_short": "Do eye pressure disease patients develop sleep apnea more often?"
+ },
+ {
+  "chunk_id": "PMC9777636",
+  "question_short": "Sleep and distress in women caring for relatives with dementia"
+ },
+ {
+  "chunk_id": "PMC9779407",
+  "question_short": "Daily movement and sleep habits versus teen internet addiction"
+ },
+ {
+  "chunk_id": "PMC9781820",
+  "question_short": "Gut bacteria role in asthma, COPD and sleep apnea"
+ },
+ {
+  "chunk_id": "PMC9781994",
+  "question_short": "Short quality of life index for people with HIV"
+ },
+ {
+  "chunk_id": "PMC9784268",
+  "question_short": "Pelvic floor pressure testing in hypermobile joint disorders"
+ },
+ {
+  "chunk_id": "PMC9786543",
+  "question_short": "Can a short nap improve mood during stress?"
+ },
+ {
+  "chunk_id": "PMC9794732",
+  "question_short": "Does thinking about happy thoughts before bed shape dreams?"
+ },
+ {
+  "chunk_id": "PMC9803448",
+  "question_short": "What predicts poor sleep with a weak heart?"
+ },
+ {
+  "chunk_id": "PMC9825369",
+  "question_short": "Network analysis of fast brain signals predicts epilepsy surgery outcome"
+ },
+ {
+  "chunk_id": "PMC9826959",
+  "question_short": "Sleep apnea, coronary disease and sudden cardiac arrest risk"
+ },
+ {
+  "chunk_id": "PMC9828570",
+  "question_short": "Does mindfulness ease fatigue and anxiety for female cancer patients?"
+ },
+ {
+  "chunk_id": "PMC9833111",
+  "question_short": "Normative scores for a standard set of lumbar pain measures"
+ },
+ {
+  "chunk_id": "PMC9833495",
+  "question_short": "Wrist sensor tracking stress and leftover symptoms after depression recovery"
+ },
+ {
+  "chunk_id": "PMC9841660",
+  "question_short": "Meal timing and sleep length versus breakfast quality"
+ },
+ {
+  "chunk_id": "PMC9844104",
+  "question_short": "Is blood magnesium linked to body fat and metabolic syndrome?"
+ },
+ {
+  "chunk_id": "PMC9844839",
+  "question_short": "Why did fewer surgery patients join studies in the pandemic?"
+ },
+ {
+  "chunk_id": "PMC9851770",
+  "question_short": "Daily activity rhythm and anxiety in chronic migraine"
+ },
+ {
+  "chunk_id": "PMC9861182",
+  "question_short": "Anxiety and depression among expectant mothers in the pandemic"
+ },
+ {
+  "chunk_id": "PMC9862846",
+  "question_short": "Sex differences in frailty factors among elderly people living alone"
+ },
+ {
+  "chunk_id": "PMC9869278",
+  "question_short": "Sugary drinks, sleep and obesity with diabetes in community adults"
+ },
+ {
+  "chunk_id": "PMC9872110",
+  "question_short": "Sleep endoscopy to predict throat surgery success for apnea"
+ },
+ {
+  "chunk_id": "PMC9873190",
+  "question_short": "Gene activity cycles in human frontal brain lost in schizophrenia"
+ },
+ {
+  "chunk_id": "PMC9875133",
+  "question_short": "How did lockdown affect athletes' training, anxiety and sleep?"
+ },
+ {
+  "chunk_id": "PMC9884073",
+  "question_short": "Do tax loss rules protect stock prices in recessions?"
+ },
+ {
+  "chunk_id": "PMC9887123",
+  "question_short": "Why might women's mood suffer more at high altitude?"
+ },
+ {
+  "chunk_id": "PMC9894344",
+  "question_short": "Quality of life questionnaire for liver bile duct disease patients"
+ },
+ {
+  "chunk_id": "PMC9902610",
+  "question_short": "Clinical features of antibody-related autoimmune brain disease in children"
+ },
+ {
+  "chunk_id": "PMC9907570",
+  "question_short": "Child mental health and screen time during strict city lockdown"
+ },
+ {
+  "chunk_id": "PMC9918154",
+  "question_short": "Do teeth grinding and sleep apnea occur together?"
+ },
+ {
+  "chunk_id": "PMC9918766",
+  "question_short": "Healthy movement and sleep guidelines for preschoolers in Asia"
+ },
+ {
+  "chunk_id": "PMC9919450",
+  "question_short": "Does a big breakfast lower metabolic syndrome risk?"
+ },
+ {
+  "chunk_id": "PMC9923229",
+  "question_short": "Modeling stress, fear, sleep and immune responses to trauma"
+ },
+ {
+  "chunk_id": "PMC9953765",
+  "question_short": "Printed graphene humidity sensor for breathing monitoring face masks"
+ },
+ {
+  "chunk_id": "PMC9954102",
+  "question_short": "Tryptophan pathway as a drug target in Alzheimer's"
+ },
+ {
+  "chunk_id": "PMC9978382",
+  "question_short": "Night shift work and later dementia risk"
+ },
+ {
+  "chunk_id": "PMC9995776",
+  "question_short": "Body clock delays in people with high psychosis risk exposure"
+ }
+]

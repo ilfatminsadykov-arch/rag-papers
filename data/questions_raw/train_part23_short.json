@@ -1,0 +1,402 @@
+[
+ {
+  "chunk_id": "PMC8871849",
+  "question_short": "Does well-being in medical trainees affect inflammation genes?"
+ },
+ {
+  "chunk_id": "PMC8877853",
+  "question_short": "Does a runny nose make people quit CPAP therapy?"
+ },
+ {
+  "chunk_id": "PMC8881417",
+  "question_short": "Do short nights in toddlers raise inflammation markers later?"
+ },
+ {
+  "chunk_id": "PMC8881479",
+  "question_short": "Deep learning to measure wakefulness and awareness from brain recordings"
+ },
+ {
+  "chunk_id": "PMC8888521",
+  "question_short": "Body clock misalignment and brain reward response in young drinkers"
+ },
+ {
+  "chunk_id": "PMC8889970",
+  "question_short": "Does too little sleep go with high cholesterol in adults?"
+ },
+ {
+  "chunk_id": "PMC8889976",
+  "question_short": "Teen sleep when schools closed during the pandemic"
+ },
+ {
+  "chunk_id": "PMC8889986",
+  "question_short": "Sleep, mood and nightmares during early lockdown survey"
+ },
+ {
+  "chunk_id": "PMC8890949",
+  "question_short": "Does sleep mediate memory decline and depression in older adults?"
+ },
+ {
+  "chunk_id": "PMC8896625",
+  "question_short": "How does the sleeping brain react to strangers' voices?"
+ },
+ {
+  "chunk_id": "PMC8900342",
+  "question_short": "Cardiovascular risk marker in women diagnosed with borderline personality"
+ },
+ {
+  "chunk_id": "PMC8914215",
+  "question_short": "Mental health of minority families after pandemic school closure"
+ },
+ {
+  "chunk_id": "PMC8917439",
+  "question_short": "Which health apps do primary care staff accept for patients?"
+ },
+ {
+  "chunk_id": "PMC8918705",
+  "question_short": "Clinical guidelines for sedation, delirium and sleep in intensive care"
+ },
+ {
+  "chunk_id": "PMC8947652",
+  "question_short": "Pre-bedtime racing thoughts, noise and misjudging your own sleep"
+ },
+ {
+  "chunk_id": "PMC8960848",
+  "question_short": "Brain inflammation in an animal model of tic disorder"
+ },
+ {
+  "chunk_id": "PMC8967168",
+  "question_short": "How common is restless legs among hospitalized psychiatric patients?"
+ },
+ {
+  "chunk_id": "PMC8979666",
+  "question_short": "Can a sleep apnea questionnaire predict death after discharge?"
+ },
+ {
+  "chunk_id": "PMC8997021",
+  "question_short": "Sleep problems in men treated for prostate cancer: review"
+ },
+ {
+  "chunk_id": "PMC8997605",
+  "question_short": "Breathing exercises by physiotherapists after breast cancer treatment"
+ },
+ {
+  "chunk_id": "PMC9005526",
+  "question_short": "Risk calculator for sudden infant death prevention advice"
+ },
+ {
+  "chunk_id": "PMC9009293",
+  "question_short": "Chronic sleep loss, mouth bacteria and inflammation in rats"
+ },
+ {
+  "chunk_id": "PMC9011365",
+  "question_short": "Older men's sleep and mood across pandemic waves"
+ },
+ {
+  "chunk_id": "PMC9015051",
+  "question_short": "Does poor sleep worsen social skills in autistic kids?"
+ },
+ {
+  "chunk_id": "PMC9025392",
+  "question_short": "Magnetic brain stimulation for resistant depression, tracked with wearable device"
+ },
+ {
+  "chunk_id": "PMC9029643",
+  "question_short": "Why does online CBT for insomnia work in young adults?"
+ },
+ {
+  "chunk_id": "PMC9029703",
+  "question_short": "Long COVID symptoms, causes, and thyroid involvement"
+ },
+ {
+  "chunk_id": "PMC9036312",
+  "question_short": "Mice sleep response to short repeated light and dark periods"
+ },
+ {
+  "chunk_id": "PMC9056218",
+  "question_short": "Plant seed extract sedative and anti-diarrhea effects in mice"
+ },
+ {
+  "chunk_id": "PMC9060254",
+  "question_short": "Disturbed sleep as pups and prefrontal synapse changes in rodents"
+ },
+ {
+  "chunk_id": "PMC9067186",
+  "question_short": "How do age, sex and chronic illness affect COVID severity?"
+ },
+ {
+  "chunk_id": "PMC9069776",
+  "question_short": "Wearable tracker data in young women on breast cancer chemotherapy"
+ },
+ {
+  "chunk_id": "PMC9075042",
+  "question_short": "Migraine and coronary vessel problems in women with angina"
+ },
+ {
+  "chunk_id": "PMC9078788",
+  "question_short": "Poor sleep plus mood problems in lung disease flare patients"
+ },
+ {
+  "chunk_id": "PMC9083440",
+  "question_short": "Why is being awake at night linked to risky behavior?"
+ },
+ {
+  "chunk_id": "PMC9084275",
+  "question_short": "Does eating Mediterranean style ease menopause symptoms in overweight women?"
+ },
+ {
+  "chunk_id": "PMC9090869",
+  "question_short": "Objective sleep patterns by age, sex and ethnicity nationwide"
+ },
+ {
+  "chunk_id": "PMC9096588",
+  "question_short": "Do bad childhood experiences predict chronic pain at midlife?"
+ },
+ {
+  "chunk_id": "PMC9102162",
+  "question_short": "Does a supplement blend of magnesium and herbs reduce stress?"
+ },
+ {
+  "chunk_id": "PMC9102791",
+  "question_short": "Bedtime timing and kidney disease risk in a population survey"
+ },
+ {
+  "chunk_id": "PMC9103574",
+  "question_short": "Which brain peptides promote or suppress sleep and waking?"
+ },
+ {
+  "chunk_id": "PMC9105751",
+  "question_short": "Were mindful people less affected by lockdown and more compliant?"
+ },
+ {
+  "chunk_id": "PMC9114952",
+  "question_short": "Seizure timing and body clock in right versus left epilepsy"
+ },
+ {
+  "chunk_id": "PMC9116038",
+  "question_short": "Sleep problems after heart valve surgery for infection"
+ },
+ {
+  "chunk_id": "PMC9121922",
+  "question_short": "Why are medical students burned out? Income and sleep"
+ },
+ {
+  "chunk_id": "PMC9130120",
+  "question_short": "Does an activity bracelet change how retirees move and sleep?"
+ },
+ {
+  "chunk_id": "PMC9133887",
+  "question_short": "DASH diet effects on sleep and mood in diabetic women"
+ },
+ {
+  "chunk_id": "PMC9135809",
+  "question_short": "Pressurized oxygen therapy for radiation damage after pelvic cancer treatment"
+ },
+ {
+  "chunk_id": "PMC9135984",
+  "question_short": "Self-kindness training to get prediabetic people exercising: pilot study"
+ },
+ {
+  "chunk_id": "PMC9148601",
+  "question_short": "Anxiety, depression and sleep versus daily life quality in lupus"
+ },
+ {
+  "chunk_id": "PMC9159162",
+  "question_short": "Does short sleep make asthma worse or more likely?"
+ },
+ {
+  "chunk_id": "PMC9161526",
+  "question_short": "Illness beliefs and heart risk factors after heart attack stenting"
+ },
+ {
+  "chunk_id": "PMC9165403",
+  "question_short": "Why do spinal cord injuries cause thinking and memory problems?"
+ },
+ {
+  "chunk_id": "PMC9177998",
+  "question_short": "Night owls, weekend sleep and mood problems in university students"
+ },
+ {
+  "chunk_id": "PMC9184694",
+  "question_short": "Airway size after jaw surgery for underbite"
+ },
+ {
+  "chunk_id": "PMC9185638",
+  "question_short": "Bed sensor using light to track heartbeat and breathing"
+ },
+ {
+  "chunk_id": "PMC9185775",
+  "question_short": "Drug and non-drug fixes for Parkinson's sleep problems"
+ },
+ {
+  "chunk_id": "PMC9203127",
+  "question_short": "Does a scallop supplement improve mood and focus in athletes?"
+ },
+ {
+  "chunk_id": "PMC9204295",
+  "question_short": "Gentle tai chi for older women with arthritic knees"
+ },
+ {
+  "chunk_id": "PMC9205108",
+  "question_short": "Valuing cancer-specific health states with a public choice survey"
+ },
+ {
+  "chunk_id": "PMC9206707",
+  "question_short": "Nasal sedatives for very fearful children at the dentist"
+ },
+ {
+  "chunk_id": "PMC9208245",
+  "question_short": "Scent cue during sleep to help remember a school lesson"
+ },
+ {
+  "chunk_id": "PMC9219323",
+  "question_short": "What factors cause poor sleep in competitive athletes?"
+ },
+ {
+  "chunk_id": "PMC9219330",
+  "question_short": "Immigrant children's exercise, screen time and sleep habits"
+ },
+ {
+  "chunk_id": "PMC9221584",
+  "question_short": "Healthy habits of babies and toddlers during pandemic confinement"
+ },
+ {
+  "chunk_id": "PMC9224853",
+  "question_short": "Does sleep apnea raise the risk of male infertility?"
+ },
+ {
+  "chunk_id": "PMC9240643",
+  "question_short": "Predicting footballers' fatigue from training load using machine learning"
+ },
+ {
+  "chunk_id": "PMC9249554",
+  "question_short": "Can frequent bad dreams signal later Parkinson's?"
+ },
+ {
+  "chunk_id": "PMC9258202",
+  "question_short": "Do epigenetic marks relate to how well children sleep?"
+ },
+ {
+  "chunk_id": "PMC9262434",
+  "question_short": "Expert recommendations on snoring and apnea in adults and children"
+ },
+ {
+  "chunk_id": "PMC9266633",
+  "question_short": "Do teenagers who understand mental health have better wellbeing?"
+ },
+ {
+  "chunk_id": "PMC9275507",
+  "question_short": "Why do kidney patients on home dialysis sleep badly?"
+ },
+ {
+  "chunk_id": "PMC9275680",
+  "question_short": "Did online searches for insomnia rise during COVID, by age?"
+ },
+ {
+  "chunk_id": "PMC9276904",
+  "question_short": "Why do male and female mice respond differently to anesthesia?"
+ },
+ {
+  "chunk_id": "PMC9291325",
+  "question_short": "Research priorities for medically complex children with brain disorders"
+ },
+ {
+  "chunk_id": "PMC9305539",
+  "question_short": "When we eat: how meal timing affects metabolism"
+ },
+ {
+  "chunk_id": "PMC9309335",
+  "question_short": "What affects dentists' stress and anxiety during the pandemic?"
+ },
+ {
+  "chunk_id": "PMC9320599",
+  "question_short": "Healthy lifestyle score and slower cognitive decline in older adults"
+ },
+ {
+  "chunk_id": "PMC9341362",
+  "question_short": "Are teens with chronic muscle pain more tired than peers?"
+ },
+ {
+  "chunk_id": "PMC9356349",
+  "question_short": "Screening diabetic patients for sleep apnea risk with a questionnaire"
+ },
+ {
+  "chunk_id": "PMC9356460",
+  "question_short": "Upside-down light schedule damages the young rat heart"
+ },
+ {
+  "chunk_id": "PMC9365528",
+  "question_short": "Chronic pain after lung surgery through one cut versus several"
+ },
+ {
+  "chunk_id": "PMC9368049",
+  "question_short": "Does a brief sleep guide help online therapy patients?"
+ },
+ {
+  "chunk_id": "PMC9369852",
+  "question_short": "Nine years after weight-loss surgery in severely obese patients"
+ },
+ {
+  "chunk_id": "PMC9369967",
+  "question_short": "Why is sleep apnea undertreated in rural clinics? Provider views"
+ },
+ {
+  "chunk_id": "PMC9371161",
+  "question_short": "Automatic apnea detection from body signals using stacked machine learning"
+ },
+ {
+  "chunk_id": "PMC9372448",
+  "question_short": "Which healthy habits best predict thriving and flourishing?"
+ },
+ {
+  "chunk_id": "PMC9373569",
+  "question_short": "Do daughters of fibromyalgia mothers catastrophize pain more?"
+ },
+ {
+  "chunk_id": "PMC9376246",
+  "question_short": "Sleep troubles in kids with tics compared with other children"
+ },
+ {
+  "chunk_id": "PMC9379312",
+  "question_short": "Mood and sleep changes in polar station crews over winter"
+ },
+ {
+  "chunk_id": "PMC9380873",
+  "question_short": "Does early sleep trouble after concussion predict long-term recovery?"
+ },
+ {
+  "chunk_id": "PMC9386361",
+  "question_short": "Shared gene signatures between Alzheimer's and sleep disorders"
+ },
+ {
+  "chunk_id": "PMC9387860",
+  "question_short": "Does extra sleep or active recovery help rugby players?"
+ },
+ {
+  "chunk_id": "PMC9392605",
+  "question_short": "Mindfulness training for older first-time mothers with postnatal depression"
+ },
+ {
+  "chunk_id": "PMC9392973",
+  "question_short": "Reflux in sleep apnea patients: tear test and endoscopic imaging"
+ },
+ {
+  "chunk_id": "PMC9395509",
+  "question_short": "Nonlinear machine learning improves genetic risk prediction across ancestries"
+ },
+ {
+  "chunk_id": "PMC9396361",
+  "question_short": "Do sleep problems and depression feed each other in childhood?"
+ },
+ {
+  "chunk_id": "PMC9404949",
+  "question_short": "Why are emergency doctors sleepy in the daytime?"
+ },
+ {
+  "chunk_id": "PMC9405669",
+  "question_short": "Brain imaging changes after spinal stimulation for shingles nerve pain"
+ },
+ {
+  "chunk_id": "PMC9408272",
+  "question_short": "Bedtime and coping skills predicting recovery from low mood"
+ }
+]

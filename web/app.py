@@ -4,7 +4,9 @@
   py -m streamlit run web/app.py
 Откроется http://localhost:8501
 
-Порядок работы: сначала /search (статьи видны сразу), потом /ask (ответ LLM, на CPU около 50 с).
+Порядок работы: сначала /search (статьи видны сразу), потом /ask (ответ LLM).
+Отвечает своя Qwen (на CPU около 50 с) или GPT через OpenAI API; переключатель в строке фильтров.
+Ответы обеих моделей запоминаются, поэтому их можно сравнить, переключаясь туда и обратно.
 """
 import html
 import os
@@ -18,6 +20,7 @@ TOPICS = {"обе": "all", "транспорт (arXiv)": "arxiv", "сон (PubMe
 EXAMPLES = ["how does shift work affect sleep quality",
             "graph neural networks for traffic flow forecasting",
             "does CPAP therapy improve cognitive function"]
+WRITERS = {"qwen": "Qwen", "openai": "OpenAI", "none": "Без ответа"}   # кто пишет ответ
 SOURCE_NAME = {"arxiv": "arXiv", "pubmed": "PubMed Central"}
 
 CSS = """<style>
@@ -64,7 +67,7 @@ st.html(CSS)
 ss = st.session_state
 ss.setdefault("req", None)       # параметры последнего вопроса
 ss.setdefault("found", None)     # ответ /search
-ss.setdefault("answer", None)    # ответ /ask
+ss.setdefault("answers", {})     # ответы /ask: {"qwen": ..., "openai": ...}
 
 
 # ---------- обращение к API ----------
@@ -95,7 +98,7 @@ def call_api(endpoint, body):
 def start(query):
     """Запоминает вопрос вместе с текущими фильтрами и сбрасывает прошлый результат."""
     ss.req = {"query": query, **filters}
-    ss.found = ss.answer = None
+    ss.found, ss.answers = None, {}
 
 
 # ---------- оформление ----------
@@ -125,7 +128,7 @@ def sources_html(sources, cited):
 # ---------- шапка ----------
 h = health()
 state = ("API не запущено" if h is None else "Модели не загружены" if h.get("status") != "ok"
-         else "Работает" if h["llm_available"] else "Работает без LLM")
+         else "Работает" if h["llm_available"] or h.get("openai_available") else "Работает без LLM")
 st.html(f'<div class="topbar"><b>RAG по научным статьям</b><span>{state}</span></div>')
 
 left, right = st.columns([60, 40], gap="large")
@@ -143,11 +146,10 @@ with left:
             st.slider("Годы публикации", 2020, 2025, (2020, 2025), key="years")
         with st.popover(f"Статей: {ss.get('top_k', 4)}"):
             st.slider("Сколько статей показать", 1, 10, 4, key="top_k")
-        with st.popover("Ответ LLM: " + ("да" if ss.get("use_llm", True) else "нет")):
-            st.toggle("Писать ответ по статьям", True, key="use_llm",
-                      help="Пишет локальная Qwen3.5 4B, около 50 с на CPU. Без неё только поиск, меньше секунды.")
+        writer = st.segmented_control("Кто пишет ответ", list(WRITERS), default="qwen", key="writer",
+                                      format_func=WRITERS.get, label_visibility="collapsed") or "none"
     filters = {"source": TOPICS[ss.topic], "year_from": ss.years[0], "year_to": ss.years[1],
-               "top_k": ss.top_k, "use_llm": ss.use_llm}
+               "top_k": ss.top_k}
 
     result_box = st.container()
 
@@ -176,12 +178,11 @@ if ss.req is None:
     elif h.get("status") != "ok":
         result_box.error(f"Модели не загружены: {h.get('error')}")
     elif not h["llm_available"]:
-        result_box.warning("Ollama не запущена: статьи найдутся, но ответа LLM не будет.")
+        result_box.warning("Ollama не запущена: статьи найдутся, но Qwen не ответит.")
     st.stop()
 
 # ---------- результат ----------
 req = ss.req
-body = {k: v for k, v in req.items() if k != "use_llm"}
 query = req["query"].strip()
 title_box.html(f'<div class="question">{html.escape(query[:1].upper() + query[1:]) or "Пустой вопрос"}</div>')
 src_box = right.empty()
@@ -194,7 +195,7 @@ with result_box:
     # шаг 1: статьи
     if ss.found is None:
         with st.spinner("Ищу статьи"):
-            data, err = call_api("/search", body)
+            data, err = call_api("/search", req)
         if err:
             st.error(err)
             st.stop()
@@ -203,23 +204,27 @@ with result_box:
     if not sources:
         st.info("Под эти фильтры не подходит ни одна статья. Расширьте годы или тему.")
         st.stop()
-    src_box.html(sources_html(sources, set((ss.answer or {}).get("cited", []))))
+    answer = ss.answers.get(writer)
+    src_box.html(sources_html(sources, set((answer or {}).get("cited", []))))
 
     if re.search("[а-яё]", query.lower()):
         st.warning("Статьи на английском, и по русским вопросам поиск работает хуже: nDCG@10 0,27 против 0,85. "
                    "Лучше задать вопрос по-английски.")
 
     # шаг 2: ответ LLM
-    if req["use_llm"]:
-        if ss.answer is None:
-            with st.spinner("Пишу ответ по найденным статьям, около минуты"):
-                data, err = call_api("/ask", body)
+    if writer != "none":
+        if answer is None:
+            wait = "Qwen пишет ответ, около минуты" if writer == "qwen" else "OpenAI пишет ответ"
+            with st.spinner(wait):
+                data, err = call_api("/ask", {**req, "llm": writer})
             if err:
                 st.error(err)
                 st.stop()
-            ss.answer = data
+            answer = data
+            if not data["llm_error"]:        # ошибку не запоминаем, чтобы можно было повторить
+                ss.answers[writer] = data
             src_box.html(sources_html(sources, set(data["cited"])))
-        a = ss.answer
+        a = answer
         if a["llm_error"]:
             st.warning(a["llm_error"])
         else:
@@ -229,8 +234,10 @@ with result_box:
             elif not a["cited"] and not a["refusal"]:
                 st.warning("В ответе нет ссылок на источники. Проверьте его по статьям справа.")
 
-    t = (ss.answer or ss.found)["timings"]
+    t = (answer or ss.found)["timings"]
     line = f"Поиск {t['search_ms']:.0f} мс, реранкер {t['rerank_ms']:.0f} мс"
     if t.get("llm_s") is not None:
-        line += f", LLM {t['llm_s']:.1f} с".replace(".", ",")
-    st.html(f'<div class="foot">{line}<br>Модель: {html.escape(ss.found["model_version"])}</div>')
+        line += f", ответ {t['llm_s']:.1f} с".replace(".", ",") + f" ({html.escape(answer['llm_model'])})"
+    if answer and answer.get("cost_usd"):
+        line += f"<br>Цена ответа: {answer['cost_usd'] * 100:.3f} цента".replace(".", ",")
+    st.html(f'<div class="foot">{line}<br>Реранкер: {html.escape(ss.found["model_version"])}</div>')

@@ -22,9 +22,10 @@ MODELS_LOADED = Gauge("rag_models_loaded", "1 — модели загружен�
 
 # заранее создаём ряды с нулём, чтобы графики не были пустыми до первого запроса
 for e in ENDPOINTS:
-    REQUESTS.labels(e, "200")
+    for status in ("200", "422", "500", "503"):   # иначе первая ошибка не видна на графике
+        REQUESTS.labels(e, status)
     REQUEST_TIME.labels(e)
-for s in ("search", "rerank", "llm"):
+for s in ("search", "rerank", "llm", "llm_openai"):   # llm — своя Qwen
     STAGE_TIME.labels(s)
 for r in ("ok", "refusal", "error"):
     ANSWERS.labels(r)
@@ -48,4 +49,4 @@ def record_answer(res):
         return
     ANSWERS.labels("refusal" if res["refusal"] else "ok").inc()
     BAD_CITATIONS.inc(len(res["invalid_citations"]))
-    STAGE_TIME.labels("llm").observe(res["timings"]["llm_s"])
+    STAGE_TIME.labels("llm_openai" if res["llm"] == "openai" else "llm").observe(res["timings"]["llm_s"])

@@ -1,0 +1,2102 @@
+[
+  {
+    "question": "privacy-preserving task offloading to flying base stations",
+    "relevant": [
+      "2003.09375"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "learning bidding strategies for ad auctions under spending limits",
+    "relevant": [
+      "2004.00100"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "graph neural network road traffic prediction beyond road connectivity",
+    "relevant": [
+      "2004.10958"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "tracking cars by reading number plates with deep learning",
+    "relevant": [
+      "2005.08641"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "review of reinforcement learning when the environment keeps changing",
+    "relevant": [
+      "2005.10619"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "cutting data labeling costs for self-driving segmentation networks",
+    "relevant": [
+      "2006.00894"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "multi-agent deep Q-learning for controlling a network of traffic lights",
+    "relevant": [
+      "2007.03433"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "using news data to improve ad click prediction",
+    "relevant": [
+      "2008.02974"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "detecting suspicious ship movements with neural networks",
+    "relevant": [
+      "2008.05443"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "finding difficult test situations for automated vehicles from road recordings",
+    "relevant": [
+      "2008.11609"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "forecasting ride-hailing demand with convolutional recurrent networks",
+    "relevant": [
+      "2009.00096"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "meta-learning for adaptive traffic light control in new scenarios",
+    "relevant": [
+      "2010.00163"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "estimating social distancing from street camera feeds",
+    "relevant": [
+      "2012.07751"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "making self-driving cars obey traffic rules with prioritized constraints",
+    "relevant": [
+      "2101.05709"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "collaborative training of controllers across connected cars without sharing data",
+    "relevant": [
+      "2102.03401"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "deep learning for detecting and predicting road congestion review",
+    "relevant": [
+      "2102.09759"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "lightweight recurrent network for forecasting vehicle paths",
+    "relevant": [
+      "2102.12070"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "learning to allocate radio resources between urgent and broadband traffic",
+    "relevant": [
+      "2103.01801"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "survey of datasets and software for traffic forecasting",
+    "relevant": [
+      "2103.11824"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "drone-based detection of unusual events depending on context",
+    "relevant": [
+      "2104.06781"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "privacy-friendly learning of vehicle control at intersections without traffic lights",
+    "relevant": [
+      "2105.01889"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "cutting network overhead of collaborative model training with compressed updates",
+    "relevant": [
+      "2105.04153"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "planning safe vehicle paths with hidden pedestrians or vehicles",
+    "relevant": [
+      "2105.08169"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "learned traffic simulator where other cars respond realistically",
+    "relevant": [
+      "2105.12332"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting where pedestrians and cyclists will go near cars",
+    "relevant": [
+      "2106.12442"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "inferring traffic light state from behavior of nearby vehicles",
+    "relevant": [
+      "2108.00366"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "combining batch and stream processing for heterogeneous big data",
+    "relevant": [
+      "2108.04343"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predictive control at intersections accounting for uncertain surrounding vehicle behavior",
+    "relevant": [
+      "2109.09792"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "making open-source traffic simulators easier for testing autonomous cars",
+    "relevant": [
+      "2109.11620"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "simple queue-based state for cheaper learned signal controllers",
+    "relevant": [
+      "2112.02336"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "differential equation neural networks for spatio-temporal forecasting of road traffic",
+    "relevant": [
+      "2112.03558"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fewer false alarms in highway incident detection with weak labels",
+    "relevant": [
+      "2112.09792"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "driver-style aware lane changing decisions for automated vehicles",
+    "relevant": [
+      "2112.13646"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "self-attention reinforcement learning for signal phase selection",
+    "relevant": [
+      "2201.00006"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "distributed training platform for self-driving agents in a simulator",
+    "relevant": [
+      "2201.06835"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "redesigning bus routes with genetic algorithms and smartcard data",
+    "relevant": [
+      "2201.11616"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "improving speech recognition of pilot and controller radio calls",
+    "relevant": [
+      "2202.03725"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "clustering crash locations to find accident hotspots",
+    "relevant": [
+      "2202.05175"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "deep reinforcement learning car following using leading and trailing vehicles",
+    "relevant": [
+      "2203.04749"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "explainable prediction of commuters choosing between driving and transit",
+    "relevant": [
+      "2203.14191"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "speech recognition performance of pretrained models on pilot controller radio",
+    "relevant": [
+      "2203.16822"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "detecting dangerous situations for cyclists using phone sensors",
+    "relevant": [
+      "2204.10416"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "effect of ride-hail pickups and drop-offs on road congestion",
+    "relevant": [
+      "2206.02164"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "multilingual toxic comment classification on social video platforms",
+    "relevant": [
+      "2206.10280"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "unsupervised detection of abnormal congestion on road segments",
+    "relevant": [
+      "2206.14597"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "safe reinforcement learning for highway driving decisions",
+    "relevant": [
+      "2207.07829"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting when a traffic light turns green",
+    "relevant": [
+      "2208.11344"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "one lightweight model for predicting paths of cars and pedestrians",
+    "relevant": [
+      "2210.08057"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "how to attribute impact of overlapping A/B tests fairly",
+    "relevant": [
+      "2210.08338"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "estimating network-wide road speeds from sparse sensors",
+    "relevant": [
+      "2210.11780"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "inferring movement flows from aggregated counts without individual tracks",
+    "relevant": [
+      "2212.14527"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "collision-risk aware motion planning using learned driver behavior",
+    "relevant": [
+      "2301.06201"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "quickly estimating individual driver behavior parameters from few observations",
+    "relevant": [
+      "2301.10893"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "learning what other agents want from partial noisy observations",
+    "relevant": [
+      "2302.01999"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "probabilistic forecasting with calendar seasonality and neural networks",
+    "relevant": [
+      "2302.02597"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "attention-based graph network for short-term road traffic prediction",
+    "relevant": [
+      "2302.10428"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "transferring traffic forecasting knowledge to cities with little data",
+    "relevant": [
+      "2302.11774"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "review of occupancy grid methods for self-driving perception",
+    "relevant": [
+      "2303.01212"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "bandit algorithm for balancing load in open radio networks",
+    "relevant": [
+      "2303.14355"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "federated training with small client memory and streaming data",
+    "relevant": [
+      "2303.16340"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "training echo state networks on noisy data with Kalman filter",
+    "relevant": [
+      "2304.00198"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "merging occupancy maps from several connected vehicles",
+    "relevant": [
+      "2304.03578"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting lane centerlines and road topology from camera images",
+    "relevant": [
+      "2306.05419"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "forecasting time series when some variables have no history",
+    "relevant": [
+      "2306.09261"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "personalized ride matching recommender for carpooling",
+    "relevant": [
+      "2307.05697"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "driving planner that accounts for uncertain behavior of nearby cars",
+    "relevant": [
+      "2307.11876"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "traffic prediction for cities with little historical data",
+    "relevant": [
+      "2308.09727"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "generating dangerous pedestrian scenarios to test self-driving cars",
+    "relevant": [
+      "2309.00249"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "dataset explaining which road objects matter for driving",
+    "relevant": [
+      "2309.06597"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "automatically matching signals to lanes from vehicle movement",
+    "relevant": [
+      "2309.14793"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fixing sample selection bias in recommender pre-ranking stage",
+    "relevant": [
+      "2310.08039"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "defending road sign classifiers against physical adversarial attacks",
+    "relevant": [
+      "2311.01478"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "what drives departure time and tour choices of freight trucks",
+    "relevant": [
+      "2311.15287"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "human-like prediction of surrounding vehicle trajectories using driving behavior",
+    "relevant": [
+      "2312.06371"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "drone helping ground robot route around uncertain congestion",
+    "relevant": [
+      "2312.17340"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting arrival time of landing aircraft with images",
+    "relevant": [
+      "2401.01083"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "detecting emergent behavior in systems of many interacting agents",
+    "relevant": [
+      "2401.10300"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "training self-driving policies against aggressive and cooperative drivers",
+    "relevant": [
+      "2402.13481"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "offloading optimizer updates to smart storage for faster LLM training",
+    "relevant": [
+      "2403.06664"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "using language models to classify crash severity from reports",
+    "relevant": [
+      "2403.13547"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fair comparison of deep and classical time series predictors",
+    "relevant": [
+      "2403.20150"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "interpretable probabilistic model of how drivers follow cars",
+    "relevant": [
+      "2404.16023"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "explaining neural world models used in driver assistance",
+    "relevant": [
+      "2404.17350"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "inferring activities from travel trajectories with language models",
+    "relevant": [
+      "2405.11715"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "privacy-preserving traffic flow forecasting with distributed clients",
+    "relevant": [
+      "2405.13090"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "learning decisions from historical data when costs partly observed",
+    "relevant": [
+      "2405.16564"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "simulated multi-sensor dataset for training self-driving perception",
+    "relevant": [
+      "2405.17030"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "do connected vehicles and adaptive signals make intersections safer",
+    "relevant": [
+      "2405.19236"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "filling in missing values in traffic sensor data",
+    "relevant": [
+      "2406.03511"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "implicit neural representation for traffic data reconstruction",
+    "relevant": [
+      "2406.08743"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "machine learning prediction of how long road incidents last",
+    "relevant": [
+      "2406.18861"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "combining physics models with reinforcement learning for traffic routing",
+    "relevant": [
+      "2407.07364"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "efficient lightweight memory network for traffic forecasting",
+    "relevant": [
+      "2408.07100"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "adapting signal timing plans to new congestion patterns",
+    "relevant": [
+      "2408.07327"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "traffic state estimation using probabilistic flow models and neural networks",
+    "relevant": [
+      "2409.00644"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "language model and diffusion for multi-modal transport forecasting",
+    "relevant": [
+      "2409.05921"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "anomaly detection on vehicle CAN bus survey",
+    "relevant": [
+      "2409.07505"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "faster GPU training of graph neural networks on huge graphs",
+    "relevant": [
+      "2409.14939"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fast to train motion prediction model for embedded deployment",
+    "relevant": [
+      "2409.16154"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "taxi data for travel time prediction and real-time routing",
+    "relevant": [
+      "2410.05358"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting future vehicle paths with separate intent and state queries",
+    "relevant": [
+      "2410.05982"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "improving self-supervised learning for driving images with uncommon objects",
+    "relevant": [
+      "2410.23085"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "review of self-driving software stacks and computing hardware",
+    "relevant": [
+      "2411.10291"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "reading license plates with deep learning, does font matter",
+    "relevant": [
+      "2412.12572"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "efficient pretraining for spatiotemporal prediction models",
+    "relevant": [
+      "2412.14537"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fast differentiable car-following simulator for fitting vehicle trajectories",
+    "relevant": [
+      "2412.16750"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "real-world test data of commercial lane keeping assist systems",
+    "relevant": [
+      "2501.03287"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "forecasting sensor data with missing values using MLP mixer",
+    "relevant": [
+      "2501.10214"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "explainable prediction of risky lane changes before near-crashes",
+    "relevant": [
+      "2501.11560"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "trajectory prediction for rare crash situations with diffusion",
+    "relevant": [
+      "2501.16349"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "controlling mixed human and robot vehicle traffic at varied intersections",
+    "relevant": [
+      "2501.16728"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "separating moving objects from static background in lidar point clouds",
+    "relevant": [
+      "2501.16754"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "multi-radar dataset for place recognition in city driving",
+    "relevant": [
+      "2502.01946"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "highway merging while inferring behavior of human drivers",
+    "relevant": [
+      "2502.09918"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "simulating route choice of self-driving cars with multi-agent learning",
+    "relevant": [
+      "2502.20065"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "overview of methods for forecasting surrounding vehicle motion",
+    "relevant": [
+      "2503.03262"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "making automated driving follow traffic laws with vision language models",
+    "relevant": [
+      "2503.09024"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "route planning with guaranteed uncertainty intervals for travel times",
+    "relevant": [
+      "2503.10088"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "vehicles pooling sensor views to detect pedestrians despite weak connectivity",
+    "relevant": [
+      "2503.18192"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "vehicle planning around crowds of pedestrians",
+    "relevant": [
+      "2504.01409"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "robot path planning in multi-level warehouses avoiding congestion",
+    "relevant": [
+      "2504.01985"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "detecting potholes and road hazards for e-scooter riders",
+    "relevant": [
+      "2504.03171"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting cellular network load with transformer and convolutions",
+    "relevant": [
+      "2504.03792"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "optimal locations for pollution control units in a big city",
+    "relevant": [
+      "2505.00668"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "detecting IoT botnet attacks with imbalanced data",
+    "relevant": [
+      "2505.01437"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "roadside unit coordinating autonomous cars at unsignalized crossings",
+    "relevant": [
+      "2505.04231"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "can large language models explain causes of highway crashes",
+    "relevant": [
+      "2505.09949"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "text analysis to classify accident reports in a city",
+    "relevant": [
+      "2506.12092"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "inverse reinforcement learning for vehicle trajectory prediction that generalizes",
+    "relevant": [
+      "2506.12474"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "joint versus independent motion prediction of road users",
+    "relevant": [
+      "2507.05254"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "custom Gaussian process kernels for periodic forecasting",
+    "relevant": [
+      "2507.09694"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "planning that actively probes other drivers under uncertain predictions",
+    "relevant": [
+      "2507.09822"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "routing between specialist models for robust driving planning",
+    "relevant": [
+      "2507.14456"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "lightweight intrusion detection for in-vehicle CAN messages",
+    "relevant": [
+      "2507.19686"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "combining global and local patterns for robust traffic flow forecasting",
+    "relevant": [
+      "2508.00884"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "small vision-language planner using roadside warnings on embedded hardware",
+    "relevant": [
+      "2508.01057"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "combining raster and vector maps for driving trajectory prediction",
+    "relevant": [
+      "2508.01778"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "predicting bus trajectories from GPS data only",
+    "relevant": [
+      "2508.09227"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "real-world tests of commercial driver assistance lane changing safety",
+    "relevant": [
+      "2508.09233"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "spotting distracted or impaired drivers from outside cameras",
+    "relevant": [
+      "2509.09349"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "video question answering benchmark for accident understanding",
+    "relevant": [
+      "2509.26636"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "adaptive cruise control research gaps and survey",
+    "relevant": [
+      "2510.03300"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "open-source simulator linking drone and ground views of traffic",
+    "relevant": [
+      "2510.15365"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "hybrid decomposition forecasting model for intersection traffic flow",
+    "relevant": [
+      "2510.23668"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "generating aircraft landing trajectories for airports with little data",
+    "relevant": [
+      "2511.04155"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "fairness in coordinating autonomous vehicles at intersections",
+    "relevant": [
+      "2511.05886"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "lightweight transformer alternative for road network traffic prediction",
+    "relevant": [
+      "2511.08888"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "federated graph learning for traffic forecasting across data owners",
+    "relevant": [
+      "2511.10434"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "finding critical nodes in networks with uncertain edges",
+    "relevant": [
+      "2512.01497"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "ranking important flight routes using graph Laplacian centrality",
+    "relevant": [
+      "2512.14749"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "question": "should insomnia be treated separately from depression and anxiety",
+    "relevant": [
+      "PMC10004168"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "prevalence and predictors of pain in elderly people",
+    "relevant": [
+      "PMC10019971"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "pandemic distress and insomnia in juvenile lupus families",
+    "relevant": [
+      "PMC10041010"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "mice lacking brain noradrenaline behavior and gene expression",
+    "relevant": [
+      "PMC10046559"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "is dietary vitamin K linked to depression in adults",
+    "relevant": [
+      "PMC10073415"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "fruit fly models of neurodevelopmental chromatin disorders and sleep",
+    "relevant": [
+      "PMC10081333"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "irregular sleep schedule between workdays and weekends and kidney disease",
+    "relevant": [
+      "PMC10097717"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "measuring blood pressure from pulse signal without cuff or calibration",
+    "relevant": [
+      "PMC10146008"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "daily rhythm of motivation for activity versus rest",
+    "relevant": [
+      "PMC10151587"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "app-based self-management program for inflammatory bowel disease fatigue and stress",
+    "relevant": [
+      "PMC10182451"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "high carbon dioxide and memory problems in sleep apnea patients",
+    "relevant": [
+      "PMC10200120"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "predicting prenatal alcohol disorder in hyperactive children using machine learning",
+    "relevant": [
+      "PMC10356778"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "high blood pressure prevalence and control in older community residents",
+    "relevant": [
+      "PMC10378969"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "glucocerebrosidase gene variants in Parkinson's disease patients",
+    "relevant": [
+      "PMC10474275"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does social media harm teenagers' mental health",
+    "relevant": [
+      "PMC10476631"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "students' exercise, sleep and mood after lockdown one year later",
+    "relevant": [
+      "PMC10558350"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how long should video EEG monitoring last to diagnose epilepsy",
+    "relevant": [
+      "PMC10622959"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep quality and anxiety in patients with blood disorders",
+    "relevant": [
+      "PMC10659686"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "burden of a severe childhood epilepsy on families and costs",
+    "relevant": [
+      "PMC10690674"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "what factors make adults feel physically and mentally tired",
+    "relevant": [
+      "PMC10727629"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "aches and eye problems among professional video game players",
+    "relevant": [
+      "PMC10790447"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "teeth grinding and bite problems risk factors",
+    "relevant": [
+      "PMC10852126"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "do friends' online posts in youth predict later physical health",
+    "relevant": [
+      "PMC10879299"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "eating window and tiredness in bowel cancer survivors",
+    "relevant": [
+      "PMC10918519"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep apnea risk and dementia among elderly adults",
+    "relevant": [
+      "PMC10928689"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "insomnia and depression after broken pelvis surgery",
+    "relevant": [
+      "PMC10993547"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "altered taste and malnutrition in chemotherapy patients",
+    "relevant": [
+      "PMC11081316"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "who gets malaria in rural clinic outpatients and why",
+    "relevant": [
+      "PMC11108681"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "autistic traits and adjustment when moving to high school",
+    "relevant": [
+      "PMC11143022"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "long sleepers with parental dementia show more brain inflammation",
+    "relevant": [
+      "PMC11168764"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep hours and muscle quality gender differences",
+    "relevant": [
+      "PMC11249210"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does farming work help older people control high blood pressure",
+    "relevant": [
+      "PMC11260665"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "software for removing artifacts from overnight high-density EEG",
+    "relevant": [
+      "PMC11341374"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "nasal surgery outcomes in patients with breathing problems during sleep",
+    "relevant": [
+      "PMC11353641"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep quality and mood months after COVID infection",
+    "relevant": [
+      "PMC11356566"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "cannabinol supplement versus melatonin for better sleep trial",
+    "relevant": [
+      "PMC11357382"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "herbal treatment for ringing in the ears and sleep",
+    "relevant": [
+      "PMC11362884"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep profiles of elderly men and long term dementia risk",
+    "relevant": [
+      "PMC11370502"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does going hungry and stress cause tiredness in elderly",
+    "relevant": [
+      "PMC11394888"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "anti-inflammatory diet effects on weight and sleep in obesity",
+    "relevant": [
+      "PMC11444204"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "what is it like to live with narcolepsy",
+    "relevant": [
+      "PMC11459859"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "non-opioid care for newborns withdrawing from maternal drug use",
+    "relevant": [
+      "PMC11520577"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "different sleep patterns among hospital staff and mental distress",
+    "relevant": [
+      "PMC11523061"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "T cell biomarkers predicting neurodegeneration in dream enactment sleep disorder",
+    "relevant": [
+      "PMC11572078"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "ear nerve stimulation for chronic insomnia review protocol",
+    "relevant": [
+      "PMC11588257"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "traditional herbal tonic trial to improve elderly wellbeing",
+    "relevant": [
+      "PMC11589494"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "personality, body constitution and sleep in nursing students",
+    "relevant": [
+      "PMC11620032"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "restoring age-related loss of norepinephrine release in rat brain",
+    "relevant": [
+      "PMC11629444"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep apnea and thinking ability in severe lung disease patients",
+    "relevant": [
+      "PMC11645309"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how doctors recognize and treat behavioral symptoms of dementia",
+    "relevant": [
+      "PMC11646383"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "blood lipoproteins in gum disease patients with heart disease",
+    "relevant": [
+      "PMC11737573"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "brain wave differences in insomnia during non-REM sleep",
+    "relevant": [
+      "PMC11790578"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "habits and diseases that raise muscle wasting risk in elderly",
+    "relevant": [
+      "PMC11897525"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how do medical students cope with stress",
+    "relevant": [
+      "PMC11900831"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "causal effect of poor sleep on heart disease via depression",
+    "relevant": [
+      "PMC11907084"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "is restless legs syndrome more common in obese people",
+    "relevant": [
+      "PMC11914754"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "anxiety and poor sleep in kids with joint hypermobility disorder",
+    "relevant": [
+      "PMC11937059"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "genetic factors behind endurance athlete performance and adaptation",
+    "relevant": [
+      "PMC11942075"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "fibromyalgia severity, inflammation markers and sleep problems",
+    "relevant": [
+      "PMC11953530"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "magic mushroom compound therapy for chronic widespread pain pilot",
+    "relevant": [
+      "PMC11958999"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "rural versus city preschoolers activity levels and motor skills",
+    "relevant": [
+      "PMC11966440"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "are shift workers more likely to develop irritable bowel syndrome",
+    "relevant": [
+      "PMC11978828"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "weak handgrip linked to poor sleep and distress in undergraduates",
+    "relevant": [
+      "PMC12015908"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "inflammation markers and sleep disturbance after abdominal surgery in elderly",
+    "relevant": [
+      "PMC12040671"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "simple score to detect heart filling problems in overweight adults",
+    "relevant": [
+      "PMC12059840"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does eating a Mediterranean diet reduce anxiety and depression",
+    "relevant": [
+      "PMC12071465"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "early results of robot-assisted gastric bypass surgery",
+    "relevant": [
+      "PMC12072941"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "poor sleep and reduced physical function in hospitalized older patients",
+    "relevant": [
+      "PMC12090596"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "what causes diabetes to appear in young adults",
+    "relevant": [
+      "PMC12108770"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "daily habits predicting mental health of freshman university students",
+    "relevant": [
+      "PMC12109279"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "definition and mechanisms of pathological mental exhaustion after brain injury",
+    "relevant": [
+      "PMC12111823"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how accurate are sleep questionnaires compared with overnight sleep study",
+    "relevant": [
+      "PMC12113066"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "do fruit flies still process surprising images while asleep",
+    "relevant": [
+      "PMC12188248"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "chest patch home test for sleep apnea accuracy",
+    "relevant": [
+      "PMC12206633"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "reasons for overeating among people struggling to afford food",
+    "relevant": [
+      "PMC12232363"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "phone overuse, poor sleep and dry eyes in teenagers",
+    "relevant": [
+      "PMC12256619"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "ovarian tumor marker flags right heart strain in sleep apnea",
+    "relevant": [
+      "PMC12336704"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "brain fluid pulsations in narcolepsy compared with healthy sleep",
+    "relevant": [
+      "PMC12337265"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "interpretable machine learning predicting arthritis from quality of life factors",
+    "relevant": [
+      "PMC12381994"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does vaccination timing or sleep loss change flu vaccine response",
+    "relevant": [
+      "PMC12389854"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "restless legs in heart patients after stent procedures",
+    "relevant": [
+      "PMC12393854"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "orexin as therapeutic target for sleep, feeding and mood",
+    "relevant": [
+      "PMC12415059"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "economic cost of untreated sleep apnea worldwide",
+    "relevant": [
+      "PMC12428043"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "did legal recreational marijuana change how long people sleep",
+    "relevant": [
+      "PMC12448000"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "separating direct and causal shared genetic effects between traits",
+    "relevant": [
+      "PMC12449366"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "pressure needed to keep throat open during sedated sleep endoscopy",
+    "relevant": [
+      "PMC12461826"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "long COVID symptoms in young adults",
+    "relevant": [
+      "PMC12487085"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "plant alkaloid sedative effect in chicks and receptor docking",
+    "relevant": [
+      "PMC12491529"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "yoga for lingering tiredness after COVID trial design",
+    "relevant": [
+      "PMC12551510"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "treatments for sleep problems in long COVID meta-analysis",
+    "relevant": [
+      "PMC12582205"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "machine learning to predict depression among adults with asthma",
+    "relevant": [
+      "PMC12593838"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how does tiredness change over a semester in nursing students",
+    "relevant": [
+      "PMC12648897"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "inflammation and night sleep duration in dying cancer patients",
+    "relevant": [
+      "PMC12653001"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "using games to improve bedtime habits review",
+    "relevant": [
+      "PMC12713877"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "social media screen time and depression in undergraduates via sleep",
+    "relevant": [
+      "PMC12716832"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "insomnia among students after pandemic restrictions ended",
+    "relevant": [
+      "PMC12719473"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "heart rhythm coherence breathing for stress regulation review",
+    "relevant": [
+      "PMC12722655"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "brain scan differences in Parkinson's by where disease originates",
+    "relevant": [
+      "PMC12749918"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does eating more calcium improve sleep",
+    "relevant": [
+      "PMC12936527"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "wrist sensor analysis of sleep and activity in trauma-related disorder",
+    "relevant": [
+      "PMC7199134"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "anemia and later mental illness, effect of iron supplements",
+    "relevant": [
+      "PMC7216322"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "why do sleep apnea patients quit CPAP therapy",
+    "relevant": [
+      "PMC7349767"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "insomnia complaints when sleep apnea coexists with restless legs",
+    "relevant": [
+      "PMC7426303"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "mothers' poor sleep and their eating and feeding habits",
+    "relevant": [
+      "PMC7432550"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "staying awake after surgery effect on cognition in rodents",
+    "relevant": [
+      "PMC7455769"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "depressed teenagers, sleep problems and inflammation",
+    "relevant": [
+      "PMC7533604"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "is heavy phone use before bed linked to breast cancer",
+    "relevant": [
+      "PMC7605549"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "hippocampal replay during sleep events and flexible memory in mice",
+    "relevant": [
+      "PMC7616703"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "relaxation exercises for anxiety and sleep in hospitalized COVID patients",
+    "relevant": [
+      "PMC7676563"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "telling apart rare dream-enacting stupor from other dream disorders",
+    "relevant": [
+      "PMC7688744"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "beta blockers and heart rhythm at night in sleep apnea",
+    "relevant": [
+      "PMC7763417"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how common is insomnia in indigenous communities",
+    "relevant": [
+      "PMC7931024"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "bacteria found in enlarged adenoids of children",
+    "relevant": [
+      "PMC8020219"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "what predisposes military personnel to insomnia and sleep apnea",
+    "relevant": [
+      "PMC8101965"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "plant compound blocking nicotinic receptors as possible sleep aid",
+    "relevant": [
+      "PMC8125762"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "gene variants causing developmental delay and stress granule problems",
+    "relevant": [
+      "PMC8140440"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "insomnia and memory impairment shortly after multiple sclerosis diagnosis",
+    "relevant": [
+      "PMC8164863"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does poor sleep in pregnancy lead to early delivery",
+    "relevant": [
+      "PMC8190548"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "suggestion to sleep deeper backfires in people who resist hypnosis",
+    "relevant": [
+      "PMC8244109"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "contactless radar to tell sleep from wake",
+    "relevant": [
+      "PMC8361351"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep duration and quality and self-reported memory decline in adults",
+    "relevant": [
+      "PMC8379242"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "live music for premature babies' vital signs while asleep",
+    "relevant": [
+      "PMC8391215"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "parenting and pregnancy factors predicting hyperactivity in preschoolers",
+    "relevant": [
+      "PMC8405488"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "stroke risk after breast cancer with insomnia",
+    "relevant": [
+      "PMC8518003"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "do crayfish have different sleep stages",
+    "relevant": [
+      "PMC8551808"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "culture-based education programs for indigenous mothers and babies",
+    "relevant": [
+      "PMC8583343"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "online rehabilitation course for long COVID quality of life",
+    "relevant": [
+      "PMC8721676"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep disruption among couples raising infant twins",
+    "relevant": [
+      "PMC8764939"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "are physical therapists encouraging healthy habits in musculoskeletal patients",
+    "relevant": [
+      "PMC8976574"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "glucose fluctuations and wrist-measured movement in youthful diabetics",
+    "relevant": [
+      "PMC8986774"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "does exercise reduce tiredness during radiotherapy",
+    "relevant": [
+      "PMC9012903"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how teenagers excluded from school talk about their sleep",
+    "relevant": [
+      "PMC9016615"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "gender differences in emotional impact of lockdown on university staff",
+    "relevant": [
+      "PMC9030948"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "age differences in inflammatory vesicle proteins and cancer symptoms",
+    "relevant": [
+      "PMC9081604"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "behavioral treatments for insomnia in chronic pain patients",
+    "relevant": [
+      "PMC9092772"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "gut bacteria diet for children with hyperactivity pilot study",
+    "relevant": [
+      "PMC9125862"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "safe timing for resuming sleep apnea machine after pituitary surgery",
+    "relevant": [
+      "PMC9126165"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "sleep apnea and cognitive impairment in stroke patients",
+    "relevant": [
+      "PMC9242756"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "smoking, stress and obesity linked to hand eczema",
+    "relevant": [
+      "PMC9300021"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "explainable deep learning for scoring sleep stages automatically",
+    "relevant": [
+      "PMC9329306"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "can melatonin help treat drug or alcohol addiction",
+    "relevant": [
+      "PMC9366042"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "research trends in bedwetting literature over decades",
+    "relevant": [
+      "PMC9412014"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "how lockdown shifted bedtimes and sleep habits",
+    "relevant": [
+      "PMC9468728"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "breathing support machine effect on sleep in chronic lung disease",
+    "relevant": [
+      "PMC9504324"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "what neuroscience knows and doesn't about dreaming",
+    "relevant": [
+      "PMC9539486"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "exhaustion and poor sleep in volunteer health staff during pandemic",
+    "relevant": [
+      "PMC9618589"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "older adults' sleep and cognition changes during pandemic",
+    "relevant": [
+      "PMC9732386"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "magnetic brain stimulation for insomnia trial protocol",
+    "relevant": [
+      "PMC9746182"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "melatonin benefits for pregnancy and newborns",
+    "relevant": [
+      "PMC9775355"
+    ],
+    "source": "pubmed"
+  },
+  {
+    "question": "reduced GABA receptor expression in blood of people with insomnia",
+    "relevant": [
+      "PMC9947704"
+    ],
+    "source": "pubmed"
+  }
+]

@@ -3,7 +3,7 @@
 Эндпоинты:
   GET  /health   состояние сервиса, версия модели, доступна ли LLM
   POST /search   поиск статей (гибрид + реранкер ONNX), ~0,3 с
-  POST /ask      то же + ответ LLM со ссылками [n], ~50 с на CPU
+  POST /ask      то же + ответ LLM со ссылками [n]: "llm": "qwen" (своя, ~50 с на CPU) или "openai" (GPT, нужен ключ)
   GET  /metrics  метрики для Prometheus (см. metrics.py)
   GET  /docs     автоматическая документация (Swagger), можно отправлять запросы из браузера
 
@@ -34,7 +34,7 @@ import metrics
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)   # пути вида data/... считаются от корня проекта
 
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 YEAR_MIN, YEAR_MAX = 2020, 2025   # годы статей в корпусе
 
 # ---------- логирование ----------
@@ -81,6 +81,7 @@ class SearchRequest(BaseModel):
 
 class AskRequest(SearchRequest):
     top_k: int = Field(4, ge=1, le=10, description="сколько статей отдать LLM")
+    llm: Literal["qwen", "openai"] = Field("qwen", description="кто пишет ответ: своя Qwen или OpenAI API")
 
 
 class Source(BaseModel):
@@ -114,12 +115,14 @@ class AskResponse(SearchResponse):
     cited: list[int] = Field(description="номера источников, на которые ссылается ответ")
     invalid_citations: list[int] = Field(description="ссылки на несуществующие номера (признак галлюцинации)")
     refusal: bool = Field(description="LLM ответила, что в статьях нет ответа")
+    llm: str
     llm_model: str
     llm_error: Optional[str]
+    cost_usd: Optional[float] = Field(description="цена ответа OpenAI в долларах; для своей модели null")
 
 
 FIELD_RU = {"query": "вопрос", "top_k": "число статей", "year_from": "год с", "year_to": "год по",
-            "source": "источник"}
+            "source": "источник", "llm": "модель ответа"}
 
 
 def error_ru(err):
@@ -235,10 +238,10 @@ def create_app(pipeline=None):
         p = app.state.pipeline
         if p is None:
             return unavailable()
-        res = p.ask(req.query, req.top_k, req.year_from, req.year_to, req.source)
+        res = p.ask(req.query, req.top_k, req.year_from, req.year_to, req.source, req.llm)
         metrics.record_search(res)
         metrics.record_answer(res)
-        log_request("/ask", req, 200, n=len(res["sources"]), llm_ok=res["llm_error"] is None,
+        log_request("/ask", req, 200, n=len(res["sources"]), llm=req.llm, llm_ok=res["llm_error"] is None,
                     refusal=res["refusal"], invalid_cit=len(res["invalid_citations"]), **res["timings"])
         return {"query": req.query, "model_version": model_version(p.model_info), **res}
 
